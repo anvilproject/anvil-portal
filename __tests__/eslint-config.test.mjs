@@ -31,7 +31,13 @@ function runEslint(args, input) {
   const result = spawnSync(
     process.execPath,
     [ESLINT_BIN, "--format", "json", ...args],
-    { cwd: ROOT_DIR, encoding: "utf8", input, maxBuffer: 64 * 1024 * 1024 }
+    {
+      cwd: ROOT_DIR,
+      encoding: "utf8",
+      input,
+      maxBuffer: 64 * 1024 * 1024,
+      timeout: LINT_TIMEOUT_MS,
+    }
   );
   if (result.error) throw result.error;
   // ESLint exits 0 when clean and 1 when it reports errors; anything else means it did not run.
