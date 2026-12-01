@@ -31,3 +31,5 @@ Note: carousel auto-rotation is currently paused (`AUTO_ROTATE` in `components/H
 To keep an item visible past that window — e.g. a flagship announcement, an ongoing program, an evergreen paper — set `persistent: true`.
 
 The full news archive at `/news` shows everything regardless of date or `persistent`. Use `hidden: true` to suppress an item from all listings.
+
+`date` can be a future promotion date: an item is published as soon as it is merged without `hidden: true`, whatever its date. `/news` sorts by `date`, newest first, with no cut-off at today, so a future-dated item lists above every item dated before it, including news added later, until its date passes.
