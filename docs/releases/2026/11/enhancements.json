@@ -1,0 +1,5 @@
+[
+  {
+    "description": "As part of an effort to improve the usability of the data on AnVIL, released AnVIL datasets are being updated to include a file_path column in the anvil_file table, which records the relative path of data file objects included in the datasets rather than just the object base names. This enhancement is being released in a rolling manner, with 201 AnVIL datasets being updated as part of the November 2026 release. Updated datasets will be unchanged outside of the inclusion of this additional column. For additional information or questions, users can reach out to [anvil-data@broadinstitute.org](mailto:anvil-data@broadinstitute.org)."
+  }
+]
