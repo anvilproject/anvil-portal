@@ -9,12 +9,14 @@ import threading
 import unittest
 import urllib.request
 import zlib
+from concurrent.futures import Future, ThreadPoolExecutor
 from dataclasses import dataclass, field
-from functools import partial
+from functools import partial, partialmethod
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from unittest import mock
 from urllib.parse import parse_qs, urlencode, urlsplit
 
+from google_auth_oauthlib.flow import InstalledAppFlow
 from oauthlib.oauth2.rfc6749.errors import MismatchingStateError
 
 import analytics.api as ga
@@ -32,6 +34,7 @@ TOKEN_RESPONSE = {
     "token_type": "Bearer",
 }
 CHUNK_SIZE = 16
+AUTH_TIMEOUT_SECONDS = 30
 
 
 def first_values(query: str) -> dict[str, str]:
@@ -83,9 +86,10 @@ class TokenHandler(BaseHTTPRequestHandler):
 class FakeBrowser:
     """Stands in for the user's browser: records the consent URL and follows Google's redirect."""
 
+    executor: ThreadPoolExecutor
     state_override: str | None = None
     auth_params: dict[str, str] = field(default_factory=dict)
-    thread: threading.Thread | None = None
+    redirect: Future[bytes] | None = None
 
     def open(self, url: str, new: int = 0, autoraise: bool = True) -> bool:
         self.auth_params = first_values(urlsplit(url).query)
@@ -95,10 +99,9 @@ class FakeBrowser:
             + "?"
             + urlencode({"code": AUTH_CODE, "scope": SCOPE, "state": state})
         )
-        self.thread = threading.Thread(
-            target=lambda: urllib.request.urlopen(redirect, timeout=10).read()
+        self.redirect = self.executor.submit(
+            lambda: urllib.request.urlopen(redirect, timeout=10).read()
         )
-        self.thread.start()
         return True
 
 
@@ -114,6 +117,7 @@ class AuthenticateTest(unittest.TestCase):
         self.addCleanup(token_server.shutdown)
         base_url = f"http://127.0.0.1:{token_server.server_port}"
         self.token_uri = f"{base_url}/token"
+        self.executor = self.enterContext(ThreadPoolExecutor(max_workers=1))
 
         secrets = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False)
         json.dump(
@@ -138,17 +142,26 @@ class AuthenticateTest(unittest.TestCase):
             )
         )
         self.enterContext(mock.patch.object(ga, "next_port", None))
+        self.enterContext(mock.patch.object(ga, "default_service_system", None))
 
     def run_authenticate(self, browser: FakeBrowser) -> tuple:
+        # Bounds the wait for the redirect, so a failed redirect fails the test instead of hanging it.
+        run_local_server = partialmethod(
+            InstalledAppFlow.run_local_server, timeout_seconds=AUTH_TIMEOUT_SECONDS
+        )
         try:
-            with mock.patch("webbrowser.get", return_value=browser):
+            with (
+                mock.patch("webbrowser.get", return_value=browser),
+                mock.patch.object(InstalledAppFlow, "run_local_server", run_local_server),
+            ):
                 return ga.authenticate(SECRET_NAME, ga.ga4_service_params, port=0)
         finally:
-            if browser.thread is not None:
-                browser.thread.join()
+            # Raises the redirect's own error, if it failed.
+            if browser.redirect is not None:
+                browser.redirect.result()
 
     def test_exchanges_the_redirect_code_for_credentials(self) -> None:
-        browser = FakeBrowser()
+        browser = FakeBrowser(self.executor)
 
         service, _query, _params, credentials = self.run_authenticate(browser)
 
@@ -184,7 +197,7 @@ class AuthenticateTest(unittest.TestCase):
         self.assertTrue(hasattr(service, "properties"))
 
     def test_rejects_a_redirect_with_the_wrong_state(self) -> None:
-        browser = FakeBrowser(state_override="forged-state")
+        browser = FakeBrowser(self.executor, state_override="forged-state")
 
         with self.assertRaises(MismatchingStateError):
             self.run_authenticate(browser)

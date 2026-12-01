@@ -45,10 +45,11 @@ class CaBundleTest(unittest.TestCase):
         )
         session = flow.oauth2session
         self.assertIsInstance(session, requests.Session)
+        url = DUMMY_CLIENT["token_uri"]
+        # Resolves `verify` the way `Session.request` does, including the CA bundle environment variables.
+        verify = session.merge_environment_settings(url, {}, None, None, None)["verify"]
         conn = SimpleNamespace()
-        session.get_adapter(DUMMY_CLIENT["token_uri"]).cert_verify(
-            conn, DUMMY_CLIENT["token_uri"], True, None
-        )
+        session.get_adapter(url).cert_verify(conn, url, verify, None)
         self.assertEqual(conn.ca_certs, certifi.where())
 
     def test_ga4_client_verifies_against_certifi(self) -> None:

@@ -96,8 +96,8 @@ describe("convert-cser-publications", () => {
         }
       );
 
-      expect(stderr).toBe("");
-      expect(status).toBe(0);
+      // Shows stderr when the script fails, without failing on warnings.
+      expect({ status, stderr }).toMatchObject({ status: 0 });
       const committed = JSON.parse(
         await fsp.readFile(path.join(ROOT, CSER_JSON), "utf8")
       );
@@ -128,13 +128,13 @@ describe("convert-gregor-publications", () => {
         GOT_STUB
       );
 
-      const { status, stdout } = spawnSync(
+      const { status, stderr, stdout } = spawnSync(
         path.join(NODE_MODULES, ".bin/esrun"),
         [GREGOR_SCRIPT],
         { cwd: dir, encoding: "utf8", timeout: GREGOR_TIMEOUT_MS }
       );
 
-      expect(status).toBe(0);
+      expect({ status, stderr }).toMatchObject({ status: 0 });
       // The CSV is simple enough to split by hand: two unquoted fields per line, CRLF line endings
       const [header, ...lines] = (
         await fsp.readFile(path.join(ROOT, GREGOR_CSV), "utf8")

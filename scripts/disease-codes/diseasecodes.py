@@ -25,7 +25,7 @@ def extract_names(source_file_name, names_file_name, info_file_name=None):
 		info_df = df.loc[df["Abbrev"].str.startswith("DS-")].copy(deep=True)
 		info_df[["Disease abbrev", "Disease name", "Disease abbrev parts", "Disease name parts", "Unknown following abbrev", "Known in abbrev", "Known in name"]] = info_df.apply(lambda row: pd.Series(get_name_info(*row)), axis=1)
 		info_df["Name variations"] = info_df.groupby("Disease abbrev")["Disease name"].transform("nunique")
-		mapping_df = info_df.groupby(["Disease abbrev", "Disease name"])["Disease name"].count().rename("Count").to_frame().reset_index(level=1).sort_values("Count", kind="stable").groupby("Disease abbrev").first()
+		mapping_df = info_df.groupby(["Disease abbrev", "Disease name"])["Disease name"].count().rename("Count").to_frame().reset_index(level=1).sort_values("Count", ascending=False, kind="stable").groupby("Disease abbrev").first()
 		mapping_df[["Disease name"]].drop("").to_csv(names_file_name, sep="\t")
 		if not info_file_name is None:
 			info_df.to_csv(info_file_name, sep="\t", index=False)
