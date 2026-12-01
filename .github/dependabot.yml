@@ -8,8 +8,6 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees:
-      - "NoopDog"
   # npm dependencies in the root `package.json`
   - package-ecosystem: "npm"
     directory: "/"
@@ -18,8 +16,6 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees:
-      - "NoopDog"
   # Python dependencies of the analytics scripts
   - package-ecosystem: "pip"
     directory: "/analytics"
@@ -28,8 +24,6 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees:
-      - "NoopDog"
   # Python dependencies of the disease-codes scripts
   - package-ecosystem: "pip"
     directory: "/scripts/disease-codes"
@@ -38,5 +32,3 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-    assignees:
-      - "NoopDog"
