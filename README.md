@@ -18,7 +18,7 @@ Information about creating/modifying the site content can be found here: [https:
 
 * `npm` ([https://www.npmjs.com/](https://www.npmjs.com/)) is bundled with `Node.js` and is required to manage application dependencies.
 
-* `gitleaks` ([https://github.com/gitleaks/gitleaks](https://github.com/gitleaks/gitleaks)) is required to commit: the pre-commit hook scans staged changes for secrets. Install it with `brew install gitleaks`.
+* Install gitleaks 8.20.0 or newer, which the pre-commit hook requires: `brew install gitleaks` (other platforms: see the [gitleaks install instructions](https://github.com/gitleaks/gitleaks#installing)).
 
 ### Setup
 
