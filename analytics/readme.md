@@ -49,7 +49,7 @@ Then open http://localhost:8080.
 
 The script is configured with:
 
-- **Audience filter**: Excludes users who land on the markdown tutorial page (`EXCLUDE_PAGES_FILTER` in `constants.py`)
+- **Audience filter**: Every GA4 metric counts only users in GA4 audience `5559548544`, "All Users - Excluding Markdown Page" (`TUTORIAL_AUDIENCE_FILTER` in `constants.py`). A user joins it, for 30 days, when a session starts on a page whose URL does not contain `/guides/content/creating-links` (the markdown tutorial page). Membership is per user, so users with no session starting elsewhere in the previous 30 days are left out, and a member's sessions that start on the tutorial page still count. The audience was created on 2023-06-24, before `ANALYTICS_START`, so it covers every GA4 query; the historic UA data is not filtered by it
 - **Page exclusions**: `/guides/content/creating-links` and `/guides/content/editing-an-existing-page` are excluded from the pageviews detail table
 - **Search queries**: Extracted from `/search?q=` page paths
 - **File downloads**: GA4 enhanced measurement `file_download` events
