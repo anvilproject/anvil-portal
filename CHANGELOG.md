@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.44.1](https://github.com/anvilproject/anvil-portal/compare/v2.44.0...v2.44.1) (2026-12-01)
+
+
+### Content
+
+* add blog post and data library links to the November 2026 release notes ([#4369](https://github.com/anvilproject/anvil-portal/issues/4369)) ([#4370](https://github.com/anvilproject/anvil-portal/issues/4370)) ([a918555](https://github.com/anvilproject/anvil-portal/commit/a9185553eafbea22306abe83eb500ae82ca0de21))
+* unhide the November 2026 data release blog posts and the Jill Moore Q&A ([#4350](https://github.com/anvilproject/anvil-portal/issues/4350)) ([#4352](https://github.com/anvilproject/anvil-portal/issues/4352)) ([05f0761](https://github.com/anvilproject/anvil-portal/commit/05f0761470d30658ebcf5ad7205a39ff1e38d4aa))
+
+
+### Tests
+
+* cover the tornado, oauthlib, urllib3, certifi, csv-parse and sonarjs updates ([#4346](https://github.com/anvilproject/anvil-portal/issues/4346)) ([#4347](https://github.com/anvilproject/anvil-portal/issues/4347)) ([ee54f16](https://github.com/anvilproject/anvil-portal/commit/ee54f1678c9c8b570e2d78ed95756cd1089c4e1e))
+
+
+### Continuous Integration
+
+* remove the default assignee from the Dependabot config ([#4351](https://github.com/anvilproject/anvil-portal/issues/4351)) ([7fe483b](https://github.com/anvilproject/anvil-portal/commit/7fe483bdbb2847aa936d6b5772cf7cfc03edf853))
+* remove the default assignee from the Dependabot config ([#4353](https://github.com/anvilproject/anvil-portal/issues/4353)) ([7fe483b](https://github.com/anvilproject/anvil-portal/commit/7fe483bdbb2847aa936d6b5772cf7cfc03edf853))
+
 ## [2.44.0](https://github.com/anvilproject/anvil-portal/compare/v2.43.1...v2.44.0) (2026-11-30)
 
 

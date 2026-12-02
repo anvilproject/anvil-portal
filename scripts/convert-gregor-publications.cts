@@ -39,7 +39,7 @@ async function convertGregorPublications(): Promise<void> {
 
   const csvText = await fsp.readFile(INPUT_CSV_PATH, "utf8");
   const entries = await new Promise<InputCsvRow[]>((resolve, reject) => {
-    callbackParseCsv(csvText, { columns: true }, (err, data) => {
+    callbackParseCsv<InputCsvRow>(csvText, { columns: true }, (err, data) => {
       if (err) reject(err);
       else resolve(data);
     });
