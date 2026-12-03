@@ -11,7 +11,7 @@
     "lint": "eslint .",
     "check-format": "prettier --check .",
     "postbuild": "next-sitemap --config next-sitemap.config.mjs",
-    "prepare": "husky install ./.husky",
+    "prepare": "husky",
     "convert-cser-publications": "cd scripts && node convert-cser-publications.mjs",
     "convert-gregor-publications": "esrun scripts/convert-gregor-publications.cts",
     "add-cser-materials": "esrun scripts/add-cser-materials.ts",
