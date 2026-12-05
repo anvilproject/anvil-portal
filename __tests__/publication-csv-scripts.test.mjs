@@ -28,7 +28,7 @@ const CSER_TIMEOUT_MS = 30000;
 const GREGOR_TIMEOUT_MS = 60000;
 
 // Stands in for got, so the GREGoR script makes no network request: each Crossref work's title is its DOI
-const GOT_STUB = `export async function got(url) {
+const GOT_STUB = `export default async function got(url) {
   const doi = decodeURIComponent(url.split("/works/")[1]);
   return { body: JSON.stringify({ message: { title: [doi] } }) };
 }
@@ -129,7 +129,7 @@ describe("convert-gregor-publications", () => {
       );
 
       const { status, stderr, stdout } = spawnSync(
-        path.join(NODE_MODULES, ".bin/esrun"),
+        path.join(NODE_MODULES, ".bin/tsx"),
         [GREGOR_SCRIPT],
         { cwd: dir, encoding: "utf8", timeout: GREGOR_TIMEOUT_MS }
       );
