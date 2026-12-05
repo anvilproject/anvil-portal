@@ -19,7 +19,7 @@ const CSER_CSV =
 const CSER_JSON =
   "components/Consortia/CSER/components/Publications/publications.json";
 
-const GREGOR_SCRIPT = "scripts/convert-gregor-publications.cts";
+const GREGOR_SCRIPT = "scripts/convert-gregor-publications.ts";
 const GREGOR_CSV = "scripts/files/gregor_publications_pmid_doi.csv";
 const GREGOR_JSON =
   "components/Consortia/GREGoR/components/Publications/publications.json";
