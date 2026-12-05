@@ -1,9 +1,8 @@
 import { parse as callbackParseCsv } from "csv-parse";
 import { promises as fsp } from "fs";
+import got from "got";
 import { stripHtml } from "string-strip-html";
 import { ConsortiumPublication } from "../components/Consortia/types";
-
-let got: (typeof import("got"))["got"];
 
 interface CrossrefWorkResponse {
   message: {
@@ -35,8 +34,6 @@ const OUTPUT_JSON_PATH =
 convertGregorPublications();
 
 async function convertGregorPublications(): Promise<void> {
-  ({ got } = await import("got"));
-
   const csvText = await fsp.readFile(INPUT_CSV_PATH, "utf8");
   const entries = await new Promise<InputCsvRow[]>((resolve, reject) => {
     callbackParseCsv<InputCsvRow>(csvText, { columns: true }, (err, data) => {
