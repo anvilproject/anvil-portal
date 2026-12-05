@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.44.2](https://github.com/anvilproject/anvil-portal/compare/v2.44.1...v2.44.2) (2026-12-05)
+
+
+### Chores
+
+* drop husky's deprecated hook lines and make the gitleaks check exit on its own ([#4378](https://github.com/anvilproject/anvil-portal/issues/4378)) ([#4379](https://github.com/anvilproject/anvil-portal/issues/4379)) ([4e25003](https://github.com/anvilproject/anvil-portal/commit/4e25003e955c06021b3c04e1601627095477aa37))
+* replace `esrun` with `tsx` in npm scripts ([#4349](https://github.com/anvilproject/anvil-portal/issues/4349)) ([#4381](https://github.com/anvilproject/anvil-portal/issues/4381)) ([09bc47b](https://github.com/anvilproject/anvil-portal/commit/09bc47b688c8079ca6ae4ff0b3ed43372986d4d8))
+* run gitleaks first in the pre-commit hook and fail when it is missing ([#4374](https://github.com/anvilproject/anvil-portal/issues/4374)) ([54df724](https://github.com/anvilproject/anvil-portal/commit/54df724b488e333e90fff567542794d742a64b2b))
+* update `minimatch` to 11 for GHSA-g3hv-75wg-m249 ([#4345](https://github.com/anvilproject/anvil-portal/issues/4345)) ([#4371](https://github.com/anvilproject/anvil-portal/issues/4371)) ([4f19ec6](https://github.com/anvilproject/anvil-portal/commit/4f19ec6f953b8eeea5439d8040c4b2cfd951cd3d))
+* verify and rename the misnamed `EXCLUDE_PAGES_FILTER` audience filter ([#4102](https://github.com/anvilproject/anvil-portal/issues/4102)) ([#4217](https://github.com/anvilproject/anvil-portal/issues/4217)) ([ca73fa3](https://github.com/anvilproject/anvil-portal/commit/ca73fa36caec194eb834d69b21177ef07a086232))
+
 ## [2.44.1](https://github.com/anvilproject/anvil-portal/compare/v2.44.0...v2.44.1) (2026-12-01)
 
 
