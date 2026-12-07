@@ -5,7 +5,6 @@ export { Breadcrumbs } from "@databiosphere/findable-ui/lib/components/common/Br
 export { CallToActionButton } from "@databiosphere/findable-ui/lib/components/common/Button/components/CallToActionButton/callToActionButton";
 export { Card } from "@databiosphere/findable-ui/lib/components/common/Card/card";
 export { DiscourseIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/DiscourseIcon/discourseIcon";
-export { DownloadIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/DownloadIcon/downloadIcon";
 export { GitHubIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/GitHubIcon/gitHubIcon";
 export { LinkedInIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/LinkedInIcon/linkedInIcon";
 export { SlackIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/SlackIcon/slackIcon";
