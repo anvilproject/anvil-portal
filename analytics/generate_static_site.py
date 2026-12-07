@@ -53,6 +53,9 @@ def main():
         base_dimension_filter=TUTORIAL_AUDIENCE_FILTER,
         search_path="/search",
         exclude_dates=EXCLUDE_BOT_TRAFFIC_DATES,
+        # The property doesn't define the custom dimensions these queries need.
+        filter_selections=False,
+        file_downloads=False,
     )
 
 
