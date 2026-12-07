@@ -52,7 +52,7 @@ The script is configured with:
 - **Audience filter**: Every GA4 metric counts only users in GA4 audience `5559548544`, "All Users - Excluding Markdown Page" (`TUTORIAL_AUDIENCE_FILTER` in `constants.py`). A user joins it, for 30 days, when a session starts on a page whose URL does not contain `/guides/content/creating-links` (the markdown tutorial page). Membership is per user, so users with no session starting elsewhere in the previous 30 days are left out, and a member's sessions that start on the tutorial page still count. The audience was created on 2023-06-24, before `ANALYTICS_START`, so it covers every GA4 query; the historic UA data is not filtered by it
 - **Page exclusions**: `/guides/content/creating-links` and `/guides/content/editing-an-existing-page` are excluded from the pageviews detail table
 - **Search queries**: Extracted from `/search?q=` page paths
-- **Table length**: Each table (top pages, outbound links, search queries) lists at most its top 100 rows
+- **Table length**: The page shows the top 20 pages and the top 20 outbound links. `site/data/pageviews.json` and `site/data/outbound_links.json` keep the top 100 rows. Search queries are not capped
 - **File downloads**: GA4 enhanced measurement `file_download` events
 - **Filter selections and direct file downloads**: Turned off (`filter_selections=False` and `file_downloads=False`), because the property doesn't define the custom dimensions they query. The page leaves both sections out
 - **Date exclusions**: Days with known synthetic/bot traffic are excluded from all GA4 queries (`EXCLUDE_BOT_TRAFFIC_DATES` in `constants.py`); historic UA data is unaffected
