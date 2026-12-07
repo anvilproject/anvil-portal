@@ -184,7 +184,6 @@ Commits must follow the conventional commits format enforced by commitlint:
 - `@observablehq/plot` - Data visualization
 - `@tanstack/react-virtual` - Virtualization
 - `gray-matter` - Front matter parsing
-- `isomorphic-dompurify` - HTML sanitization (important for security)
 - `react-gtm-module` - Google Tag Manager integration
 - `date-fns` and `moment-timezone` - Date/time handling
 
@@ -217,4 +216,4 @@ For detailed information about creating and modifying site content, refer to the
 - Material-UI v7 is a major dependency - follow MUI patterns
 - Analytics are integrated via Google Tag Manager
 - The site supports multiple environments (dev/prod) with different configurations
-- Always use `isomorphic-dompurify` for sanitizing any HTML to prevent XSS vulnerabilities
+- Sanitize any untrusted HTML to prevent XSS vulnerabilities: render Markdown, and the raw HTML in it, with findable-ui's `MarkdownRenderer`, which sanitizes it

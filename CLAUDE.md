@@ -62,7 +62,6 @@ Components in `components/` are organized by feature:
 
 - **`@databiosphere/findable-ui`** - Core UI library providing layout components, providers, and hooks
 - **`@observablehq/plot`** - Data visualization
-- **`isomorphic-dompurify`** - HTML sanitization (required for XSS prevention)
 
 ### Feature Flags
 
@@ -81,6 +80,10 @@ Feature flags for consortium pages (GREGoR, PRIMED) are managed via:
 - **Explicit return types** required (except in `.styles.ts` files)
 - **JSDoc required** with description, `@param` (with hyphen before description), and `@returns`
 - **ESLint disable comments** must include description
+
+### Untrusted HTML
+
+- Sanitize any untrusted HTML to prevent XSS vulnerabilities: render Markdown, and the raw HTML in it, with findable-ui's `MarkdownRenderer`, which sanitizes it
 
 ### Commit Messages
 
