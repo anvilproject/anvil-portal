@@ -4,12 +4,14 @@ import { Datasets } from "../components/Releases/components/Card/components/Data
 const DATASETS = ["AnVIL_CMH_GAFK_WGS", "AnVIL_CMH_GAFK_ES"];
 
 describe("release card datasets", () => {
-  it("shows each affected dataset as a filled chip, as NTagChip draws it", () => {
+  it("shows each affected dataset as an NTagChip, a filled chip with a white ring", () => {
     render(<Datasets datasetsAffected={DATASETS} />);
     for (const dataset of DATASETS) {
-      expect(screen.getByText(dataset).closest(".MuiChip-root")).toHaveClass(
-        "MuiChip-filled"
-      );
+      const chip = screen.getByText(dataset).closest(".MuiChip-root");
+      expect(chip).toHaveClass("MuiChip-filled");
+      expect(chip).toHaveStyle({
+        boxShadow: "0 0 0 2px var(--palette-common-white)",
+      });
     }
   });
 
