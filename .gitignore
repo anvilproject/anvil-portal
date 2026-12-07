@@ -46,6 +46,7 @@ next-env.d.ts
 
 # python
 __pycache__/
+/scripts/**/.venv/
 /scripts/**/venv/
 
 # credentials
