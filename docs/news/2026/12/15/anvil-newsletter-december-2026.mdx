@@ -1,0 +1,190 @@
+---
+title: "AnVIL Newsletter — December 2026"
+description: "Explore new genomic datasets, Galaxy and imputation updates, and highlights from the AnVIL community in our first quarterly newsletter."
+date: "2026-12-15"
+featured: true
+---
+
+<NewsHero {...frontmatter} />
+
+<style>{`
+  .anvil-newsletter-figure img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+`}</style>
+
+Welcome to the first AnVIL newsletter! Each quarter, we’ll highlight new data, practical resources, and community activities to help you make the most of AnVIL.
+
+Our first issue spans molecular profiles, rare disease discovery, cancer models, and genomic risk assessment. You’ll also find new ways to scale analyses with Galaxy, guidance for connecting to controlled-access data, and opportunities to exchange ideas and contribute your expertise.
+
+**In this issue:** [Data](#data) · [Tools and infrastructure](#tools-and-infrastructure) · [Community](#community) · [Stay connected](#stay-connected)
+
+## Data
+
+### New data, new research possibilities
+
+Looking for data to investigate molecular mechanisms, interpret rare variants, or explore genomic risk? The latest quarterly release introduces the first MOHD dataset, expands GA4K and DepMap, and brings the first eMERGE Phase IV data to AnVIL.
+
+### MOHD brings multiple layers of biology into view
+
+<div className="anvil-newsletter-figure" style={{ width: 160, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/mohd.webp"
+  alt="Illustration of three participants with DNA helices above them."
+  width={160}
+  caption="MOHD connects molecular measurements with participant information."
+/>
+</div>
+
+Understanding health and disease requires looking across biological systems. The first Multi-Omics for Health and Disease (MOHD) Consortium release combines genomic, epigenomic, transcriptomic, metabolomic, and other molecular measurements with clinical and phenotypic information for 956 participants. The resource includes genetic ancestries and recruitment settings often underrepresented in genomic studies, opening opportunities to investigate connections among environmental exposures, molecular processes, and health.
+
+### More paths to rare disease discovery with GA4K
+
+<div className="anvil-newsletter-figure" style={{ width: 180, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/genomic-answers-for-kids.webp"
+  alt="Genomic Answers for Kids logo."
+  width={180}
+/>
+</div>
+
+Genomic Answers for Kids (GA4K) v6 expands available sequences and analyses by more than 15%. The collection includes over 2,200 long-read genome sequences, alongside short-read sequencing, single-cell measurements, and data for methylome interpretation. Additional phenotypes and newly enrolled individuals give researchers more ways to investigate the genetic basis of pediatric and rare diseases.
+
+### DepMap broadens the landscape of cancer models
+
+Which molecular features make a cancer cell vulnerable to a particular intervention? DepMap provides resources for investigating questions like this. Its fourth release adds 375 cell lines, bringing the total to nearly 900, with whole-genome, whole-exome, and RNA sequencing data available across the collection. The release includes underlying data for 189 next-generation cancer models, expanding opportunities to study cancer dependencies and potential therapeutic targets.
+
+### eMERGE follows genomic risk into clinical care
+
+What happens after people receive information about their genomic risk? The first eMERGE Phase IV release supports investigation of that question with genomic data and polygenic risk scores for 23,857 participants, alongside genome-informed risk reports, family histories, and other clinical information. Follow-up data collected six months after results were returned offer a window into subsequent healthcare actions.
+
+[Read the eMERGE IV metadata harmonization release notes](https://docs.google.com/document/d/1juE3ywhR4KAE6lcHq3ieDKEdLxXhFL63CusTp5xdpgw/edit?tab=t.0#heading=h.17xf443jmggj)
+
+Access to these datasets requires approval. Visit the release notes for study details, data use limitations, and instructions for requesting access through dbGaP.
+
+[Explore the quarterly release notes](/releases/2026/11/release-notes)
+
+## Tools and infrastructure
+
+### Give your Galaxy analyses room to grow
+
+Larger analyses need computing resources that can grow with them. Galaxy on AnVIL now combines Google Cloud Batch with Galaxy 26.1, helping researchers scale their work through a browser-based analysis environment.
+
+Computationally demanding jobs can draw on additional cloud resources as needed, while smaller jobs can continue running on the underlying Galaxy virtual machine. Batch resources are released when jobs finish, reducing the need to keep large computing instances running continuously. The Galaxy environment and persistent storage still have associated costs.
+
+The update also makes everyday analysis easier, with clearer workflow monitoring, simpler creation of reusable workflows, and quick access to favorite and recently used tools. Galaxy Notebooks bring data, results, visualizations, and notes together to help you document your work as it develops.
+
+[Explore the Galaxy on AnVIL update](/news/2026/10/08/galaxy-on-anvil-gcp-batch-26-1)
+
+<div className="anvil-newsletter-figure" style={{ width: 600, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/galaxy-batch.jpg"
+  alt="Diagram connecting AnVIL workspace data to a Galaxy virtual machine and Google Cloud Batch; small jobs run on the virtual machine and larger jobs use Batch."
+  width={600}
+  caption="Galaxy on AnVIL uses on-demand Google Cloud Batch resources for larger jobs."
+/>
+</div>
+
+### Connect to controlled-access AnVIL data with RAS
+
+Before starting an analysis with controlled-access AnVIL data, take a moment to check your account connections. The NIH Researcher Authentication Service (RAS) guide walks through connecting your eRA Commons account with Login.gov or ID.me, then linking your NIH identity to Terra.
+
+If you’re already connected but having trouble reaching a dataset, the companion troubleshooting guide can help you work through common credential, linked-identity, and access approval issues. Keep these guides handy when setting up your account or returning to a project after some time away.
+
+[Set up your RAS connection](https://support.terra.bio/hc/en-us/articles/32634034451099-RAS-Integration-for-AnVIL-Data-Released-3-25-26-updated-9-28-26)
+
+[Troubleshoot controlled-data access](https://support.terra.bio/hc/en-us/articles/52960720502555-Troubleshooting-controlled-access-data-on-Terra)
+
+### Get more from low-coverage sequencing data with the All of Us + AnVIL Imputation Service
+
+Working with low-pass whole-genome or blended genome-exome sequencing? The All of Us + AnVIL Imputation Service now supports both, expanding beyond its existing array-based imputation pipeline.
+
+The service uses a reference panel of 515,579 genomes spanning multiple genetic ancestries to infer genotypes from low-coverage sequencing data. This helps researchers recover genetic information from sequencing depths too shallow for confident direct genotype calling.
+
+Researchers can submit analyses through a web interface or command-line tool. Explore the service to review input requirements, compare performance, and find the pipeline that fits your study.
+
+[Explore low-pass imputation](https://allofus-anvil-imputation.terra.bio/?pipeline=low_pass_imputation)
+
+<div className="anvil-newsletter-figure" style={{ width: 420, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/imputation-service.webp"
+  alt="All of Us and AnVIL Imputation Service benefits: scalable computing, a reference panel of over 515,000 genomes, secure infrastructure, and representation across genetic ancestries."
+  width={420}
+/>
+</div>
+
+<div className="anvil-newsletter-figure" style={{ width: 560, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/imputation-workshop.webp"
+  alt="Participants at an ACC2026 workshop with a presentation about building an imputation reference panel."
+  width={560}
+  caption="Exploring the All of Us + AnVIL Imputation Service at ACC2026."
+/>
+</div>
+
+## Community
+
+### Keep the ACC2026 conversations going
+
+The AnVIL Community Conference brought researchers, developers, educators, and community members to the Broad Institute for two days of hands-on learning, scientific exchange, and discussion.
+
+Sessions explored rare disease resources, multi-omics, imputation, and cloud-based analysis. Participants also considered questions that reach across research areas. How can we make data easier to discover and use? What would improve analyses across datasets? How can the community better recognize and support data sharing?
+
+The conference report connects you with highlights, recordings, and resources. Revisit a discussion, explore an unfamiliar topic, or share a session with your team.
+
+[Explore the ACC2026 report and recordings](/news/2026/10/22/acc-2026-conference-report)
+
+<div className="anvil-newsletter-figure" style={{ width: 600, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/acc2026-group.webp"
+  alt="ACC2026 participants gathered for a group photograph at the Broad Institute."
+  width={600}
+  caption="The AnVIL community gathered at the Broad Institute for ACC2026."
+/>
+</div>
+
+### GREGoR and AnVIL put the pieces together at ASHG
+
+How can multi-omic data, analysis tools, and collaboration help advance rare disease discovery? Approximately 150 attendees explored that question at the GREGoR ancillary session at ASHG, supported by GREGoR and AnVIL.
+
+Ben Heavner introduced GREGoR’s latest data release, Michael Schatz discussed using AnVIL to connect data and analytical tools, and Heidi Rehm highlighted seqr’s capabilities for genomic analysis, automated reanalysis, and federated variant matching. The session brought these complementary resources together, with time for questions and conversation about their use in rare disease research.
+
+[Explore the session and presentation materials](https://gregorconsortium.org/events/gregor-at-ashg)
+
+<div className="anvil-newsletter-figure" style={{ width: 600, maxWidth: "100%", margin: "16px auto" }}>
+<Figure
+  src="/consortia/news/newsletter-december-2026/gregor-ashg.webp"
+  alt="A presenter discusses GREGoR goals with attendees at the ASHG ancillary session."
+  width={600}
+  caption="The GREGoR ancillary session at ASHG, supported by GREGoR and AnVIL."
+/>
+</div>
+
+### Put your models to the test in the CM4AI-AnVIL Cell Map Prediction DREAM Challenge
+
+A protein’s location within a cell provides important clues to its function. The CM4AI-AnVIL Cell Map Prediction DREAM Challenge asks participants to develop models that predict these locations using protein sequences and reference microscopy images.
+
+Teams will generate predicted images of target proteins, bringing molecular information and cellular organization into the same modeling task. The challenge combines Cell Maps for AI data with AnVIL’s computing resources to support reproducible model development and evaluation.
+
+Interested in contributing? The challenge is scheduled to run through February 1, 2027. Explore the participation requirements, available resources, and award opportunities.
+
+[Find your starting point for the DREAM Challenge](/events/cm4ai-anvil2026-dream-challenge)
+
+### Help shape AnVIL through the 2026 State of the AnVIL poll
+
+Think about the last time you used AnVIL. What helped you move forward, and what took more effort than it should have?
+
+Share your perspective through the State of the AnVIL community poll. Your experiences can help identify priorities for tools, training, and support. Whether you use AnVIL regularly or are still getting started, we’d like to hear what would make the platform more useful for your research.
+
+[Take the State of the AnVIL](https://anviloutreach.fredhutch.org/sota2026/)
+
+## Stay connected
+
+**See what’s possible.** Join the monthly AnVIL Demos for practical demonstrations, questions, and discussion. [Find demos and upcoming events](/events).
+
+**Work through a question.** Visit the [AnVIL help forum](https://help.anvilproject.org/) to find answers, ask for guidance, and exchange ideas.
+
+**Keep exploring.** Discover more resources, announcements, and community stories on [AnVIL News](/news).
