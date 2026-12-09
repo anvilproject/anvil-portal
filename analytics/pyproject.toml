@@ -1,0 +1,12 @@
+[project]
+name = "anvil-portal-analytics"
+version = "0.0.0"
+description = "Environment for generating the AnVIL Portal's static analytics site."
+requires-python = ">=3.12"
+dependencies = ["analytics"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+analytics = { git = "https://github.com/DataBiosphere/data-browser.git", tag = "analytics-6.1.0", subdirectory = "analytics/analytics_package" }

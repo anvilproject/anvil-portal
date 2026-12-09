@@ -72,3 +72,7 @@ def extract_names(source_file_name, names_file_name, info_file_name=None):
 
 
 	get_names()
+
+
+if __name__ == "__main__":
+	extract_names("consent_abbrev_mapping.tsv", "disease_abbrev_mapping.tsv")
