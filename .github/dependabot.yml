@@ -16,16 +16,16 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-  # Python dependencies of the analytics scripts
-  - package-ecosystem: "pip"
+  # Python dependencies of the analytics scripts, in `pyproject.toml` and `uv.lock`
+  - package-ecosystem: "uv"
     directory: "/analytics"
     schedule:
       interval: "monthly"
     cooldown:
       default-days: 7
     open-pull-requests-limit: 100
-  # Python dependencies of the disease-codes scripts
-  - package-ecosystem: "pip"
+  # Python dependencies of the disease-codes scripts, in `pyproject.toml` and `uv.lock`
+  - package-ecosystem: "uv"
     directory: "/scripts/disease-codes"
     schedule:
       interval: "monthly"
