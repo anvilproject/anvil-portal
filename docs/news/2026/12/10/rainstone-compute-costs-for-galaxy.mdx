@@ -1,0 +1,55 @@
+---
+title: 'Rainstone: compute cost reporting for Galaxy on AnVIL'
+description: 'Rainstone reports the estimated compute cost of Galaxy jobs, tools and workflow runs within minutes, and can pause new Batch jobs at a user-set spending limit.'
+date: 2026-12-10
+featured: true
+---
+
+<NewsHero {...frontmatter} />
+
+Galaxy on AnVIL now includes **Rainstone**, an app that reports the estimated compute cost of Galaxy analyses within minutes of the work being done. It opens from the **$** icon in Galaxy's top bar.
+
+Rainstone covers Galaxy workloads only. Other AnVIL apps, such as Jupyter or RStudio, are not included in its reports.
+
+## Costs in Galaxy terms
+
+Google Cloud bills for virtual machines, CPU hours and Batch jobs. Researchers working in Galaxy think in terms of tools, jobs and workflows. Rainstone links the two and reports costs by Galaxy job, by tool and by workflow run. Typical questions it answers:
+
+- What has my work cost since I started Galaxy today?
+- What did yesterday's RNA-seq workflow run cost, from start to finish?
+- Which tools account for most of this month's compute?
+- How much did that one large alignment job cost?
+
+A workflow run is reported with its total cost and a breakdown by step. Jobs that run on the Galaxy server itself, rather than on Batch, add no extra cost and are labelled that way. The cost of the Galaxy server is reported on its own.
+
+![Rainstone overview of Batch compute and Galaxy server cost](/consortia/news/rainstone-overview.png)
+
+## Near instant, not next week
+
+Cost data in Google's billing reports usually appears 24 hours or more after the work was done. Rainstone estimates cost while jobs run and as they finish, and a job's cost typically appears in the app within a few minutes.
+
+Validated against Google's billing on over 30,000 Galaxy jobs and hundreds of dollars of compute, Rainstone's estimates are typically within half a percent of Google's billed compute cost.
+
+![A workflow run with its cost broken down by step](/consortia/news/rainstone-workflow-run.png)
+
+## Batch spending limit
+
+Analyses occasionally cost more than planned, for example when a workflow is run on a much larger dataset than intended. The Batch spending limit is meant to stop such runaway costs early and to make compute budgets more predictable.
+
+The limit is set in Rainstone with **Set a Batch spend limit**. When estimated Batch spending approaches it, Galaxy stops sending new jobs to Batch and posts a notification. Jobs already running on Batch can either finish or be stopped, depending on the option chosen with the limit. Raising or turning off the limit lets the waiting jobs continue. Jobs on the Galaxy server are not affected.
+
+No limit is active until one is set.
+
+![Setting a Batch spend limit](/consortia/news/rainstone-batch-spend-limit.png)
+
+## The fine print, in large print
+
+Rainstone is an estimator, not an accountant. Think of it as a friend with a calculator who watched your whole analysis: quick, attentive and nearly always right, but not the one who sends the invoice. That is still Google. The two usually differ by a few cents. Now and then a job's cost data goes missing, and Rainstone owns up ("N jobs need cost data") rather than quietly calling it $0.00.
+
+Rainstone covers compute only. Storage, network traffic, discounts, credits and taxes stay with Google's billing reports.
+
+The spending limit is best effort too. Rainstone needs several minutes to see what Batch is doing, and stopping jobs takes a few minutes more, so final spending can end up somewhat above the limit. This is more likely when running jobs are allowed to finish. The limit is an early warning, not a guarantee.
+
+## Get started
+
+Rainstone is included in new Galaxy on AnVIL environments. The [getting started with Galaxy on AnVIL guide](/learn/run-interactive-analyses/getting-started-with-galaxy) describes how to launch Galaxy from an AnVIL workspace.
