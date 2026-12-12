@@ -15,6 +15,11 @@
     "change": -0.4540880503144654
   },
   {
+    "link": "https://duos.org/datalibrary/AnVIL",
+    "clicks": 23,
+    "change": 0.13174603174603172
+  },
+  {
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/Germline-SNPs-Indels-GATK4-hg38",
     "clicks": 20,
     "change": null
@@ -23,11 +28,6 @@
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/Somatic-CNVs-GATK4",
     "clicks": 20,
     "change": 19.666666666666664
-  },
-  {
-    "link": "https://duos.org/datalibrary/AnVIL",
-    "clicks": 20,
-    "change": 0.033333333333333215
   },
   {
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/InferCNV_SCP_scRNA-seq",
@@ -98,11 +98,6 @@
     "link": "https://dockstore.org/organizations/anvil",
     "clicks": 4,
     "change": -0.17333333333333334
-  },
-  {
-    "link": "https://duos.org/datalibrary/anvil",
-    "clicks": 3,
-    "change": 2.1
   },
   {
     "link": "https://duos.org/studies/204",

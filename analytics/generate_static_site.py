@@ -8,6 +8,7 @@ from analytics.static_site import generate_site
 from constants import (
     ANVIL_PORTAL_ID,
     ANALYTICS_START,
+    CASE_INSENSITIVE_LINK_HOSTS,
     CURRENT_MONTH,
     EXCLUDE_BOT_TRAFFIC_DATES,
     HISTORIC_UA_DATA_PATH,
@@ -56,6 +57,7 @@ def main():
         # The property doesn't define the custom dimensions these queries need.
         filter_selections=False,
         file_downloads=False,
+        case_insensitive_link_hosts=CASE_INSENSITIVE_LINK_HOSTS,
     )
 
 

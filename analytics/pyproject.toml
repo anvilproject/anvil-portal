@@ -9,4 +9,4 @@ dependencies = ["analytics"]
 package = false
 
 [tool.uv.sources]
-analytics = { git = "https://github.com/DataBiosphere/data-browser.git", tag = "analytics-6.1.3", subdirectory = "analytics/analytics_package" }
+analytics = { git = "https://github.com/DataBiosphere/data-browser.git", tag = "analytics-6.2.0", subdirectory = "analytics/analytics_package" }
