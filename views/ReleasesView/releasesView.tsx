@@ -22,9 +22,9 @@ export const ReleasesView = (props: PageProps): JSX.Element => {
       <SectionHero {...props} />
       <SectionContent
         content={
-          <Stack gap={8} useFlexGap>
+          <Stack spacing={8} useFlexGap>
             {[...releasesByYear].map(([year, releases]) => (
-              <Stack key={year} gap={4} useFlexGap>
+              <Stack key={year} spacing={4} useFlexGap>
                 <Typography
                   component="h3"
                   variant={TYPOGRAPHY_PROPS.VARIANT.HEADING_SMALL}
@@ -34,7 +34,7 @@ export const ReleasesView = (props: PageProps): JSX.Element => {
                 {releases.map((release) => (
                   <StyledCard key={release.id} id={release.id} elevation={1}>
                     <CardActionArea cardUrl={release.url}>
-                      <Stack gap={0} useFlexGap>
+                      <Stack>
                         <CardSecondaryText>
                           {release.dateLabel}
                         </CardSecondaryText>

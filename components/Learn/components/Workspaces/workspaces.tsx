@@ -1,15 +1,14 @@
-import { Grid } from "@mui/material";
+import { Stack } from "@mui/material";
 import { JSX } from "react";
 import { CARDS as WORKSPACES } from "../../../Home/components/Section/components/SectionWorkspaces/common/content";
 import { Card } from "../../../Home/components/Section/components/SectionWorkspaces/components/Workspaces/components/Card/card";
-import { GRID_PROPS } from "./contants";
 
 export const Workspaces = (): JSX.Element => {
   return (
-    <Grid {...GRID_PROPS} sx={{ gap: 4, my: 6 }}>
+    <Stack sx={{ gap: 4, my: 6 }}>
       {WORKSPACES.map((card, index) => (
         <Card key={index} card={card} />
       ))}
-    </Grid>
+    </Stack>
   );
 };

@@ -19,14 +19,14 @@
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "dependencies": {
-    "@databiosphere/findable-ui": "^64.0.0",
+    "@databiosphere/findable-ui": "^65.0.0",
     "@emotion/react": "^11",
     "@emotion/server": "^11",
     "@emotion/styled": "^11",
     "@mdx-js/loader": "^3.0.1",
     "@mdx-js/react": "^3.0.1",
-    "@mui/icons-material": "^7",
-    "@mui/material": "^7",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
     "@mui/material-nextjs": "^9",
     "@next/mdx": "^16.4.5",
     "@observablehq/plot": "^0.6.17",

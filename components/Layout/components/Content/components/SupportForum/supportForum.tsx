@@ -18,9 +18,11 @@ export const SupportForum = (): JSX.Element => {
       <Typography
         component="p"
         color={TYPOGRAPHY_PROPS.COLOR.INK_LIGHT}
-        mb={4}
-        mt={1}
         variant={TYPOGRAPHY_PROPS.VARIANT.BODY_LARGE_400_2_LINES}
+        sx={{
+          mb: 4,
+          mt: 1,
+        }}
       >
         Be sure to check out the AnVIL Community for support, plus tips & tricks
         from our users and much more.

@@ -3,8 +3,6 @@ import { GridProps, TypographyProps } from "@mui/material";
 
 export const GRID_PROPS: Partial<GridProps> = {
   container: true,
-  direction: { sm: "row", xs: "column" },
-  gap: 4,
   spacing: 4,
 };
 
