@@ -210,7 +210,7 @@ For detailed information about creating and modifying site content, refer to the
 
 ## Important Notes
 
-- The required Node.js version is in `.nvmrc`, and `engines` in package.json pins the same version
+- The required Node.js version is in `.nvmrc`; `engines` in package.json allows Node 26, and `.npmrc` sets `engine-strict=true`, so npm refuses to install on another major version
 - The project uses Next.js static export (generates static HTML)
 - MDX is used extensively for content pages
 - Material-UI v9 is a major dependency - follow MUI patterns
