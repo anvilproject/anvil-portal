@@ -688,6 +688,7 @@ function toYamlFormat(publications) {
 function isExecutedDirectly(entryPath) {
   // With `node -e` or stdin input, argv[1] is undefined, "-" or the first extra argument, which may name no file
   return (
+    entryPath !== undefined &&
     existsSync(entryPath) &&
     realpathSync(entryPath) === fileURLToPath(import.meta.url)
   );
