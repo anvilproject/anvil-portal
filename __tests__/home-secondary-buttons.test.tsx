@@ -7,7 +7,9 @@ import { SectionHero } from "../components/Home/components/Section/components/Se
 import { mergeAppTheme } from "../theme/theme";
 
 const OUTLINED = "MuiButton-outlined";
+const PRIMARY = "MuiButton-colorPrimary";
 const SECONDARY = "MuiButton-colorSecondary";
+const TEXT = "MuiButton-text";
 const THEME = mergeAppTheme();
 
 /**
@@ -47,5 +49,13 @@ describe("home page secondary buttons", () => {
     renderWithTheme(<SectionDatasets />);
     expect(getButton("Consortia Roadmap")).toHaveClass(OUTLINED, SECONDARY);
     expect(getButton("Contribute Data")).toHaveClass(OUTLINED, SECONDARY);
+  });
+});
+
+// datasets.styles.ts hides "Show More" at desktop width by selecting these classes, so a renamed class would show it
+describe("home page datasets Show More button", () => {
+  it("renders with the text and primary classes its styles select", () => {
+    renderWithTheme(<SectionDatasets />);
+    expect(getButton("Show More")).toHaveClass(TEXT, PRIMARY);
   });
 });
