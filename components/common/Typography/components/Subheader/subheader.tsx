@@ -12,8 +12,10 @@ export const Subheader = ({ children }: SubheaderProps): JSX.Element => {
       component="div"
       color={TYPOGRAPHY_PROPS.COLOR.INK_LIGHT}
       variant={TYPOGRAPHY_PROPS.VARIANT.BODY_SMALL_400_2_LINES}
-      mb={4}
-      mt={2}
+      sx={{
+        mb: 4,
+        mt: 2,
+      }}
     >
       {children}
     </Typography>

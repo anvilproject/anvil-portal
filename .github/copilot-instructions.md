@@ -8,7 +8,7 @@ This repository contains the front-facing AnVIL (Analysis, Visualization, and In
 
 - **Framework**: Next.js 16 with React 19
 - **Language**: TypeScript (strict mode enabled)
-- **Styling**: Emotion (CSS-in-JS) with Material-UI (MUI) v7
+- **Styling**: Emotion (CSS-in-JS) with Material-UI (MUI) v9
 - **Content**: MDX for documentation and content pages
 - **Build Tools**: Node.js 22.13.0, npm
 - **Code Quality**: ESLint, Prettier, Husky for pre-commit hooks
@@ -213,7 +213,7 @@ For detailed information about creating and modifying site content, refer to the
 - Node.js version 22.13.0 is required (specified in `engines` in package.json)
 - The project uses Next.js static export (generates static HTML)
 - MDX is used extensively for content pages
-- Material-UI v7 is a major dependency - follow MUI patterns
+- Material-UI v9 is a major dependency - follow MUI patterns
 - Analytics are integrated via Google Tag Manager
 - The site supports multiple environments (dev/prod) with different configurations
 - Sanitize any untrusted HTML to prevent XSS vulnerabilities: render Markdown, and the raw HTML in it, with findable-ui's `MarkdownRenderer`, which sanitizes it
