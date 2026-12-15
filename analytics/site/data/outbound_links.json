@@ -1,8 +1,8 @@
 [
   {
     "link": "https://anvil.terra.bio/#workspaces",
-    "clicks": 74,
-    "change": -0.16884057971014488
+    "clicks": 77,
+    "change": -0.2199346405228758
   },
   {
     "link": "https://synapse.org/CM4AI_DREAM",
@@ -15,6 +15,11 @@
     "change": -0.4540880503144654
   },
   {
+    "link": "https://duos.org/datalibrary/AnVIL",
+    "clicks": 23,
+    "change": 0.13174603174603172
+  },
+  {
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/Germline-SNPs-Indels-GATK4-hg38",
     "clicks": 20,
     "change": null
@@ -22,7 +27,7 @@
   {
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/Somatic-CNVs-GATK4",
     "clicks": 20,
-    "change": null
+    "change": 19.666666666666664
   },
   {
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/InferCNV_SCP_scRNA-seq",
@@ -32,22 +37,32 @@
   {
     "link": "https://anvil.terra.bio/#workspaces/help-gatk/Hail-Notebook-Tutorials",
     "clicks": 18,
-    "change": null
+    "change": 17.599999999999998
   },
   {
     "link": "https://anvil.terra.bio/#workspaces/featured-workspaces-hca/HCA_Optimus_Pipeline",
     "clicks": 15,
-    "change": null
+    "change": 14.5
   },
   {
-    "link": "https://duos.org/datalibrary/AnVIL",
-    "clicks": 7,
-    "change": -0.39722222222222225
+    "link": "https://github.com/anvilproject",
+    "clicks": 12,
+    "change": -0.22499999999999998
   },
   {
     "link": "https://auth.nih.gov/settings2/profile/loadIdentities",
     "clicks": 7,
     "change": 6.233333333333333
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/360028235911-How-to-register-for-a-Terra-account",
+    "clicks": 7,
+    "change": -0.5745098039215686
+  },
+  {
+    "link": "https://www.genome.gov/",
+    "clicks": 7,
+    "change": -0.09583333333333333
   },
   {
     "link": "https://accounts.google.com/signup/v2/webcreateaccount?flowName=GlifWebSignIn&flowEntry=SignUp",
@@ -60,9 +75,14 @@
     "change": -0.523076923076923
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/articles/360028235911-How-to-register-for-a-Terra-account",
+    "link": "https://gregorconsortium.org/",
     "clicks": 5,
-    "change": -0.6309523809523809
+    "change": 0.7222222222222221
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/30873545719451-How-to-access-GTEx-data-in-Terra",
+    "clicks": 5,
+    "change": -0.4833333333333334
   },
   {
     "link": "https://www.genome.gov/staff/Chris-Wellington-BS",
@@ -70,24 +90,19 @@
     "change": 1.583333333333333
   },
   {
-    "link": "https://dockstore.org/organizations/anvil",
-    "clicks": 4,
-    "change": -0.17333333333333334
-  },
-  {
     "link": "https://cm4ai.org/",
     "clicks": 4,
     "change": -0.3111111111111111
   },
   {
-    "link": "https://duos.org/datalibrary/AnVIL",
+    "link": "https://dockstore.org/organizations/anvil",
     "clicks": 4,
-    "change": null
+    "change": -0.17333333333333334
   },
   {
-    "link": "https://anvil.terra.bio/#workspaces",
+    "link": "https://duos.org/studies/204",
     "clicks": 3,
-    "change": -0.69
+    "change": null
   },
   {
     "link": "https://support.terra.bio/hc/en-us/articles/360029186611-Setting-up-a-Google-account-with-a-non-Goog",
@@ -100,9 +115,19 @@
     "change": null
   },
   {
+    "link": "https://www.genome.gov/staff/Shurjo-K-Sen-PhD",
+    "clicks": 3,
+    "change": 2.1
+  },
+  {
     "link": "https://www.genome.gov/staff/Valentina-Di-Francesco-MS",
     "clicks": 3,
     "change": 2.1
+  },
+  {
+    "link": "https://www.intlpag.org/2025/",
+    "clicks": 3,
+    "change": 0.55
   },
   {
     "link": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000424.v10.p2",
@@ -115,47 +140,22 @@
     "change": null
   },
   {
-    "link": "https://gregorconsortium.org/",
-    "clicks": 3,
-    "change": null
-  },
-  {
-    "link": "https://duos.org/studies/204",
-    "clicks": 3,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/staff/Shurjo-K-Sen-PhD",
-    "clicks": 3,
-    "change": 2.1
-  },
-  {
-    "link": "https://www.intlpag.org/2025/",
-    "clicks": 3,
-    "change": 0.55
-  },
-  {
-    "link": "https://doi.org/10.1016/j.ajhg.2026.07.010",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://doi.org/10.1038/s43586-026-00519-x",
-    "clicks": 2,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://duos.org/datalibrary/AnVIL",
-    "clicks": 2,
-    "change": 1.0666666666666664
-  },
-  {
-    "link": "https://support.terra.bio/hc/en-us/articles/360028235911-How-to-register-for-a-Terra-account",
+    "link": "https://biodata-ascent.github.io/#schedule",
     "clicks": 2,
     "change": -0.3111111111111111
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/sections/360006866192-New-users-overview",
+    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdK_r1DTb_bBUiG9IvY5hwJ4Y-LHoaXk-E4L98MRcLR2TTtcQ/viewform",
+    "clicks": 2,
+    "change": -0.5866666666666667
+  },
+  {
+    "link": "https://doi.org/10.1016/j.ajhg.2026.07.010",
+    "clicks": 2,
+    "change": 1.0666666666666664
+  },
+  {
+    "link": "https://doi.org/10.1038/s43586-026-00519-x",
     "clicks": 2,
     "change": 0.033333333333333215
   },
@@ -165,34 +165,9 @@
     "change": -0.3111111111111111
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/articles/30873545719451-How-to-access-GTEx-data-in-Terra",
-    "clicks": 2,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://duos.org/datalibrary/anvil",
+    "link": "https://gtexportal.org/home/home/news?id=610",
     "clicks": 2,
     "change": null
-  },
-  {
-    "link": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003499.v1.p1",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://biodata-ascent.github.io/#schedule",
-    "clicks": 2,
-    "change": -0.3111111111111111
   },
   {
     "link": "https://pag.confex.com/pag/32/registration/index.cgi",
@@ -207,22 +182,12 @@
   {
     "link": "https://support.terra.bio/hc/en-us/articles/32634034451099-RAS-Integration-for-AnVIL-Data-Released-3",
     "clicks": 2,
-    "change": -0.6555555555555556
+    "change": -0.7047619047619047
   },
   {
-    "link": "https://duos.org/datalibrary/AnVIL",
+    "link": "https://support.terra.bio/hc/en-us/sections/360006866192-New-users-overview",
     "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://support.terra.bio/hc/en-us/articles/30873545719451-How-to-access-GTEx-data-in-Terra",
-    "clicks": 2,
-    "change": null
-  },
-  {
-    "link": "https://duos.org/datalibrary/AnVIL",
-    "clicks": 2,
-    "change": null
+    "change": 0.033333333333333215
   },
   {
     "link": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000979.v4.p2",
@@ -230,8 +195,53 @@
     "change": 1.0666666666666664
   },
   {
-    "link": "https://gtexportal.org/home/home/news?id=610",
+    "link": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003499.v1.p1",
     "clicks": 2,
+    "change": null
+  },
+  {
+    "link": "https://www.nih.gov/",
+    "clicks": 2,
+    "change": null
+  },
+  {
+    "link": "https://anvil.terra.bio/#billing",
+    "clicks": 1,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://card.nih.gov/research-programs/long-read-sequencing",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://cloud.google.com/billing/docs/how-to-manage-billing-account#create_a_new_billing_account",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://cloud.google.com/compute/all-pricing#top_of_page",
+    "clicks": 1,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://cloud.google.com/storage/pricing#network-egress",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://cloud.google.com/storage/pricing#storage-pricing",
+    "clicks": 1,
+    "change": -0.4833333333333334
+  },
+  {
+    "link": "https://console.cloud.google.com/billing",
+    "clicks": 1,
+    "change": -0.6555555555555556
+  },
+  {
+    "link": "https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001616.v2.p2/#study",
+    "clicks": 1,
     "change": null
   },
   {
@@ -240,132 +250,12 @@
     "change": 0.033333333333333215
   },
   {
-    "link": "https://github.com/anvilproject/anvil-portal/releases/tag/v2.44.0",
+    "link": "https://docs.google.com/presentation/d/16vkgy8lp0M1liE0s8FdsjGXMWQu5_t6-0xOMFsF__Ro",
     "clicks": 1,
     "change": null
   },
   {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.genome.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.nih.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://emerge-network.org/",
-    "clicks": 1,
-    "change": 0.033333333333333215
-  },
-  {
-    "link": "https://duos.org/datalibrary/AnVIL",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://github.com/anvilproject/anvil-portal/issues/new/?template=submit-event.md",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://forms.gle/7CcaLE9AM7FrYqpP7",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://twitter.com/hashtag/anvildemos",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.youtube.com/playlist?list=PL6aYJ_0zJ4uC978C57P3TgAAfB38uy58E",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://zoom.us/meeting/register/UDYsfoe6QhGqhOM3sZ6F5g",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://www.ashg.org/meetings/2025meeting",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://meetings.cshl.edu/meetings.aspx?meet=DATA&year=26",
+    "link": "https://docs.google.com/spreadsheets/d/18iFT3O3afrpWYtee64V4G7cqyQawISIDS72dlEcMkL4/edit?gid=2137292",
     "clicks": 1,
     "change": 0.033333333333333215
   },
@@ -390,34 +280,24 @@
     "change": null
   },
   {
-    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdK_r1DTb_bBUiG9IvY5hwJ4Y-LHoaXk-E4L98MRcLR2TTtcQ/viewform",
-    "clicks": 1,
-    "change": -0.7416666666666667
-  },
-  {
-    "link": "https://jupyter.org/",
+    "link": "https://duos.org/studies/201",
     "clicks": 1,
     "change": null
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/community/topics",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cloud.google.com/storage/pricing#network-egress",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cloud.google.com/compute/all-pricing#top_of_page",
+    "link": "https://emerge-network.org/",
     "clicks": 1,
     "change": 0.033333333333333215
   },
   {
-    "link": "https://cloud.google.com/storage/pricing#storage-pricing",
+    "link": "https://forms.gle/7CcaLE9AM7FrYqpP7",
     "clicks": 1,
-    "change": 0.033333333333333215
+    "change": null
+  },
+  {
+    "link": "https://github.com/anvilproject/anvil-docker",
+    "clicks": 1,
+    "change": null
   },
   {
     "link": "https://github.com/anvilproject/anvil-portal/blob/040e5469744bc50d3ea2a107dde803bf2e24e500/content/l",
@@ -425,9 +305,44 @@
     "change": null
   },
   {
-    "link": "https://docs.google.com/forms/d/e/1FAIpQLSdK_r1DTb_bBUiG9IvY5hwJ4Y-LHoaXk-E4L98MRcLR2TTtcQ/viewform",
+    "link": "https://github.com/anvilproject/anvil-portal/issues/new/?template=submit-event.md",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://github.com/anvilproject/anvil-portal/releases/tag/v2.44.0",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://gtexportal.org/home/aboutDGtex",
+    "clicks": 1,
+    "change": -0.6555555555555556
+  },
+  {
+    "link": "https://gtexportal.org/home/aboutNHPdGtex",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://humanpangenome.org/year-1-sequencing-data-release/",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://jupyter.org/",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://meetings.cshl.edu/meetings.aspx?meet=DATA&year=26",
     "clicks": 1,
     "change": 0.033333333333333215
+  },
+  {
+    "link": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r4.pdf",
+    "clicks": 1,
+    "change": -0.7416666666666667
   },
   {
     "link": "https://osp.od.nih.gov/wp-content/uploads/IC_GPAs.pdf",
@@ -435,19 +350,44 @@
     "change": null
   },
   {
-    "link": "https://www.genome.gov/about-nhgri/Policies-Guidance/Genomic-Data-Sharing#contacts",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/31068700/",
     "clicks": 1,
     "change": null
   },
   {
-    "link": "https://duos.org/datalibrary/AnVIL",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/39468210/",
     "clicks": 1,
     "change": null
   },
   {
-    "link": "https://docs.google.com/spreadsheets/d/18iFT3O3afrpWYtee64V4G7cqyQawISIDS72dlEcMkL4/edit?gid=2137292",
+    "link": "https://seqr.broadinstitute.org/faq/",
     "clicks": 1,
     "change": 0.033333333333333215
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/34596321862427",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/34607573660827-Part-3-Export-AnVIL-data-to-Terra-for-ana",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra-GCP",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/360026775691-Managing-data-privacy-and-access-with-Autho",
+    "clicks": 1,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://support.terra.bio/hc/en-us/articles/360029186611-How-to-set-up-a-Terra-account-with-a-non-Go",
+    "clicks": 1,
+    "change": null
   },
   {
     "link": "https://support.terra.bio/hc/en-us/articles/360042670651-Best-practices-for-sharing-and-protecting-d",
@@ -460,43 +400,83 @@
     "change": null
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/articles/360026182251-How-to-set-up-billing-in-Terra-GCP",
+    "link": "https://support.terra.bio/hc/en-us/community/topics",
     "clicks": 1,
     "change": null
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/articles/360029186611-How-to-set-up-a-Terra-account-with-a-non-Go",
+    "link": "https://terra.bio/introducing-the-all-of-us-anvil-imputation-service",
     "clicks": 1,
-    "change": null
+    "change": -0.7416666666666667
   },
   {
-    "link": "https://www.nih.gov/",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://cloud.google.com/billing/docs/how-to-manage-billing-account#create_a_new_billing_account",
-    "clicks": 1,
-    "change": null
-  },
-  {
-    "link": "https://anvil.terra.bio/#billing",
+    "link": "https://terra.bio/terra-details/",
     "clicks": 1,
     "change": 0.033333333333333215
   },
   {
-    "link": "https://console.cloud.google.com/billing",
+    "link": "https://twitter.com/hashtag/anvildemos",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://www.ashg.org/meetings/2025meeting",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://www.avahoffman.com/",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://www.broadinstitute.org/bios/anthony-philippakis-0",
     "clicks": 1,
     "change": 0.033333333333333215
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/articles/30873545719451-How-to-access-GTEx-data-in-Terra",
+    "link": "https://www.fedramp.gov/",
     "clicks": 1,
-    "change": -0.8708333333333333
+    "change": null
   },
   {
-    "link": "https://support.terra.bio/hc/en-us/articles/360026775691-Managing-data-privacy-and-access-with-Autho",
+    "link": "https://www.genome.gov/about-nhgri/Policies-Guidance/Genomic-Data-Sharing#contacts",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://www.genome.gov/staff/Elena-Ghanaim-MA",
     "clicks": 1,
     "change": 0.033333333333333215
+  },
+  {
+    "link": "https://www.genome.gov/staff/robb-rowley-md",
+    "clicks": 1,
+    "change": 0.033333333333333215
+  },
+  {
+    "link": "https://www.genomeweb.com/sequencing/nih-researchers-deploy-nanopore-sequencing-large-scale-alzheime",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://www.heart.org/en/about-us/jennifer-hall",
+    "clicks": 1,
+    "change": -0.4833333333333334
+  },
+  {
+    "link": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001300.v5.p1",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://www.youtube.com/playlist?list=PL6aYJ_0zJ4uC978C57P3TgAAfB38uy58E",
+    "clicks": 1,
+    "change": null
+  },
+  {
+    "link": "https://zoom.us/meeting/register/UDYsfoe6QhGqhOM3sZ6F5g",
+    "clicks": 1,
+    "change": null
   }
 ]

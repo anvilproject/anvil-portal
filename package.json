@@ -19,14 +19,14 @@
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "dependencies": {
-    "@databiosphere/findable-ui": "^64.0.0",
+    "@databiosphere/findable-ui": "^65.0.0",
     "@emotion/react": "^11",
     "@emotion/server": "^11",
     "@emotion/styled": "^11",
     "@mdx-js/loader": "^3.0.1",
     "@mdx-js/react": "^3.0.1",
-    "@mui/icons-material": "^7",
-    "@mui/material": "^7",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
     "@mui/material-nextjs": "^9",
     "@next/mdx": "^16.4.5",
     "@observablehq/plot": "^0.6.17",
@@ -69,7 +69,7 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
     "@types/jest": "^30.0.0",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/react-gtm-module": "^2",
@@ -97,7 +97,7 @@
     "typescript": "^5.9.3"
   },
   "engines": {
-    "node": "22.13.0"
+    "node": "^26.0.0"
   },
   "overrides": {
     "@jest/reporters@^30": {
@@ -113,5 +113,11 @@
     "test-exclude@^7": {
       "glob": "^14.0.6"
     }
+  },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "esbuild": false,
+    "fsevents": false,
+    "unrs-resolver": false
   }
 }
