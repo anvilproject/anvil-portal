@@ -1,5 +1,38 @@
 # Changelog
 
+## [2.44.2](https://github.com/anvilproject/anvil-portal/compare/v2.44.1...v2.44.2) (2026-12-15)
+
+
+### Chores
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#4372](https://github.com/anvilproject/anvil-portal/issues/4372)) ([15a8ed7](https://github.com/anvilproject/anvil-portal/commit/15a8ed7d71e1ea6675ddffb22ef80c09b866ac17))
+* **deps:** bump dompurify from 3.4.17 to 3.5.1 ([#4383](https://github.com/anvilproject/anvil-portal/issues/4383)) ([bab2db3](https://github.com/anvilproject/anvil-portal/commit/bab2db35d3fd20209c90a65b3ca0cd9fd69671a1))
+* drop husky's deprecated hook lines and make the gitleaks check exit on its own ([#4378](https://github.com/anvilproject/anvil-portal/issues/4378)) ([#4379](https://github.com/anvilproject/anvil-portal/issues/4379)) ([4e25003](https://github.com/anvilproject/anvil-portal/commit/4e25003e955c06021b3c04e1601627095477aa37))
+* move analytics and disease-codes from pip to uv ([#4382](https://github.com/anvilproject/anvil-portal/issues/4382)) ([#4386](https://github.com/anvilproject/anvil-portal/issues/4386)) ([365e58b](https://github.com/anvilproject/anvil-portal/commit/365e58b57fd85e9cf6f8ab17fa4c4fa5395b755d))
+* move the analytics report to `analytics-6.1.0` and November 2026 ([#4377](https://github.com/anvilproject/anvil-portal/issues/4377)) ([#4388](https://github.com/anvilproject/anvil-portal/issues/4388)) ([9aec47e](https://github.com/anvilproject/anvil-portal/commit/9aec47eb7b89d36d8b42111e9448dc48b36be32e))
+* move the analytics report to `analytics-6.2.0` and regenerate November 2026 ([#4408](https://github.com/anvilproject/anvil-portal/issues/4408)) ([d7c97a2](https://github.com/anvilproject/anvil-portal/commit/d7c97a2d74a7221afed4302581e4d62fa87f6dd0))
+* move to Node 26 ([#4406](https://github.com/anvilproject/anvil-portal/issues/4406)) ([#4412](https://github.com/anvilproject/anvil-portal/issues/4412)) ([cfea7d0](https://github.com/anvilproject/anvil-portal/commit/cfea7d076093f2013cce07edaf73765ec6fe2cd0))
+* remove the unused `isomorphic-dompurify` dependency ([#4384](https://github.com/anvilproject/anvil-portal/issues/4384)) ([#4387](https://github.com/anvilproject/anvil-portal/issues/4387)) ([acbf97a](https://github.com/anvilproject/anvil-portal/commit/acbf97a6030bac97d570a7446699c14f163c285b))
+* replace `esrun` with `tsx` in npm scripts ([#4349](https://github.com/anvilproject/anvil-portal/issues/4349)) ([#4381](https://github.com/anvilproject/anvil-portal/issues/4381)) ([09bc47b](https://github.com/anvilproject/anvil-portal/commit/09bc47b688c8079ca6ae4ff0b3ed43372986d4d8))
+* run gitleaks first in the pre-commit hook and fail when it is missing ([#4374](https://github.com/anvilproject/anvil-portal/issues/4374)) ([54df724](https://github.com/anvilproject/anvil-portal/commit/54df724b488e333e90fff567542794d742a64b2b))
+* update `glob` to 14 for GHSA-qxr8-q827-836c and GHSA-c6wh-w8c3-cv3g ([#4373](https://github.com/anvilproject/anvil-portal/issues/4373)) ([#4389](https://github.com/anvilproject/anvil-portal/issues/4389)) ([8de633d](https://github.com/anvilproject/anvil-portal/commit/8de633d35d01e1d2adece278721c1c50a3e3d280))
+* update `minimatch` to 11 for GHSA-g3hv-75wg-m249 ([#4345](https://github.com/anvilproject/anvil-portal/issues/4345)) ([#4371](https://github.com/anvilproject/anvil-portal/issues/4371)) ([4f19ec6](https://github.com/anvilproject/anvil-portal/commit/4f19ec6f953b8eeea5439d8040c4b2cfd951cd3d))
+* upgrade `@databiosphere/findable-ui` to 65 and MUI to 9 ([#4410](https://github.com/anvilproject/anvil-portal/issues/4410)) ([#4411](https://github.com/anvilproject/anvil-portal/issues/4411)) ([adc03ce](https://github.com/anvilproject/anvil-portal/commit/adc03ce2d520d0d3d6d85798f05f924ca7a99575))
+* upgrade `@databiosphere/findable-ui` to v64 ([#4376](https://github.com/anvilproject/anvil-portal/issues/4376)) ([#4385](https://github.com/anvilproject/anvil-portal/issues/4385)) ([4247b51](https://github.com/anvilproject/anvil-portal/commit/4247b51463e3b39f37f548dacb8e78cf0fb9963e))
+* verify and rename the misnamed `EXCLUDE_PAGES_FILTER` audience filter ([#4102](https://github.com/anvilproject/anvil-portal/issues/4102)) ([#4217](https://github.com/anvilproject/anvil-portal/issues/4217)) ([ca73fa3](https://github.com/anvilproject/anvil-portal/commit/ca73fa36caec194eb834d69b21177ef07a086232))
+
+
+### Content
+
+* add a Using Clinical Data section linking the OMOP launch post to the Clinical Resource page ([97c5a4b](https://github.com/anvilproject/anvil-portal/commit/97c5a4bd0cd6297a3f99f240123befdb80ad09cb))
+* add a Workflows section with the PRS video demo to the Clinical Resource page ([789df64](https://github.com/anvilproject/anvil-portal/commit/789df64f54d205296526f29df6c2111c35b0dc50))
+* add December 2026 AnVIL newsletter ([#4391](https://github.com/anvilproject/anvil-portal/issues/4391)) ([#4392](https://github.com/anvilproject/anvil-portal/issues/4392)) ([89d2dd4](https://github.com/anvilproject/anvil-portal/commit/89d2dd498d3cb674b30a11058d029b762c25753c))
+* add guidance on importing large OMOP tables to the OMOP launch post ([07dc6de](https://github.com/anvilproject/anvil-portal/commit/07dc6de36832b3ce20a1202c141efe7ebc3390f4))
+* add news post announcing Rainstone for Galaxy on AnVIL ([#4404](https://github.com/anvilproject/anvil-portal/issues/4404)) ([#4405](https://github.com/anvilproject/anvil-portal/issues/4405)) ([3d6afbe](https://github.com/anvilproject/anvil-portal/commit/3d6afbe1c34ee9ed7e93780cacedc825eaa30d26))
+* add Rainstone cost reporting and the DREAM Challenge banner to the December 2026 newsletter ([#4391](https://github.com/anvilproject/anvil-portal/issues/4391)) ([#4415](https://github.com/anvilproject/anvil-portal/issues/4415)) ([cca64ae](https://github.com/anvilproject/anvil-portal/commit/cca64ae07ab1832ffd507e1fa053de6adcb10cd6))
+* link the PRS video demo directly instead of its playlist on the Clinical Resource page ([e87dda2](https://github.com/anvilproject/anvil-portal/commit/e87dda21d18c1b7d1f5f033b471917dfee2ba654))
+* update the December 2026 AnVIL newsletter ([#4391](https://github.com/anvilproject/anvil-portal/issues/4391)) ([#4413](https://github.com/anvilproject/anvil-portal/issues/4413)) ([172eabe](https://github.com/anvilproject/anvil-portal/commit/172eabe8a20b22f32e38c57a8d5aced8ceee977e))
+
 ## [2.44.1](https://github.com/anvilproject/anvil-portal/compare/v2.44.0...v2.44.1) (2026-12-01)
 
 
