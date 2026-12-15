@@ -1,5 +1,5 @@
-#!/bin/sh
-. "$(dirname "$0")/_/husky.sh"
+command -v gitleaks >/dev/null 2>&1 || { echo "gitleaks is required to commit: brew install gitleaks" >&2; exit 1; }
+gitleaks git --pre-commit --redact --staged --verbose
 
 echo '🏗️👷 Checking your project before committing'
 

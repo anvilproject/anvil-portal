@@ -1,5 +1,184 @@
 # Changelog
 
+## [2.44.1](https://github.com/anvilproject/anvil-portal/compare/v2.44.0...v2.44.1) (2026-12-01)
+
+
+### Content
+
+* add blog post and data library links to the November 2026 release notes ([#4369](https://github.com/anvilproject/anvil-portal/issues/4369)) ([#4370](https://github.com/anvilproject/anvil-portal/issues/4370)) ([a918555](https://github.com/anvilproject/anvil-portal/commit/a9185553eafbea22306abe83eb500ae82ca0de21))
+* unhide the November 2026 data release blog posts and the Jill Moore Q&A ([#4350](https://github.com/anvilproject/anvil-portal/issues/4350)) ([#4352](https://github.com/anvilproject/anvil-portal/issues/4352)) ([05f0761](https://github.com/anvilproject/anvil-portal/commit/05f0761470d30658ebcf5ad7205a39ff1e38d4aa))
+
+
+### Tests
+
+* cover the tornado, oauthlib, urllib3, certifi, csv-parse and sonarjs updates ([#4346](https://github.com/anvilproject/anvil-portal/issues/4346)) ([#4347](https://github.com/anvilproject/anvil-portal/issues/4347)) ([ee54f16](https://github.com/anvilproject/anvil-portal/commit/ee54f1678c9c8b570e2d78ed95756cd1089c4e1e))
+
+
+### Continuous Integration
+
+* remove the default assignee from the Dependabot config ([#4351](https://github.com/anvilproject/anvil-portal/issues/4351)) ([7fe483b](https://github.com/anvilproject/anvil-portal/commit/7fe483bdbb2847aa936d6b5772cf7cfc03edf853))
+* remove the default assignee from the Dependabot config ([#4353](https://github.com/anvilproject/anvil-portal/issues/4353)) ([7fe483b](https://github.com/anvilproject/anvil-portal/commit/7fe483bdbb2847aa936d6b5772cf7cfc03edf853))
+
+## [2.44.0](https://github.com/anvilproject/anvil-portal/compare/v2.43.1...v2.44.0) (2026-11-30)
+
+
+### Features
+
+* add the AnVIL mailing list sign-up to the home page, footer, News and Events pages ([#4253](https://github.com/anvilproject/anvil-portal/issues/4253)) ([#4254](https://github.com/anvilproject/anvil-portal/issues/4254)) ([224c369](https://github.com/anvilproject/anvil-portal/commit/224c36938e6a9f463fc3b6ddc36712d1669c1f61))
+* let `fetch-citations` keep hand-added publications that don't cite the AnVIL paper ([#4237](https://github.com/anvilproject/anvil-portal/issues/4237)) ([#4239](https://github.com/anvilproject/anvil-portal/issues/4239)) ([a0ca3a8](https://github.com/anvilproject/anvil-portal/commit/a0ca3a85e40ee5928e8dbcf6894875ba6c4bd053))
+* let fetch-citations keep hand-added publications that don't cite the anvil paper ([#4237](https://github.com/anvilproject/anvil-portal/issues/4237)) ([a0ca3a8](https://github.com/anvilproject/anvil-portal/commit/a0ca3a85e40ee5928e8dbcf6894875ba6c4bd053))
+
+
+### Bug Fixes
+
+* make `fetch-citations` fail loudly when a Semantic Scholar or Crossref request fails ([#4234](https://github.com/anvilproject/anvil-portal/issues/4234)) ([#4240](https://github.com/anvilproject/anvil-portal/issues/4240)) ([041a7cf](https://github.com/anvilproject/anvil-portal/commit/041a7cfed64ca7f077a0f088eb96ab2f4c400e76))
+* spot preprints by Crossref `subtype` and label bioRxiv and medRxiv in `fetch-citations` ([#4235](https://github.com/anvilproject/anvil-portal/issues/4235)) ([#4246](https://github.com/anvilproject/anvil-portal/issues/4246)) ([476908b](https://github.com/anvilproject/anvil-portal/commit/476908b73c5249d5ff4257ceca4e77824b5e5d55))
+
+
+### Chores
+
+* **deps-dev:** bump csv-parse from 5.6.0 to 7.0.3 ([#4303](https://github.com/anvilproject/anvil-portal/issues/4303)) ([3f493b7](https://github.com/anvilproject/anvil-portal/commit/3f493b7810ed53d763d63689544a42edb7a61831))
+* **deps-dev:** bump eslint-plugin-sonarjs from 3.0.7 to 4.2.2 ([#4331](https://github.com/anvilproject/anvil-portal/issues/4331)) ([9838b42](https://github.com/anvilproject/anvil-portal/commit/9838b427cd8023d33acd60b4a17a33adea75aba5))
+* **deps:** bump certifi from 2026.7.22 to 2026.11.20 in /analytics ([#4314](https://github.com/anvilproject/anvil-portal/issues/4314)) ([3064905](https://github.com/anvilproject/anvil-portal/commit/306490569d01618bbe0f951157f69bd2b234f95d))
+* **deps:** bump oauthlib from 3.3.1 to 4.0.1 in /analytics ([#4224](https://github.com/anvilproject/anvil-portal/issues/4224)) ([370cc1f](https://github.com/anvilproject/anvil-portal/commit/370cc1fe0c6a6ad29a3a391e9f0270278d633885))
+* **deps:** bump pyasn1 from 0.6.4 to 0.6.5 in /analytics ([#4222](https://github.com/anvilproject/anvil-portal/issues/4222)) ([ca418b2](https://github.com/anvilproject/anvil-portal/commit/ca418b254d396a4293e57b6e51157fe15b857e9c))
+* **deps:** bump tornado from 6.5.7 to 6.6.1 in /scripts/disease-codes ([#4244](https://github.com/anvilproject/anvil-portal/issues/4244)) ([0c444b8](https://github.com/anvilproject/anvil-portal/commit/0c444b8bcf52df06c2f53e72a4f0e4499ca935bf))
+* **deps:** bump urllib3 from 2.7.0 to 2.8.0 in /analytics ([#4163](https://github.com/anvilproject/anvil-portal/issues/4163)) ([17b7468](https://github.com/anvilproject/anvil-portal/commit/17b7468153cc7376f79d1357c25ca946a89aab5d))
+* update findable-ui to 63.0.0 and move secondary buttons to the outlined presets ([#4247](https://github.com/anvilproject/anvil-portal/issues/4247)) ([#4248](https://github.com/anvilproject/anvil-portal/issues/4248)) ([1ffd6e5](https://github.com/anvilproject/anvil-portal/commit/1ffd6e55ad6144f03463d34fd2420797522897a0))
+
+
+### Content
+
+* add anvil release notes for november 2026 ([#4249](https://github.com/anvilproject/anvil-portal/issues/4249)) ([#4251](https://github.com/anvilproject/anvil-portal/issues/4251)) ([99c58bb](https://github.com/anvilproject/anvil-portal/commit/99c58bb37e78c8e24403c4bd283b3efe8dc332a1))
+* add the november 2026 data release blog posts and the jill moore q&a ([#4250](https://github.com/anvilproject/anvil-portal/issues/4250)) ([#4252](https://github.com/anvilproject/anvil-portal/issues/4252)) ([31f8d5b](https://github.com/anvilproject/anvil-portal/commit/31f8d5b91fd0cb2cb4397853cd61fc0e19ab8656))
+* refresh AnVIL citations data on /explore/citations ([#4229](https://github.com/anvilproject/anvil-portal/issues/4229)) ([#4232](https://github.com/anvilproject/anvil-portal/issues/4232)) ([f31a103](https://github.com/anvilproject/anvil-portal/commit/f31a103a048632ed3837904014c0d5d0635381ff))
+
+
+### Performance Improvements
+
+* bump the analytics pin to `analytics-5.1.3` for non-blocking Chart.js and fonts ([#4228](https://github.com/anvilproject/anvil-portal/issues/4228)) ([#4242](https://github.com/anvilproject/anvil-portal/issues/4242)) ([168d68a](https://github.com/anvilproject/anvil-portal/commit/168d68ab5215899272fa898e205417f927e49fba))
+
+
+### Tests
+
+* add a test runner so scripts like `fetch-citations` can be unit-tested in CI ([#4241](https://github.com/anvilproject/anvil-portal/issues/4241)) ([#4243](https://github.com/anvilproject/anvil-portal/issues/4243)) ([161d1d4](https://github.com/anvilproject/anvil-portal/commit/161d1d45739bbc3234727b3332efac1188ba498b))
+
+
+### Continuous Integration
+
+* monthly single Dependabot updates with a 7-day cooldown, plus GitHub Actions updates ([#4265](https://github.com/anvilproject/anvil-portal/issues/4265)) ([39b6e9a](https://github.com/anvilproject/anvil-portal/commit/39b6e9a0ff9519b3a0c3c5567f98bc9387828ac5))
+
+## [2.43.1](https://github.com/anvilproject/anvil-portal/compare/v2.43.0...v2.43.1) (2026-11-12)
+
+
+### Content
+
+* add the January 2027 AnVIL 101 virtual workshop ([#4225](https://github.com/anvilproject/anvil-portal/issues/4225)) ([#4231](https://github.com/anvilproject/anvil-portal/issues/4231)) ([9bb6e76](https://github.com/anvilproject/anvil-portal/commit/9bb6e76f7cf9227ba75c7286a7655c083bb837bf))
+
+## [2.43.0](https://github.com/anvilproject/anvil-portal/compare/v2.42.2...v2.43.0) (2026-11-09)
+
+
+### Features
+
+* add nih ras ial2 account linking recertification banner ([#4215](https://github.com/anvilproject/anvil-portal/issues/4215)) ([#4216](https://github.com/anvilproject/anvil-portal/issues/4216)) ([2e19887](https://github.com/anvilproject/anvil-portal/commit/2e198879c4e52b936cf55446eeed61433b5a0c90))
+
+
+### Bug Fixes
+
+* analytics page: update the stylesheet, match the logo size and render it in html ([#4201](https://github.com/anvilproject/anvil-portal/issues/4201)) ([#4213](https://github.com/anvilproject/anvil-portal/issues/4213)) ([3458d6c](https://github.com/anvilproject/anvil-portal/commit/3458d6ca855c2c02bf1402e7d477c65c3a6abb69))
+
+
+### Chores
+
+* update findable-ui to 58.0.0 and migrate to the in-flow header ([#4207](https://github.com/anvilproject/anvil-portal/issues/4207)) ([#4208](https://github.com/anvilproject/anvil-portal/issues/4208)) ([0706b19](https://github.com/anvilproject/anvil-portal/commit/0706b19b6ce0394359c658081f24baeef5fb0338))
+* update findable-ui to 60.0.0 and remove react-dropzone ([#4220](https://github.com/anvilproject/anvil-portal/issues/4220)) ([#4221](https://github.com/anvilproject/anvil-portal/issues/4221)) ([41c12e4](https://github.com/anvilproject/anvil-portal/commit/41c12e42e590746de3e38691846c527d8a4c71eb))
+
+
+### Content
+
+* add a photo above the keynotes section of the acc 2026 conference report ([#4211](https://github.com/anvilproject/anvil-portal/issues/4211)) ([#4212](https://github.com/anvilproject/anvil-portal/issues/4212)) ([27b1e32](https://github.com/anvilproject/anvil-portal/commit/27b1e32f55c4d340fd84413e6ae8c1b7b2495c04))
+* correct the ga4k v5 methylome sequencing count ([#4226](https://github.com/anvilproject/anvil-portal/issues/4226)) ([#4227](https://github.com/anvilproject/anvil-portal/issues/4227)) ([f7dbf36](https://github.com/anvilproject/anvil-portal/commit/f7dbf364e9e3a98802804d6e7288311f538fe56a))
+
+## [2.42.2](https://github.com/anvilproject/anvil-portal/compare/v2.42.1...v2.42.2) (2026-10-27)
+
+
+### Bug Fixes
+
+* add descriptive titles to video embeds for accessibility ([#4200](https://github.com/anvilproject/anvil-portal/issues/4200)) ([#4205](https://github.com/anvilproject/anvil-portal/issues/4205)) ([0e7bebc](https://github.com/anvilproject/anvil-portal/commit/0e7bebc894c0b96ac7eeaa877a3e5d6c09a6a1dc))
+
+
+### Content
+
+* add ACC2026 conference report ([#4198](https://github.com/anvilproject/anvil-portal/issues/4198)) ([#4199](https://github.com/anvilproject/anvil-portal/issues/4199)) ([1c85a40](https://github.com/anvilproject/anvil-portal/commit/1c85a40a82e626f24381a6cd8f3f6656ac819104))
+* add ACC2026 conference report [#4198](https://github.com/anvilproject/anvil-portal/issues/4198) ([1c85a40](https://github.com/anvilproject/anvil-portal/commit/1c85a40a82e626f24381a6cd8f3f6656ac819104))
+
+
+### Code Refactoring
+
+* replace findable button wrappers with mui button ([#4193](https://github.com/anvilproject/anvil-portal/issues/4193)) ([#4196](https://github.com/anvilproject/anvil-portal/issues/4196)) ([3d8926b](https://github.com/anvilproject/anvil-portal/commit/3d8926b30a8cb379212e8cbb1d69f405458f7155))
+
+## [2.42.1](https://github.com/anvilproject/anvil-portal/compare/v2.42.0...v2.42.1) (2026-10-16)
+
+
+### Chores
+
+* update findable-ui and next.js to latest (16.4), and run npm audit fix ([#4187](https://github.com/anvilproject/anvil-portal/issues/4187)) ([#4189](https://github.com/anvilproject/anvil-portal/issues/4189)) ([3701d21](https://github.com/anvilproject/anvil-portal/commit/3701d216916807cf881259639e94d18a1e35237d))
+
+## [2.42.0](https://github.com/anvilproject/anvil-portal/compare/v2.41.1...v2.42.0) (2026-10-12)
+
+
+### Features
+
+* let home page carousel cards expire on an end date ([#4178](https://github.com/anvilproject/anvil-portal/issues/4178)) ([#4180](https://github.com/anvilproject/anvil-portal/issues/4180)) ([025458f](https://github.com/anvilproject/anvil-portal/commit/025458f26c61e54a18019fbf121a4352a72bf9f1))
+
+
+### Content
+
+* add news announcement for galaxy on anvil gcp batch and galaxy 26.1 ([#4183](https://github.com/anvilproject/anvil-portal/issues/4183)) ([#4184](https://github.com/anvilproject/anvil-portal/issues/4184)) ([951746d](https://github.com/anvilproject/anvil-portal/commit/951746dba0b60232dae6cd79bb56884786de953d))
+
+## [2.41.1](https://github.com/anvilproject/anvil-portal/compare/v2.41.0...v2.41.1) (2026-10-07)
+
+
+### Content
+
+* add cm4ai-anvil dream challenge event ([#4173](https://github.com/anvilproject/anvil-portal/issues/4173)) ([#4179](https://github.com/anvilproject/anvil-portal/issues/4179)) ([f9d32ab](https://github.com/anvilproject/anvil-portal/commit/f9d32abaa442dc19f297f460408fea6705177895))
+
+## [2.41.0](https://github.com/anvilproject/anvil-portal/compare/v2.40.0...v2.41.0) (2026-10-06)
+
+
+### Features
+
+* show recent publications from the citations list on the home page ([#4166](https://github.com/anvilproject/anvil-portal/issues/4166)) ([#4172](https://github.com/anvilproject/anvil-portal/issues/4172)) ([eecc59d](https://github.com/anvilproject/anvil-portal/commit/eecc59dd846b5bb4e8ba9ad01387f1a300b48d0f))
+
+
+### Content
+
+* refresh anvil citations data on /explore/citations ([#4167](https://github.com/anvilproject/anvil-portal/issues/4167)) ([#4170](https://github.com/anvilproject/anvil-portal/issues/4170)) ([0c66c82](https://github.com/anvilproject/anvil-portal/commit/0c66c82e4712d95e693792137bb25f44a470f283))
+
+## [2.40.0](https://github.com/anvilproject/anvil-portal/compare/v2.39.0...v2.40.0) (2026-09-29)
+
+
+### Features
+
+* add "other tools" section to the anvil clinical resource page ([#4157](https://github.com/anvilproject/anvil-portal/issues/4157)) ([#4158](https://github.com/anvilproject/anvil-portal/issues/4158)) ([1c5c5ef](https://github.com/anvilproject/anvil-portal/commit/1c5c5ef446027bea8c3e63dfa84b7f259c83ee92))
+
+## [2.39.0](https://github.com/anvilproject/anvil-portal/compare/v2.38.6...v2.39.0) (2026-09-17)
+
+
+### Features
+
+* add imputation service reference panel preprint to the home page carousel ([#4153](https://github.com/anvilproject/anvil-portal/issues/4153)) ([#4154](https://github.com/anvilproject/anvil-portal/issues/4154)) ([7e1c58b](https://github.com/anvilproject/anvil-portal/commit/7e1c58b76172db8db719287243618a119a126174))
+
+
+### Bug Fixes
+
+* remove anvil community conference 2026 from the home page carousel and featured events ([#4144](https://github.com/anvilproject/anvil-portal/issues/4144)) ([#4155](https://github.com/anvilproject/anvil-portal/issues/4155)) ([a0fb1df](https://github.com/anvilproject/anvil-portal/commit/a0fb1dfa0002a0921ebcc3df75b8137d581ac750))
+
+
+### Content
+
+* add news item — anvil launches omop support ([#4150](https://github.com/anvilproject/anvil-portal/issues/4150)) ([#4151](https://github.com/anvilproject/anvil-portal/issues/4151)) ([82f65ed](https://github.com/anvilproject/anvil-portal/commit/82f65eda9f6ec165eab3237ffc91c8b00a84c3f5))
+
 ## [2.38.6](https://github.com/anvilproject/anvil-portal/compare/v2.38.5...v2.38.6) (2026-09-01)
 
 

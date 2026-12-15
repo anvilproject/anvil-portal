@@ -1,124 +1,56 @@
 {
-  "total": 50,
+  "total": 16,
   "queries": [
-    {
-      "query": "Toyota ",
-      "count": 6
-    },
-    {
-      "query": "Manhattan beach Toyota ",
-      "count": 5
-    },
-    {
-      "query": "phs003047",
-      "count": 3
-    },
-    {
-      "query": "GTEx",
-      "count": 3
-    },
-    {
-      "query": "ccdg",
-      "count": 2
-    },
     {
       "query": "gregor",
       "count": 2
     },
     {
-      "query": "high school research",
+      "query": "\u314e\u3131\u3137\ud575",
       "count": 2
     },
     {
-      "query": "ANVIL phs002227",
+      "query": "python",
       "count": 2
     },
     {
-      "query": "epigenetic aging telomere",
-      "count": 2
-    },
-    {
-      "query": "gap billing",
-      "count": 2
-    },
-    {
-      "query": "gtex",
-      "count": 2
-    },
-    {
-      "query": "\"anvil clinical resource\"",
+      "query": "\u80ba\u7ec4\u7ec7eQTL",
       "count": 1
     },
     {
-      "query": "BRCA1",
+      "query": "Anvil demos",
       "count": 1
     },
     {
-      "query": "GTEx v11",
+      "query": "SPRYD4",
       "count": 1
     },
     {
-      "query": "GTx",
+      "query": "dbGaP",
       "count": 1
     },
     {
-      "query": "HPRC",
+      "query": "dragen",
       "count": 1
     },
     {
-      "query": "Hi- C humans",
+      "query": "epi25",
       "count": 1
     },
     {
-      "query": "ID me",
+      "query": "genomic answers 4 kids",
       "count": 1
     },
     {
-      "query": "cloud use statement ",
+      "query": "https://youtube.com/@rspirateofficiel?si=7RAWYUcKeLs_G_dW",
       "count": 1
     },
     {
-      "query": "hbcc",
+      "query": "login",
       "count": 1
     },
     {
-      "query": "hprc",
-      "count": 1
-    },
-    {
-      "query": "long read",
-      "count": 1
-    },
-    {
-      "query": "nhgri",
-      "count": 1
-    },
-    {
-      "query": "niagads",
-      "count": 1
-    },
-    {
-      "query": "phs001300.v5.p1",
-      "count": 1
-    },
-    {
-      "query": "phs001642",
-      "count": 1
-    },
-    {
-      "query": "phs001642.v2.p1",
-      "count": 1
-    },
-    {
-      "query": "phs003047.v5",
-      "count": 1
-    },
-    {
-      "query": "results download",
-      "count": 1
-    },
-    {
-      "query": "ssp",
+      "query": "phs002206.v6.p1",
       "count": 1
     }
   ]

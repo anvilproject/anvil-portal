@@ -1,4 +1,3 @@
-import { ButtonTextPrimary } from "@databiosphere/findable-ui/lib/components/common/Button/components/ButtonTextPrimary/buttonTextPrimary";
 import { CardSecondaryText } from "@databiosphere/findable-ui/lib/components/common/Card/components/CardSecondaryText/cardSecondaryText";
 import { CardTitle } from "@databiosphere/findable-ui/lib/components/common/Card/components/CardTitle/cardTitle";
 import { RoundedPaper } from "@databiosphere/findable-ui/lib/components/common/Paper/paper.styles";
@@ -6,27 +5,26 @@ import {
   ANCHOR_TARGET,
   REL_ATTRIBUTE,
 } from "@databiosphere/findable-ui/lib/components/Links/common/entities";
-import { CardActionArea as MCardActionArea } from "@mui/material";
-import { JSX, useState } from "react";
+import { BUTTON_PRESETS } from "@databiosphere/findable-ui/lib/contracts/mui/Button/presets";
+import { Button, CardActionArea as MCardActionArea } from "@mui/material";
+import { JSX, MouseEvent, useState } from "react";
 import { VISIBILITY_MODE_LABEL } from "../../../../../../../../common/constants";
 import { VISIBILITY_MODE } from "../../../../../../../../common/entities";
 import { updateVisibilityMode } from "../../../../../../../../common/utils";
-import { PublicationCard } from "../../../../common/entities";
 import { CardContent, CardSection, Card as GridCard } from "./card.styles";
+import { MAX_AUTHORS } from "./constants";
+import type { CardProps } from "./types";
+import { getCitation } from "./utils";
 
-const MAX_AUTHORS = 5;
-
-export interface Card {
-  card: PublicationCard;
-}
-
-export const Card = ({ card }: Card): JSX.Element => {
+export const Card = ({ card }: CardProps): JSX.Element => {
   const [mode, setMode] = useState<VISIBILITY_MODE>(VISIBILITY_MODE.COLLAPSED);
   const isExpanded = mode === VISIBILITY_MODE.EXPANDED;
   const { cardLink, citation, title } = card;
+  const isTruncatable = citation.authors.length > MAX_AUTHORS;
+  const isTruncated = isTruncatable && !isExpanded;
 
   // Toggles visibility mode.
-  const onVisibilityMode = (event: MouseEvent): void => {
+  const onVisibilityMode = (event: MouseEvent<HTMLButtonElement>): void => {
     setMode(updateVisibilityMode);
     event.preventDefault();
   };
@@ -42,42 +40,16 @@ export const Card = ({ card }: Card): JSX.Element => {
           <CardContent>
             <CardTitle>{title}</CardTitle>
             <CardSecondaryText>
-              {getCitation(citation, isExpanded)}
+              {getCitation(citation, isTruncated)}
             </CardSecondaryText>
           </CardContent>
-          <ButtonTextPrimary onClick={onVisibilityMode}>
-            {VISIBILITY_MODE_LABEL[mode]}
-          </ButtonTextPrimary>
+          {isTruncatable && (
+            <Button {...BUTTON_PRESETS.PRIMARY_TEXT} onClick={onVisibilityMode}>
+              {VISIBILITY_MODE_LABEL[mode]}
+            </Button>
+          )}
         </CardSection>
       </MCardActionArea>
     </GridCard>
   );
 };
-
-/**
- * Returns the citation as a string.
- * @param citation - Citation.
- * @param isExpanded - Visibility mode.
- * @returns citation as a string.
- */
-function getCitation(
-  citation: PublicationCard["citation"],
-  isExpanded: boolean
-): string {
-  const { doi, journal, year } = citation;
-  const authors = joinAuthors(citation.authors, isExpanded);
-  return `${authors}${isExpanded ? "." : ","}${
-    isExpanded ? "" : " et al."
-  } (${year}). ${journal}. ${doi}.`;
-}
-
-/**
- * Returns the authors as a string.
- * @param authors - Authors.
- * @param isExpanded - Visibility mode.
- * @returns authors as a string.
- */
-function joinAuthors(authors: string[], isExpanded: boolean): string {
-  const fewAuthors = authors.slice(0, MAX_AUTHORS);
-  return isExpanded ? authors.join(", ") : fewAuthors.join(", ");
-}

@@ -11,7 +11,7 @@ interface Props {
 export const Grid = styled(DefaultGrid)<Props>`
   margin: 48px 0 32px;
 
-  .MuiButton-textPrimary {
+  .MuiButton-text.MuiButton-colorPrimary {
     display: none;
     grid-column: 1 / -1;
     justify-self: flex-start;
@@ -22,7 +22,7 @@ export const Grid = styled(DefaultGrid)<Props>`
       display: ${({ isExpanded }) => (isExpanded ? "flex" : "none")};
     }
 
-    .MuiButton-textPrimary {
+    .MuiButton-text.MuiButton-colorPrimary {
       display: flex;
     }
   }

@@ -21,6 +21,7 @@ const config = [
       "**/.next/**",
       "**/build/**",
       "**/analytics/**",
+      "**/.venv/**",
       "**/venv/**",
       "next-env.d.ts",
       "next.config.mjs",

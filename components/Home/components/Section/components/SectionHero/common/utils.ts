@@ -1,6 +1,7 @@
 import { ANCHOR_TARGET } from "@databiosphere/findable-ui/lib/components/Links/common/entities";
 import { isRecentOrPersistent } from "../../../../../../../content/utils";
 import { SectionCard } from "../../../../../common/entities";
+import { excludeEndedCards } from "../../../../../common/utils";
 
 const ACTION_LABEL = {
   LEARN_MORE: "Learn More",
@@ -8,18 +9,49 @@ const ACTION_LABEL = {
   WORKSPACE: "Workspace",
 };
 
+// Keep at least one persistent card with no endDate so the carousel is never empty; titles must be unique (used as keys).
 const CAROUSEL_CARDS: SectionCard[] = [
   {
+    endDate: "2027-02-01",
     links: [
       {
         label: ACTION_LABEL.LEARN_MORE,
         target: ANCHOR_TARGET.SELF,
-        url: "/events/anvil2026-community-conference",
+        url: "/events/cm4ai-anvil2026-dream-challenge",
       },
     ],
+    media: {
+      alt: "CM4AI-AnVIL Cell Map Prediction DREAM Challenge",
+      height: 168,
+      src: "/consortia/carousel/cm4ai-anvil-dream-challenge.webp",
+    },
     persistent: true,
-    text: "Join us August 31 - September 1, 2026 in Cambridge, MA for the AnVIL Community Conference — featuring keynote speakers, workshops, poster sessions, and more. Register by August 17!",
-    title: "AnVIL Community Conference 2026",
+    text: "Develop generative AI models that predict where proteins localize in human cells. Runs October 19, 2026 to February 1, 2027, with cash prizes and cloud credits.",
+    title: "CM4AI-AnVIL Cell Map Prediction DREAM Challenge",
+  },
+  {
+    date: "2026-09-17",
+    links: [
+      {
+        label: ACTION_LABEL.LEARN_MORE,
+        target: ANCHOR_TARGET.SELF,
+        url: "/news/2026/09/17/anvil-launches-omop-support",
+      },
+    ],
+    text: "AnVIL is enhancing support of clinical data by launching its first-ever harmonized OMOP datasets, with electronic health records from three eMERGE datasets harmonized to OMOP v5.3.",
+    title: "AnVIL Launches OMOP Support",
+  },
+  {
+    date: "2026-09-17",
+    links: [
+      {
+        label: ACTION_LABEL.LEARN_MORE,
+        url: "https://broadscientificservices.zendesk.com/hc/en-us/articles/55938856182683-New-preprint-available-A-515-579-genome-reference-panel-powers-the-All-of-Us-AnVIL-Imputation-Service",
+      },
+    ],
+    text: "A new medRxiv preprint describes the 515,579-genome reference panel behind the All of Us + AnVIL Imputation Service — the largest and most diverse imputation panel to date, improving rare-variant imputation across underrepresented populations.",
+    title:
+      "New preprint: A 515,579-genome reference panel powers the All of Us + AnVIL Imputation Service",
   },
   {
     date: "2026-05-01",
@@ -205,11 +237,12 @@ const CAROUSEL_CARDS: SectionCard[] = [
 
 /**
  * Returns the carousel cards for the hero section, filtered to entries that
- * are either within the recent-content window or marked persistent.
+ * are either within the recent-content window or marked persistent, and whose
+ * end date (if any) has not passed.
  * @returns carousel cards.
  */
 export function buildCarouselCards(): SectionCard[] {
-  return CAROUSEL_CARDS.filter((card) =>
+  return excludeEndedCards(CAROUSEL_CARDS).filter((card) =>
     isRecentOrPersistent(card.date, card.persistent)
   );
 }

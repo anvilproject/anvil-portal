@@ -5,7 +5,9 @@ export const Figure = styled.figure`
   margin: 16px 0;
 
   img {
+    height: auto;
     margin: 0 auto;
+    max-width: 100%;
   }
 
   figcaption {

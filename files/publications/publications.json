@@ -1,5 +1,134 @@
 {
   "0": {
+    "authors": [
+      "Julie A. Jurgens",
+      "Andreas Bueckle",
+      "Jeet Vora",
+      "Mano R. Maurya",
+      "Taha Mohseni Ahooyi",
+      "Erika Zheng",
+      "Benjamin Stear",
+      "Ding Wang",
+      "Caitlin Ree",
+      "Srinivasan Ramachandran",
+      "Chase Yakaboski",
+      "Nils Gehlenborg",
+      "Nezar Abdennur",
+      "Zhiping Weng",
+      "Morgan L. Turner",
+      "Anton Nekrutenko",
+      "MacKenzie Brandes",
+      "Swathi Thaker",
+      "Daniel H. Katz",
+      "Monica C. Munoz-Torres",
+      "Ido Diamant",
+      "Hye-Jung E. Chun",
+      "J. Alan Simmons",
+      "Sarah K. Tasian",
+      "Sherry L. Jenkins",
+      "John Erol Evangelista",
+      "Hardik Dodia",
+      "Surya Saha",
+      "Martin A. Lindquist",
+      "Vennela Gajjala",
+      "Christopher Nemarich",
+      "Jimmy Zhen",
+      "Karen E. Ross",
+      "Anna I. Byrd",
+      "Alex Shilin",
+      "Vincent T. Metzger",
+      "Cristian G. Bologa",
+      "Sumana Srinivasan",
+      "Dongkeun Jang",
+      "Praveen Kumar",
+      "Lily D. Taub",
+      "Mia P. Levanto",
+      "Varduhi Petrosyan",
+      "Manju Anandakrishnan",
+      "Mariia Kim",
+      "Daniel J.B. Clarke",
+      "Adriana Ivich",
+      "Daniel J. Crichton",
+      "Shava Smallen",
+      "Dominic Bordelon",
+      "Chuming Chen",
+      "Andrew J. Schroeder",
+      "Ashish Mahabal",
+      "Ivan Cao-Berg",
+      "Sean Kim",
+      "Daniall Masood",
+      "Keyang Yu",
+      "Kyle J. Gaulton",
+      "David Jimenez-Morales",
+      "John Michael Rincon",
+      "Brendan J. Honick",
+      "Wei Wang",
+      "Cathy H. Wu",
+      "Aleksandar Milosavljevic",
+      "Philip D. Blood",
+      "Jyl Boline",
+      "Tudor I. Oprea",
+      "Christophe G. Lambert",
+      "Bernard de Bono",
+      "Peter J. Park",
+      "Jonathan C. Silverstein",
+      "Jason Flannick",
+      "Jeremy J. Yang",
+      "Jeffrey S. Grethe",
+      "Shankar Subramaniam",
+      "Michael Tiemeyer",
+      "Timothy Clark",
+      "Matthew T. Wheeler",
+      "Ari Kahn",
+      "Jennifer Burnette",
+      "Rene Ranzinger",
+      "Michael C. Schatz",
+      "LaFrancis Gibson",
+      "Noël P. Burtt",
+      "James P. Carson",
+      "Jake Y. Chen",
+      "Peipei Ping",
+      "Sean Davis",
+      "Deanne M. Taylor",
+      "Katy Börner",
+      "Allissa Dillman",
+      "Kelli Bursey",
+      "Avi Ma’ayan",
+      "Raja Mazumder",
+      "Matthew E. Roth",
+      "Casey S. Greene"
+    ],
+    "citationCount": 0,
+    "doi": "https://doi.org/10.1016/j.patter.2026.101714",
+    "journal": "Patterns",
+    "pmid": null,
+    "publicationDay": null,
+    "publicationMonth": 11,
+    "publicationTimestamp": 1793491200000,
+    "publicationYear": 2026,
+    "publisher": "Elsevier BV",
+    "title": "The Common Fund Data Ecosystem"
+  },
+  "1": {
+    "authors": [
+      "Xinchang Zheng",
+      "Philippe Sanio",
+      "Ruibang Luo",
+      "Heng Li",
+      "Fritz J. Sedlazeck"
+    ],
+    "citationCount": 1,
+    "doi": "https://doi.org/10.1038/s43586-026-00519-x",
+    "journal": "Nature Reviews Methods Primers",
+    "pmid": null,
+    "publicationDay": 10,
+    "publicationMonth": 9,
+    "publicationTimestamp": 1788998400000,
+    "publicationYear": 2026,
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Bioinformatics for human long-read whole-genome sequencing"
+  },
+  "2": {
     "authors": ["Pranab Dey"],
     "citationCount": 0,
     "doi": "https://doi.org/10.1177/19475535261474367",
@@ -12,7 +141,7 @@
     "publisher": "SAGE Publications",
     "title": "Digital Biobanking in the Era of Artificial Intelligence"
   },
-  "1": {
+  "3": {
     "authors": [
       "David M. Higgins",
       "Christopher Blackden",
@@ -90,14 +219,14 @@
     "doi": "https://doi.org/10.1016/j.ajhg.2026.07.010",
     "journal": "The American Journal of Human Genetics",
     "pmid": "42607672",
-    "publicationDay": 1,
-    "publicationMonth": 8,
-    "publicationTimestamp": 1785542400000,
+    "publicationDay": null,
+    "publicationMonth": 9,
+    "publicationTimestamp": 1788220800000,
     "publicationYear": 2026,
     "publisher": "Elsevier BV",
     "title": "The Gabriella Miller Kids First Data Resource for genomic research in pediatric cancer and congenital anomalies"
   },
-  "2": {
+  "4": {
     "authors": [
       "Said I. Ismail",
       "Chadi Saad",
@@ -108,7 +237,7 @@
       "Radja Messai Badji",
       "Wadha A. A. L. Muftah"
     ],
-    "citationCount": 1,
+    "citationCount": 5,
     "doi": "https://doi.org/10.1038/s41588-026-02663-2",
     "journal": "Nature Genetics",
     "pmid": "42414591",
@@ -119,7 +248,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Mapping the path to clinical implementation of multi-omics"
   },
-  "3": {
+  "5": {
     "authors": [
       "Zhaoqi Yan",
       "Xiangyi Pu",
@@ -143,7 +272,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Cardiovascular Genetic Epidemiology in the Genome-Wide Era: From Association Discovery to Mechanistic Dissection and Clinical Translation"
   },
-  "4": {
+  "6": {
     "authors": [
       "The Galaxy Community",
       "Enis Afgan",
@@ -318,7 +447,7 @@
       "Paul Zierep",
       "Rand Zoabi"
     ],
-    "citationCount": 5,
+    "citationCount": 41,
     "doi": "https://doi.org/10.1093/nar/gkag469",
     "journal": "Nucleic Acids Research",
     "pmid": "42261686",
@@ -329,7 +458,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Galaxy for accessible, reproducible, and collaborative data analyses: 2026 update"
   },
-  "5": {
+  "7": {
     "authors": [
       "Benjamin D Heavner",
       "Marsha M Wheeler",
@@ -379,7 +508,7 @@
       "Seth I Berger",
       "Jessica X Chong"
     ],
-    "citationCount": 0,
+    "citationCount": 2,
     "doi": "https://doi.org/10.64898/2026.05.15.725546",
     "journal": "openRxiv",
     "pmid": "42239344",
@@ -390,7 +519,7 @@
     "publisher": "openRxiv",
     "title": "Building an Interoperable Rare Disease Multi-omic Resource: The GREGoR Data Model and Dataset"
   },
-  "6": {
+  "8": {
     "authors": [
       "Vasiliki Rahimzadeh",
       "Bronwyn Walsh",
@@ -409,7 +538,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Characterizing core outcomes of responsible stewardship for human genomic data in the cloud"
   },
-  "7": {
+  "9": {
     "authors": [
       "Anna C.F. Lewis",
       "Ellen W. Clayton",
@@ -443,14 +572,14 @@
     "doi": "https://doi.org/10.1016/j.ajhg.2026.04.004",
     "journal": "The American Journal of Human Genetics",
     "pmid": "42061409",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 6,
     "publicationTimestamp": 1780272000000,
     "publicationYear": 2026,
     "publisher": "Elsevier BV",
     "title": "Navigating data sharing in research"
   },
-  "8": {
+  "10": {
     "authors": [
       "Mentewab Ayalew",
       "Ava M. Hoffman",
@@ -473,14 +602,33 @@
     "publisher": "American Society for Microbiology",
     "title": "Microbiome education at under-resourced institutions: current status, barriers, and approaches to successful implementation"
   },
-  "9": {
+  "11": {
+    "authors": [
+      "Lillian Liu",
+      "Louisa Jorm",
+      "Nahee Kim",
+      "Tom Honeyman",
+      "Claire Melissa Vajdic"
+    ],
+    "citationCount": 0,
+    "doi": "https://doi.org/10.23889/ijpds.v10i2.2960",
+    "journal": "International Journal of Population Data Science",
+    "pmid": "42016902",
+    "publicationDay": 16,
+    "publicationMonth": 4,
+    "publicationTimestamp": 1776297600000,
+    "publicationYear": 2026,
+    "publisher": "Swansea University",
+    "title": "Extent of Open Science Practices in the Reporting of Real World Evidence Research"
+  },
+  "12": {
     "authors": [
       "Marco Antonio Tangaro",
       "Matteo Chiara",
       "Graziano Pesole",
       "Federico Zambelli"
     ],
-    "citationCount": 2,
+    "citationCount": 3,
     "doi": "https://doi.org/10.3389/fgene.2026.1819270",
     "journal": "Frontiers in Genetics",
     "pmid": "41988645",
@@ -491,7 +639,7 @@
     "publisher": "Frontiers Media SA",
     "title": "Federated, governed, and interoperable? The emerging architecture of public human genomic data infrastructures: a European perspective"
   },
-  "10": {
+  "13": {
     "authors": [
       "Deepak Kukkar",
       "Chahat Chopra",
@@ -502,14 +650,14 @@
     "doi": "https://doi.org/10.1016/j.genrep.2026.102437",
     "journal": "Gene Reports",
     "pmid": null,
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 6,
     "publicationTimestamp": 1780272000000,
     "publicationYear": 2026,
     "publisher": "Elsevier BV",
     "title": "Progress in bioinformatics tools for analysis of metagenomically isolated microbiome: Current status and future prospects"
   },
-  "11": {
+  "14": {
     "authors": [
       "Wendi Anne Bacon",
       "Bérénice Batut",
@@ -523,7 +671,7 @@
       "Hans-Rudolf Hotz",
       "Beatriz Serrano-Solano"
     ],
-    "citationCount": 3,
+    "citationCount": 5,
     "doi": "https://doi.org/10.1371/journal.pcbi.1013869",
     "journal": "PLOS Computational Biology",
     "pmid": "41701727",
@@ -534,7 +682,7 @@
     "publisher": "Public Library of Science (PLoS)",
     "title": "Ten common misconceptions about Galaxy (and why they are wrong!)"
   },
-  "12": {
+  "15": {
     "authors": ["Ilya Kiselev", "Anna Ryabova", "Fedor Kolpakov"],
     "citationCount": 0,
     "doi": "https://doi.org/10.12688/f1000research.175540.1",
@@ -547,7 +695,7 @@
     "publisher": "F1000 Research Ltd",
     "title": "Workflow graphical editor and translator to Nextflow"
   },
-  "13": {
+  "16": {
     "authors": [
       "The BioDIGS Consortium",
       "Jefferson Da Silva",
@@ -711,7 +859,7 @@
       "Sayumi York",
       "Lindsay Zirkle"
     ],
-    "citationCount": 2,
+    "citationCount": 5,
     "doi": "https://doi.org/10.1038/s41588-025-02442-5",
     "journal": "Nature Genetics",
     "pmid": "41461908",
@@ -722,7 +870,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Unearthing soil biodiversity through collaborative genomic research and education"
   },
-  "14": {
+  "17": {
     "authors": [
       "Madeline L. Page",
       "Mark E. Wadsworth",
@@ -741,7 +889,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Genome annotations matter: characterizing Ensembl hg38 annotations from 2014 to 2023"
   },
-  "15": {
+  "18": {
     "authors": [
       "Madeline L. Page",
       "Bernardo Aguzzoli Heberle",
@@ -752,7 +900,7 @@
       "David W. Fardo",
       "Mark T. W. Ebbert"
     ],
-    "citationCount": 6,
+    "citationCount": 10,
     "doi": "https://doi.org/10.1186/s12864-025-11919-w",
     "journal": "BMC Genomics",
     "pmid": "41345545",
@@ -763,25 +911,25 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "A bioinformatic survey of RNA isoform diversity and expression across 9 GTEx tissues using long-read sequencing data"
   },
-  "16": {
+  "19": {
     "authors": [
       "Andre D. Luchessi",
       "Thomas Sierocinski",
       "Teenus P. Jayaprakash",
       "Celina Montemayor Garcia"
     ],
-    "citationCount": 0,
+    "citationCount": 1,
     "doi": "https://doi.org/10.1016/j.transci.2025.104300",
     "journal": "Transfusion and Apheresis Science",
     "pmid": "41475041",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 2,
     "publicationTimestamp": 1769904000000,
     "publicationYear": 2026,
     "publisher": "Elsevier BV",
     "title": "Bioinformatic applications in blood group molecular typing"
   },
-  "17": {
+  "20": {
     "authors": [
       "Kathryn J. Isaac",
       "Katherine E. L. Cox",
@@ -805,7 +953,7 @@
     "publisher": "openRxiv",
     "title": "Insights into the Datasets, Tools, and Training Needs of the AnVIL Community: 2024"
   },
-  "18": {
+  "21": {
     "authors": [
       "Kylee Degatano",
       "Aseel Awdeh",
@@ -833,7 +981,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Warp analysis research pipelines: cloud-optimized workflows for biological data processing and reproducible analysis"
   },
-  "19": {
+  "22": {
     "authors": [
       "Hailong Liu",
       "Chengyu Ma",
@@ -853,7 +1001,7 @@
     "publisher": "China Science Publishing & Media Ltd.",
     "title": "Establishing a High-quality Biomedical Resource for Rare Diseases：Insights from Pediatric Medulloblastoma"
   },
-  "20": {
+  "23": {
     "authors": [
       "Johanna L. Smith",
       "Quenna Wong",
@@ -894,18 +1042,18 @@
       "Lisa Yanek",
       "Yuji Zhang"
     ],
-    "citationCount": 4,
+    "citationCount": 5,
     "doi": "https://doi.org/10.1016/j.ajhg.2025.06.004",
     "journal": "The American Journal of Human Genetics",
     "pmid": "40628271",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 8,
     "publicationTimestamp": 1754006400000,
     "publicationYear": 2025,
     "publisher": "Elsevier BV",
     "title": "Data sharing in the PRIMED Consortium: Design, implementation, and recommendations for future policymaking"
   },
-  "21": {
+  "24": {
     "authors": [
       "Alyna T. Khan",
       "Clement Adebamowo",
@@ -933,31 +1081,31 @@
       "Yuji Zhang",
       "Stephanie M. Gogarten"
     ],
-    "citationCount": 1,
+    "citationCount": 4,
     "doi": "https://doi.org/10.1016/j.ajhg.2025.05.011",
     "journal": "The American Journal of Human Genetics",
     "pmid": "40513563",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 7,
     "publicationTimestamp": 1751328000000,
     "publicationYear": 2025,
     "publisher": "Elsevier BV",
     "title": "A data model for population descriptors in genomic research"
   },
-  "22": {
+  "25": {
     "authors": ["Jack Ustanik", "Tychele N. Turner"],
-    "citationCount": 1,
+    "citationCount": 2,
     "doi": "https://doi.org/10.1016/j.jmb.2025.169313",
     "journal": "Journal of Molecular Biology",
     "pmid": "40588120",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 10,
     "publicationTimestamp": 1759276800000,
     "publicationYear": 2025,
     "publisher": "Elsevier BV",
     "title": "CNPI: Rapid Analyses of Human Copy Number Data"
   },
-  "23": {
+  "26": {
     "authors": ["Ana-Mihaela Vasilevschi", "Daniela Faur"],
     "citationCount": 0,
     "doi": "https://doi.org/10.1109/CSCS66924.2025.00057",
@@ -970,7 +1118,7 @@
     "publisher": "IEEE",
     "title": "Exploring Image Dataset Structure through Deep Feature Extraction and Dimensionality Reduction"
   },
-  "24": {
+  "27": {
     "authors": [
       "Isaure Quétel",
       "Sourakhata Tirera",
@@ -999,7 +1147,7 @@
     "publisher": "MDPI AG",
     "title": "A Tutorial Toolbox to Simplify Bioinformatics and Biostatistics Analyses of Microbial Omics Data in an Island Context"
   },
-  "25": {
+  "28": {
     "authors": [
       "C. Anwar A. Chahal",
       "Fares Alahdab",
@@ -1015,18 +1163,18 @@
       "Jose D. Vargas",
       "Antonis A. Armoundas"
     ],
-    "citationCount": 24,
+    "citationCount": 31,
     "doi": "https://doi.org/10.1161/CIRCGEN.124.004624",
     "journal": "Circulation: Genomic and Precision Medicine",
     "pmid": "40340425",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 6,
     "publicationTimestamp": 1748736000000,
     "publicationYear": 2025,
     "publisher": "Ovid Technologies (Wolters Kluwer Health)",
     "title": "Data Interoperability and Harmonization in Cardiovascular Genomic and Precision Medicine"
   },
-  "26": {
+  "29": {
     "authors": [
       "Noora Siddiqui",
       "Breanna Lee",
@@ -1057,7 +1205,7 @@
     "publisher": "openRxiv",
     "title": "Celeste : A cloud-based genomics infrastructure with variant-calling pipeline suited for population-scale sequencing projects"
   },
-  "27": {
+  "30": {
     "authors": [
       "Taowei David Wang",
       "Shawn N. Murphy",
@@ -1075,7 +1223,7 @@
     "publisher": "openRxiv",
     "title": "From Spreadsheets and Bespoke Models to Enterprise Data Warehouses: GPT-enabled Clinical Data Ingestion into i2b2"
   },
-  "28": {
+  "31": {
     "authors": [
       "Paska Marto Hasugian",
       "Herman Mawengkang",
@@ -1093,7 +1241,7 @@
     "publisher": "Institute of Advanced Engineering and Science",
     "title": "Development of distance formulation for high-dimensional data visualization in multidimensional scaling"
   },
-  "29": {
+  "32": {
     "authors": [
       "Anand Rohatgi",
       "Sonia S. Anand",
@@ -1117,18 +1265,18 @@
       "Martha Gulati",
       "Jaideep Patel"
     ],
-    "citationCount": 13,
+    "citationCount": 20,
     "doi": "https://doi.org/10.1016/j.ajpc.2025.101000",
     "journal": "American Journal of Preventive Cardiology",
     "pmid": "40475260",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 6,
     "publicationTimestamp": 1748736000000,
     "publicationYear": 2025,
     "publisher": "Elsevier BV",
     "title": "South Asians and cardiometabolic health: A framework for comprehensive care for the individual, community, and population - An American society for preventive cardiology clinical practice statement"
   },
-  "30": {
+  "33": {
     "authors": [
       "Lingzhao Fang",
       "Jinyan Teng",
@@ -1267,7 +1415,7 @@
       "The FarmGTEx Consortium",
       "Curtis P. Van Tassell"
     ],
-    "citationCount": 52,
+    "citationCount": 71,
     "doi": "https://doi.org/10.1038/s41588-025-02121-5",
     "journal": "Nature Genetics",
     "pmid": "40097783",
@@ -1278,9 +1426,9 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "The Farm Animal Genotype–Tissue Expression (FarmGTEx) Project"
   },
-  "31": {
+  "34": {
     "authors": ["Nchangwi Syntia Munung"],
-    "citationCount": 16,
+    "citationCount": 17,
     "doi": "https://doi.org/10.1007/s40142-024-00211-0",
     "journal": "Current Genetic Medicine Reports",
     "pmid": "40012965",
@@ -1291,13 +1439,13 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Science and Society: Pathways to Equitable Access and Delivery of Genomics Medicine in Africa"
   },
-  "32": {
+  "35": {
     "authors": [
       "Asefa Adimasu Taddese",
       "Assefa Chekole Addis",
       "Bjorn T. Tam"
     ],
-    "citationCount": 18,
+    "citationCount": 23,
     "doi": "https://doi.org/10.1186/s40246-025-00716-x",
     "journal": "Human Genomics",
     "pmid": "39988670",
@@ -1308,22 +1456,22 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Data stewardship and curation practices in AI-based genomics and automated microscopy image analysis for high-throughput screening studies: promoting robust and ethical AI applications"
   },
-  "33": {
+  "36": {
     "authors": ["Heidi L Rehm"],
     "citationCount": 5,
     "doi": "https://doi.org/10.1093/clinchem/hvae147",
     "journal": "Clinical Chemistry",
     "pmid": "39749513",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 1,
     "publicationTimestamp": 1735689600000,
     "publicationYear": 2025,
     "publisher": "Oxford University Press (OUP)",
     "title": "Overcoming Barriers to Genomic Medicine Implementation"
   },
-  "34": {
+  "37": {
     "authors": ["Philip E. Empey", "Jason H. Karnes", "Julie A. Johnson"],
-    "citationCount": 4,
+    "citationCount": 6,
     "doi": "https://doi.org/10.1146/annurev-pharmtox-061724-080718",
     "journal": "Annual Review of Pharmacology and Toxicology",
     "pmid": "39847465",
@@ -1334,7 +1482,7 @@
     "publisher": "Annual Reviews",
     "title": "Pharmacogenetics: Opportunities for the All of Us Research Program and Other Large Data Sets to Advance the Field"
   },
-  "35": {
+  "38": {
     "authors": [
       "Melissa Meredith",
       "Kensuke Daida",
@@ -1343,7 +1491,6 @@
       "Shloka Negi",
       "Laksh Malik",
       "Rylee M. Genner",
-      "Abraham Moller",
       "Xinchang Zheng",
       "Sophia B. Gibson",
       "Mira Mastoras",
@@ -1368,22 +1515,22 @@
       "Arang Rhie",
       "Xylena Reed",
       "Jinhui Ding",
-      "Mark R. Cookson",
-      "Mike Nalls",
       "Andrew Singleton",
       "Danny E. Miller",
       "Mark Chaisson",
       "Winston Timp",
       "J. Raphael Gibbs",
+      "Mark R. Cookson",
       "Adam M. Phillippy",
       "Mikhail Kolmogorov",
-      "Miten Jain",
       "Fritz J. Sedlazeck",
+      "Miten Jain",
+      "Mike Nalls",
       "Benedict Paten",
       "Cornelis Blauwendraat",
       "Kimberley J. Billingsley"
     ],
-    "citationCount": 11,
+    "citationCount": 14,
     "doi": "https://doi.org/10.1101/2024.12.16.628723",
     "journal": "openRxiv",
     "pmid": "39764002",
@@ -1394,7 +1541,7 @@
     "publisher": "openRxiv",
     "title": "Haplotype-Resolved Long-Read Sequencing in Hundreds of Diverse Brains Identifies Structural Variant Impacts on Expression and Allele-Specific Methylation"
   },
-  "36": {
+  "39": {
     "authors": [
       "Benjamin Stubbs",
       "Polina Shpilker",
@@ -1403,7 +1550,7 @@
       "Noah M. Daniels",
       "Alva Couch"
     ],
-    "citationCount": 0,
+    "citationCount": 1,
     "doi": "https://doi.org/10.1109/BigData62323.2024.10825145",
     "journal": "2024 IEEE International Conference on Big Data (BigData)",
     "pmid": null,
@@ -1414,7 +1561,7 @@
     "publisher": "IEEE",
     "title": "AnVILMEDFORD: Documenting Cloud-Based Analysis Projects Using the MEDFORD Metadata Language"
   },
-  "37": {
+  "40": {
     "authors": [
       "Giulia Irene Maria Pasquesi",
       "Holly Allen",
@@ -1434,18 +1581,18 @@
       "Sara L. Sawyer",
       "Edward B. Chuong"
     ],
-    "citationCount": 30,
+    "citationCount": 38,
     "doi": "https://doi.org/10.1016/j.cell.2024.11.016",
     "journal": "Cell",
     "pmid": "39672162",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 12,
     "publicationTimestamp": 1733011200000,
     "publicationYear": 2024,
     "publisher": "Elsevier BV",
     "title": "Regulation of human interferon signaling by transposon exonization"
   },
-  "38": {
+  "41": {
     "authors": [
       "Iftikhar J. Kullo",
       "Matthew P. Conomos",
@@ -1619,18 +1766,18 @@
       "Yuji Zhang",
       "Michael Zhong"
     ],
-    "citationCount": 32,
+    "citationCount": 38,
     "doi": "https://doi.org/10.1016/j.ajhg.2024.10.010",
     "journal": "The American Journal of Human Genetics",
     "pmid": "39561770",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 12,
     "publicationTimestamp": 1733011200000,
     "publicationYear": 2024,
     "publisher": "Elsevier BV",
     "title": "The PRIMED Consortium: Reducing disparities in polygenic risk assessment"
   },
-  "39": {
+  "42": {
     "authors": [
       "Niken Siwi Pamungkas",
       "Zico Pratama Putra",
@@ -1641,14 +1788,14 @@
     "doi": "https://doi.org/10.1016/j.hazadv.2024.100523",
     "journal": "Journal of Hazardous Materials Advances",
     "pmid": null,
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 2,
     "publicationTimestamp": 1738368000000,
     "publicationYear": 2025,
     "publisher": "Elsevier BV",
     "title": "Supervised machine learning-based categorization and prediction of uranium adsorption capacity on various process parameters"
   },
-  "40": {
+  "43": {
     "authors": [
       "Sehyun Oh",
       "Kai Gravel-Pucillo",
@@ -1670,7 +1817,7 @@
     "publisher": "F1000 Research Ltd",
     "title": "AnVILWorkflow: A runnable workflow package for Cloud-implemented bioinformatics analysis pipelines"
   },
-  "41": {
+  "44": {
     "authors": [
       "Zornitza Stark",
       "David Glazer",
@@ -1690,7 +1837,7 @@
       "Kathryn N. North",
       "Richard H. Scott"
     ],
-    "citationCount": 44,
+    "citationCount": 55,
     "doi": "https://doi.org/10.1038/s41576-024-00776-0",
     "journal": "Nature Reviews Genetics",
     "pmid": "39375561",
@@ -1701,7 +1848,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "A call to action to scale up research and clinical genomic data sharing"
   },
-  "42": {
+  "45": {
     "authors": [
       "Clara D. M. van Karnebeek",
       "Anne O’Donnell-Luria",
@@ -1720,7 +1867,7 @@
       "Patricia Durao",
       "Bekim Sadikovic"
     ],
-    "citationCount": 16,
+    "citationCount": 18,
     "doi": "https://doi.org/10.1186/s13023-024-03361-0",
     "journal": "Orphanet Journal of Rare Diseases",
     "pmid": "39334316",
@@ -1731,7 +1878,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Leaving no patient behind! Expert recommendation in the use of innovative technologies for diagnosing rare diseases"
   },
-  "43": {
+  "46": {
     "authors": [
       "IGVF Consortium",
       "Writing group (ordered by contribution)",
@@ -2408,7 +2555,7 @@
       "Stephanie A. Morris",
       "Ella K. Samer"
     ],
-    "citationCount": 86,
+    "citationCount": 99,
     "doi": "https://doi.org/10.1038/s41586-024-07510-0",
     "journal": "Nature",
     "pmid": "39232149",
@@ -2419,7 +2566,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Deciphering the impact of genomic variation on function"
   },
-  "44": {
+  "47": {
     "authors": [
       "Giada Lalli",
       "James Collier",
@@ -2437,9 +2584,9 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "JINet: easy and secure private data analysis for everyone"
   },
-  "45": {
+  "48": {
     "authors": ["Iftikhar J. Kullo"],
-    "citationCount": 12,
+    "citationCount": 13,
     "doi": "https://doi.org/10.1038/s41588-024-01843-2",
     "journal": "Nature Genetics",
     "pmid": "39103647",
@@ -2450,7 +2597,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Promoting equity in polygenic risk assessment through global collaboration"
   },
-  "46": {
+  "49": {
     "authors": [
       "Nuwan Goonasekera",
       "Alexandru Mahmoud",
@@ -2461,14 +2608,14 @@
     "doi": "https://doi.org/10.1093/bioinformatics/btae486",
     "journal": "Bioinformatics",
     "pmid": "39107873",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 8,
     "publicationTimestamp": 1722470400000,
     "publicationYear": 2024,
     "publisher": "Oxford University Press (OUP)",
     "title": "Galaxy Helm chart: a standardized method for deploying production Galaxy servers"
   },
-  "47": {
+  "50": {
     "authors": [
       "Seungwan Hong",
       "Yoolim A. Choi",
@@ -2479,14 +2626,14 @@
     "doi": "https://doi.org/10.1016/j.jbi.2024.104678",
     "journal": "Journal of Biomedical Informatics",
     "pmid": "38936565",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 8,
     "publicationTimestamp": 1722470400000,
     "publicationYear": 2024,
     "publisher": "Elsevier BV",
     "title": "Privacy-preserving model evaluation for logistic and linear regression using homomorphically encrypted genotype data"
   },
-  "48": {
+  "51": {
     "authors": [
       "Steven Allers",
       "Kyle A O’Connell",
@@ -2505,7 +2652,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Reusable tutorials for using cloud-based computing environments for the analysis of bacterial gene expression data from bulk RNA sequencing"
   },
-  "49": {
+  "52": {
     "authors": [
       "The Galaxy Community",
       "Linelle Ann L Abueg",
@@ -2639,7 +2786,7 @@
       "Paul Zierep",
       "Rand Zoabi"
     ],
-    "citationCount": 797,
+    "citationCount": 939,
     "doi": "https://doi.org/10.1093/nar/gkae410",
     "journal": "Nucleic Acids Research",
     "pmid": "38769056",
@@ -2650,7 +2797,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update"
   },
-  "50": {
+  "53": {
     "authors": ["Yanjun Zhou"],
     "citationCount": 0,
     "doi": "https://doi.org/10.1109/JCICE61382.2024.00057",
@@ -2663,9 +2810,9 @@
     "publisher": "IEEE",
     "title": "Optimization Strategy of University Library Knowledge Service Based on Data Management"
   },
-  "51": {
+  "54": {
     "authors": ["Laura Adam", "George H. McArthur"],
-    "citationCount": 3,
+    "citationCount": 4,
     "doi": "https://doi.org/10.1089/apb.2023.0035",
     "journal": "Applied Biosafety",
     "pmid": "39372512",
@@ -2676,7 +2823,7 @@
     "publisher": "SAGE Publications",
     "title": "Substitution Attacks: A Catalyst to Reframe the DNA Manufacturing Cyberbiosecurity Landscape in the Age of Benchtop Synthesizers"
   },
-  "52": {
+  "55": {
     "authors": [
       "Helen Rankin Willsey",
       "Eleanor G. Seaby",
@@ -2685,7 +2832,7 @@
       "Matthew Guille",
       "Robert M. Grainger"
     ],
-    "citationCount": 8,
+    "citationCount": 10,
     "doi": "https://doi.org/10.1242/dmm.050754",
     "journal": "Disease Models & Mechanisms",
     "pmid": "38832520",
@@ -2696,7 +2843,7 @@
     "publisher": "The Company of Biologists",
     "title": "Modelling human genetic disorders in Xenopus tropicalis"
   },
-  "53": {
+  "56": {
     "authors": [
       "Dylan J. Taylor",
       "Jordan M. Eizenga",
@@ -2710,7 +2857,7 @@
       "Benedict Paten",
       "Michael C. Schatz"
     ],
-    "citationCount": 49,
+    "citationCount": 55,
     "doi": "https://doi.org/10.1146/annurev-genom-021623-081639",
     "journal": "Annual Review of Genomics and Human Genetics",
     "pmid": "38663087",
@@ -2721,9 +2868,9 @@
     "publisher": "Annual Reviews",
     "title": "Beyond the Human Genome Project: The Age of Complete Human Genome Sequences and Pangenome References"
   },
-  "54": {
+  "57": {
     "authors": ["Yesodhai Balagurunathan", "Raja Rajeswari Sethuraman"],
-    "citationCount": 11,
+    "citationCount": 13,
     "doi": "https://doi.org/10.1007/s40031-024-01058-3",
     "journal": "Journal of The Institution of Engineers (India): Series B",
     "pmid": null,
@@ -2734,7 +2881,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "An Analysis of Ethics-Based Foundation and Regulatory Issues for Genomic Data Privacy"
   },
-  "55": {
+  "58": {
     "authors": [
       "Erika Kim",
       "Tanja Davidsen",
@@ -2752,7 +2899,7 @@
       "Jill S. Barnholtz-Sloan",
       "Anthony R. Kerlavage"
     ],
-    "citationCount": 8,
+    "citationCount": 10,
     "doi": "https://doi.org/10.1158/0008-5472.CAN-23-2730",
     "journal": "Cancer Research",
     "pmid": "38488510",
@@ -2763,7 +2910,7 @@
     "publisher": "American Association for Cancer Research (AACR)",
     "title": "NCI Cancer Research Data Commons: Lessons Learned and Future State"
   },
-  "56": {
+  "59": {
     "authors": [
       "Kevin D. Hyde",
       "Petr Baldrian",
@@ -2796,7 +2943,7 @@
       "Ali H. Bahkali",
       "Arttapon Walker"
     ],
-    "citationCount": 95,
+    "citationCount": 108,
     "doi": "https://doi.org/10.1007/s13225-023-00532-5",
     "journal": "Fungal Diversity",
     "pmid": null,
@@ -2804,10 +2951,10 @@
     "publicationMonth": 3,
     "publicationTimestamp": 1710892800000,
     "publicationYear": 2024,
-    "publisher": "BioAcademic Press",
+    "publisher": "BioAcademic Press Ltd.",
     "title": "Current trends, limitations and future research in the fungi?"
   },
-  "57": {
+  "60": {
     "authors": [
       "Ling-Hong Hung",
       "Bryce Fukuda",
@@ -2816,7 +2963,7 @@
       "Wes Lloyd",
       "Ka Yee Yeung"
     ],
-    "citationCount": 1,
+    "citationCount": 3,
     "doi": "https://doi.org/10.1371/journal.pone.0318676",
     "journal": "PLOS ONE",
     "pmid": "40036210",
@@ -2827,9 +2974,9 @@
     "publisher": "Public Library of Science (PLoS)",
     "title": "Harmonizing and integrating the NCI Genomic Data Commons through accessible, interactive, and cloud-enabled workflows"
   },
-  "58": {
+  "61": {
     "authors": ["Harshvardhan J. Pandit", "Beatriz Esteves"],
-    "citationCount": 14,
+    "citationCount": 16,
     "doi": "https://doi.org/10.3233/sw-243583",
     "journal": "Semantic Web",
     "pmid": null,
@@ -2840,7 +2987,7 @@
     "publisher": "SAGE Publications",
     "title": "Enhancing Data Use Ontology (DUO) for health-data sharing by extending it with ODRL and DPV"
   },
-  "59": {
+  "62": {
     "authors": [
       "Jacques Serizay",
       "Cyril Matthey-Doret",
@@ -2848,7 +2995,7 @@
       "Lyam Baudry",
       "Romain Koszul"
     ],
-    "citationCount": 24,
+    "citationCount": 33,
     "doi": "https://doi.org/10.1038/s41467-024-44761-x",
     "journal": "Nature Communications",
     "pmid": "38316789",
@@ -2859,7 +3006,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Orchestrating chromosome conformation capture analysis with Bioconductor"
   },
-  "60": {
+  "63": {
     "authors": [
       "Michael H. Duyzend",
       "Pilar Cacheiro",
@@ -2882,7 +3029,7 @@
     "publisher": "Wiley",
     "title": "Improving prenatal diagnosis through standards and aggregation"
   },
-  "61": {
+  "64": {
     "authors": [
       "Qian Liu",
       "Qiang Hu",
@@ -2901,7 +3048,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "ReUseData: an R/Bioconductor tool for reusable and reproducible genomic data management"
   },
-  "62": {
+  "65": {
     "authors": [
       "Marcel Jentsch",
       "Valentin Schneider-Lunitz",
@@ -2923,7 +3070,7 @@
     "publisher": "F1000 Research Ltd",
     "title": "Creating cloud platforms for supporting FAIR data management in biomedical research projects."
   },
-  "63": {
+  "66": {
     "authors": ["Sheng Yang", "Kristina Gaietto", "Wei Chen"],
     "citationCount": 1,
     "doi": "https://doi.org/10.1165/rcmb.2023-0439ED",
@@ -2936,7 +3083,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Mapping a New Course to Understand Lung Biology Mechanisms: LungMAP.net"
   },
-  "64": {
+  "67": {
     "authors": ["Gilberto A. Gamboa-Bernal"],
     "citationCount": 0,
     "doi": "https://doi.org/10.5294/pebi.2023.27.2.1",
@@ -2949,7 +3096,7 @@
     "publisher": "Universidad de la Sabana",
     "title": "Proyecto genoma veinte años después: el primer 'pangenoma humano'"
   },
-  "65": {
+  "68": {
     "authors": [
       "Kristin Bornstein",
       "Gary Gryan",
@@ -2968,7 +3115,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "The NIH Comparative Genomics Resource: addressing the promises and challenges of comparative genomics on human health"
   },
-  "66": {
+  "69": {
     "authors": ["Natalie Viljoen", "Felicity Burt", "Jacqueline Weyer"],
     "citationCount": 2,
     "doi": "https://doi.org/10.1128/MRA.00355-23",
@@ -2981,7 +3128,7 @@
     "publisher": "American Society for Microbiology",
     "title": "Coding-complete genome of human alphaherpesvirus 1 isolated from a case of fulminant hepatitis"
   },
-  "67": {
+  "70": {
     "authors": [
       "Mikhail Kolmogorov",
       "Kimberley J. Billingsley",
@@ -3014,7 +3161,7 @@
       "Cornelis Blauwendraat",
       "Benedict Paten"
     ],
-    "citationCount": 146,
+    "citationCount": 154,
     "doi": "https://doi.org/10.1038/s41592-023-01993-x",
     "journal": "Nature Methods",
     "pmid": "37710018",
@@ -3025,7 +3172,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Scalable Nanopore sequencing of human genomes provides a comprehensive view of haplotype-resolved variation and methylation"
   },
-  "68": {
+  "71": {
     "authors": [
       "Nicole Deflaux",
       "Margaret Sunitha Selvaraj",
@@ -3045,7 +3192,7 @@
       "Pradeep Natarajan",
       "Alexander G. Bick"
     ],
-    "citationCount": 19,
+    "citationCount": 20,
     "doi": "https://doi.org/10.1038/s41467-023-41185-x",
     "journal": "Nature Communications",
     "pmid": "37669985",
@@ -3056,7 +3203,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Demonstrating paths for unlocking the value of cloud genomics through cross cohort analysis"
   },
-  "69": {
+  "72": {
     "authors": [
       "Amokelani C. Mahungu",
       "Elizabeth Steyn",
@@ -3074,7 +3221,7 @@
       "Melissa Nel",
       "Jeannine M. Heckmann"
     ],
-    "citationCount": 14,
+    "citationCount": 17,
     "doi": "https://doi.org/10.3389/fneur.2023.1239725",
     "journal": "Frontiers in Neurology",
     "pmid": "37712079",
@@ -3085,7 +3232,7 @@
     "publisher": "Frontiers Media SA",
     "title": "The mutational profile in a South African cohort with inherited neuropathies and spastic paraplegia"
   },
-  "70": {
+  "73": {
     "authors": [
       "Kelsey R. Mayo",
       "Melissa A. Basford",
@@ -3123,7 +3270,7 @@
       "David Glazer",
       "Paul A. Harris"
     ],
-    "citationCount": 62,
+    "citationCount": 70,
     "doi": "https://doi.org/10.1146/annurev-biodatasci-122120-104825",
     "journal": "Annual Review of Biomedical Data Science",
     "pmid": "37561600",
@@ -3134,7 +3281,7 @@
     "publisher": "Annual Reviews",
     "title": "The All of Us Data and Research Center: Creating a Secure, Scalable, and Sustainable Ecosystem for Biomedical Research"
   },
-  "71": {
+  "74": {
     "authors": [
       "Brendan J Pinto",
       "Brian O’Connor",
@@ -3142,7 +3289,7 @@
       "Samantha Zarate",
       "Melissa A Wilson"
     ],
-    "citationCount": 9,
+    "citationCount": 12,
     "doi": "https://doi.org/10.1093/g3journal/jkad169",
     "journal": "G3: Genes, Genomes, Genetics",
     "pmid": "37497639",
@@ -3153,7 +3300,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Concerning the eXclusion in human genomics: the choice of sex chromosome representation in the human genome drastically affects the number of identified variants"
   },
-  "72": {
+  "75": {
     "authors": [
       "Rebecca Keener",
       "Surya Chhetri",
@@ -3266,7 +3413,7 @@
     "publisher": "openRxiv",
     "title": "Validation of human telomere length trans-ancestry meta-analysis association signals identifies POP5 and KBTBD6 as novel human telomere length regulation genes"
   },
-  "73": {
+  "76": {
     "authors": [
       "Arang Rhie",
       "Sergey Nurk",
@@ -3356,7 +3503,7 @@
       "Kateryna D. Makova",
       "Adam M. Phillippy"
     ],
-    "citationCount": 421,
+    "citationCount": 449,
     "doi": "https://doi.org/10.1038/s41586-023-06457-y",
     "journal": "Nature",
     "pmid": "37612512",
@@ -3367,7 +3514,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "The complete sequence of a human Y chromosome"
   },
-  "74": {
+  "77": {
     "authors": ["Brian Walsh", "Jordan A. Lee", "Kyle Ellrott"],
     "citationCount": 0,
     "doi": "https://doi.org/10.1101/2023.06.26.23291922",
@@ -3380,7 +3527,7 @@
     "publisher": "openRxiv",
     "title": "pfb_fhir: A utility to extract clinical data systems into a portable format"
   },
-  "75": {
+  "78": {
     "authors": ["Jinyoung Baek", "Jonathan Lawson", "Vasiliki Rahimzadeh"],
     "citationCount": 3,
     "doi": "https://doi.org/10.2196/49822",
@@ -3393,14 +3540,14 @@
     "publisher": "JMIR Publications Inc.",
     "title": "Investigating the Roles and Responsibilities of Institutional Signing Officials After Data Sharing Policy Reform for Federally Funded Research in the United States: National Survey"
   },
-  "76": {
+  "79": {
     "authors": [
       "James Casaletto",
       "Alexander Bernier",
       "Robyn McDougall",
       "Melissa S. Cline"
     ],
-    "citationCount": 51,
+    "citationCount": 56,
     "doi": "https://doi.org/10.1146/annurev-genom-110122-084756",
     "journal": "Annual Review of Genomics and Human Genetics",
     "pmid": "37253596",
@@ -3411,13 +3558,13 @@
     "publisher": "Annual Reviews",
     "title": "Federated Analysis for Privacy-Preserving Data Sharing: A Technical and Legal Primer"
   },
-  "77": {
+  "80": {
     "authors": [
       "Nathan C. Sheffield",
       "Nathan J. LeRoy",
       "Oleksandr Khoroshevskyi"
     ],
-    "citationCount": 9,
+    "citationCount": 10,
     "doi": "https://doi.org/10.3389/fgene.2023.1154198",
     "journal": "Frontiers in Genetics",
     "pmid": "37287537",
@@ -3428,7 +3575,7 @@
     "publisher": "Frontiers Media SA",
     "title": "Challenges to sharing sample metadata in computational genomics"
   },
-  "78": {
+  "81": {
     "authors": [
       "Stan Ahalt",
       "Paul Avillach",
@@ -3489,7 +3636,7 @@
       "Stephanie Suber",
       "Joe Asare"
     ],
-    "citationCount": 14,
+    "citationCount": 16,
     "doi": "https://doi.org/10.1093/jamia/ocad048",
     "journal": "Journal of the American Medical Informatics Association",
     "pmid": "37192819",
@@ -3500,7 +3647,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Building a collaborative cloud platform to accelerate heart, lung, blood, and sleep research"
   },
-  "79": {
+  "82": {
     "authors": [
       "Luana Licata",
       "Allegra Via",
@@ -3525,7 +3672,7 @@
       "Lucrezia Valeriani",
       "Emidio Capriotti"
     ],
-    "citationCount": 16,
+    "citationCount": 19,
     "doi": "https://doi.org/10.3389/fmolb.2023.1169109",
     "journal": "Frontiers in Molecular Biosciences",
     "pmid": "37234922",
@@ -3536,7 +3683,7 @@
     "publisher": "Frontiers Media SA",
     "title": "Resources and tools for rare disease variant interpretation"
   },
-  "80": {
+  "83": {
     "authors": [
       "Nicole Deflaux",
       "Margaret Sunitha Selvaraj",
@@ -3567,7 +3714,7 @@
     "publisher": "openRxiv",
     "title": "Cloud gazing: demonstrating paths for unlocking the value of cloud genomics through cross-cohort analysis"
   },
-  "81": {
+  "84": {
     "authors": [
       "Luiza Petrosyan",
       "Rafael Aleixandre-Benavent",
@@ -3576,18 +3723,18 @@
       "Antonia Ferrer-Sapena",
       "Andrea Sixto-Costoya"
     ],
-    "citationCount": 17,
+    "citationCount": 18,
     "doi": "https://doi.org/10.1016/j.ecoinf.2023.102126",
     "journal": "Ecological Informatics",
     "pmid": null,
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 9,
     "publicationTimestamp": 1693526400000,
     "publicationYear": 2023,
     "publisher": "Elsevier BV",
     "title": "FAIR degree assessment in agriculture datasets using the F-UJI tool"
   },
-  "82": {
+  "85": {
     "authors": [
       "Benjamin C. Hitz",
       "Jin-Wook Lee",
@@ -3650,7 +3797,7 @@
       "Barbara Wold",
       "J. Michael Cherry"
     ],
-    "citationCount": 138,
+    "citationCount": 148,
     "doi": "https://doi.org/10.1101/2023.04.04.535623",
     "journal": "openRxiv",
     "pmid": "37503119",
@@ -3661,24 +3808,24 @@
     "publisher": "openRxiv",
     "title": "The ENCODE Uniform Analysis Pipelines"
   },
-  "83": {
+  "86": {
     "authors": [
       "Jacklyn M. Dahlquist",
       "Sarah C. Nelson",
       "Stephanie M. Fullerton"
     ],
-    "citationCount": 13,
+    "citationCount": 15,
     "doi": "https://doi.org/10.1016/j.xhgg.2023.100196",
     "journal": "Human Genetics and Genomics Advances",
     "pmid": "37181330",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 7,
     "publicationTimestamp": 1688169600000,
     "publicationYear": 2023,
     "publisher": "Elsevier BV",
     "title": "Cloud-based biomedical data storage and analysis for genomic research: Landscape analysis of data governance in emerging NIH-supported platforms"
   },
-  "84": {
+  "87": {
     "authors": ["Mahmoud Ahmed", "Hyun Joon Kim", "Deok Ryong Kim"],
     "citationCount": 2,
     "doi": "https://doi.org/10.3389/fgene.2023.1106631",
@@ -3691,7 +3838,7 @@
     "publisher": "Frontiers Media SA",
     "title": "Maximizing the utility of public data"
   },
-  "85": {
+  "88": {
     "authors": [
       "Christiam Camacho",
       "Grzegorz M. Boratyn",
@@ -3699,7 +3846,7 @@
       "Roberto Vera Alvarez",
       "Thomas L. Madden"
     ],
-    "citationCount": 110,
+    "citationCount": 117,
     "doi": "https://doi.org/10.1186/s12859-023-05245-9",
     "journal": "BMC Bioinformatics",
     "pmid": "36967390",
@@ -3710,7 +3857,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "ElasticBLAST: accelerating sequence search via cloud computing"
   },
-  "86": {
+  "89": {
     "authors": [
       "Chih Chuan Shih",
       "Jieqi Chen",
@@ -3751,18 +3898,18 @@
       "Patrick Tan",
       "Rajkumar Dorajoo"
     ],
-    "citationCount": 10,
+    "citationCount": 11,
     "doi": "https://doi.org/10.1016/j.isci.2023.106546",
     "journal": "iScience",
     "pmid": "37123247",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 4,
     "publicationTimestamp": 1680307200000,
     "publicationYear": 2023,
     "publisher": "Elsevier BV",
     "title": "A five-safes approach to a secure and scalable genomics data repository"
   },
-  "87": {
+  "90": {
     "authors": [
       "M. Mahmoud",
       "Y. Huang",
@@ -3779,7 +3926,7 @@
       "S. E. Levy",
       "F. J. Sedlazeck"
     ],
-    "citationCount": 104,
+    "citationCount": 117,
     "doi": "https://doi.org/10.1038/s41467-024-44804-3",
     "journal": "Nature Communications",
     "pmid": "38281971",
@@ -3790,7 +3937,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Utility of long-read sequencing for All of Us"
   },
-  "88": {
+  "91": {
     "authors": [
       "Melanie Kirsche",
       "Gautam Prabhu",
@@ -3800,7 +3947,7 @@
       "Sergey Aganezov",
       "Michael C. Schatz"
     ],
-    "citationCount": 106,
+    "citationCount": 113,
     "doi": "https://doi.org/10.1038/s41592-022-01753-3",
     "journal": "Nature Methods",
     "pmid": "36658279",
@@ -3811,7 +3958,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Jasmine and Iris: population-scale structural variant comparison and analysis"
   },
-  "89": {
+  "92": {
     "authors": [
       "Stephanie A Felker",
       "James MJ Lawlor",
@@ -3843,7 +3990,7 @@
     "publisher": "openRxiv",
     "title": "Poison exon annotations improve the yield of clinically relevant variants in genomic diagnostic testing"
   },
-  "90": {
+  "93": {
     "authors": [
       "Chathura J. Gunasekara",
       "Harry MacKay",
@@ -3859,7 +4006,7 @@
       "Cristian Coarfa",
       "Robert A. Waterland"
     ],
-    "citationCount": 37,
+    "citationCount": 40,
     "doi": "https://doi.org/10.1186/s13059-022-02827-3",
     "journal": "Genome Biology",
     "pmid": "36631879",
@@ -3870,7 +4017,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Systemic interindividual epigenetic variation in humans is associated with transposable elements and under strong genetic control"
   },
-  "91": {
+  "94": {
     "authors": [
       "Alexander Bernier",
       "Maili Raven-Adams",
@@ -3881,14 +4028,14 @@
     "doi": "https://doi.org/10.1177/20539517231163174",
     "journal": "Big Data & Society",
     "pmid": null,
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 1,
     "publicationTimestamp": 1672531200000,
     "publicationYear": 2023,
     "publisher": "SAGE Publications",
     "title": "Recording the ethical provenance of data and automating data stewardship"
   },
-  "92": {
+  "95": {
     "authors": [
       "Jodell E. Linder",
       "Aimee Allworth",
@@ -4308,18 +4455,18 @@
       "Yufeng Shen",
       "Josh F. Peterson"
     ],
-    "citationCount": 102,
+    "citationCount": 108,
     "doi": "https://doi.org/10.1016/j.gim.2023.100006",
     "journal": "Genetics in Medicine",
     "pmid": "36621880",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 4,
     "publicationTimestamp": 1680307200000,
     "publicationYear": 2023,
     "publisher": "Elsevier BV",
     "title": "Returning integrated genomic risk and clinical recommendations: The eMERGE study"
   },
-  "93": {
+  "96": {
     "authors": [
       "Helena Rasche",
       "Cameron Hyde",
@@ -4336,7 +4483,7 @@
       "Björn Grüning",
       "Andrew Stubbs"
     ],
-    "citationCount": 1,
+    "citationCount": 2,
     "doi": "https://doi.org/10.1093/gigascience/giad048",
     "journal": "GigaScience",
     "pmid": "37395629",
@@ -4347,7 +4494,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Training Infrastructure as a Service"
   },
-  "94": {
+  "97": {
     "authors": [
       "Robert H Dolin",
       "Bret S E Heale",
@@ -4370,7 +4517,7 @@
       "Powell Zhang",
       "Srikar Chamala"
     ],
-    "citationCount": 29,
+    "citationCount": 31,
     "doi": "https://doi.org/10.1093/jamia/ocac246",
     "journal": "Journal of the American Medical Informatics Association",
     "pmid": "36548217",
@@ -4381,9 +4528,9 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "Introducing HL7 FHIR Genomics Operations: a developer-friendly approach to genomics-EHR integration"
   },
-  "95": {
+  "98": {
     "authors": ["Bonnie Berger", "Yun William Yu"],
-    "citationCount": 53,
+    "citationCount": 57,
     "doi": "https://doi.org/10.1038/s41576-022-00551-z",
     "journal": "Nature Reviews Genetics",
     "pmid": "36476810",
@@ -4394,7 +4541,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Navigating bottlenecks and trade-offs in genomic data analysis"
   },
-  "96": {
+  "99": {
     "authors": [
       "Chih Chuan Shih",
       "Jieqi Chen",
@@ -4446,7 +4593,7 @@
     "publisher": "openRxiv",
     "title": "RAPTOR: A Five-Safes approach to a secure, cloud native and serverless genomics data repository"
   },
-  "97": {
+  "100": {
     "authors": ["Vasiliki Rahimzadeh", "Ge Peng", "Mildred Cho"],
     "citationCount": 0,
     "doi": "https://doi.org/10.3389/fgene.2022.876869",
@@ -4459,7 +4606,7 @@
     "publisher": "Frontiers Media SA",
     "title": "A mixed-methods protocol to develop and validate a stewardship maturity matrix for human genomic data in the cloud"
   },
-  "98": {
+  "101": {
     "authors": [
       "Nathan C. Sheffield",
       "Vivien R. Bonazzi",
@@ -4470,7 +4617,7 @@
       "Ola Spjuth",
       "Andrew D. Yates"
     ],
-    "citationCount": 24,
+    "citationCount": 26,
     "doi": "https://doi.org/10.1038/s41597-022-01619-5",
     "journal": "Scientific Data",
     "pmid": "36075919",
@@ -4481,7 +4628,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "From biomedical cloud platforms to microservices: next steps in FAIR data and analysis"
   },
-  "99": {
+  "102": {
     "authors": [
       "Hufeng Zhou",
       "Theodore Arapoglou",
@@ -4509,7 +4656,7 @@
       "Shamil R Sunyaev",
       "Xihong Lin"
     ],
-    "citationCount": 136,
+    "citationCount": 149,
     "doi": "https://doi.org/10.1093/nar/gkac966",
     "journal": "Nucleic Acids Research",
     "pmid": "36350676",
@@ -4520,9 +4667,9 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "FAVOR: functional annotation of variants online resource and annotator for variation across the human genome"
   },
-  "100": {
+  "103": {
     "authors": ["Robert L. Grossman"],
-    "citationCount": 26,
+    "citationCount": 27,
     "doi": "https://doi.org/10.1038/s41597-023-02029-x",
     "journal": "Scientific Data",
     "pmid": "36878917",
@@ -4533,7 +4680,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Ten lessons for data sharing with a data commons"
   },
-  "101": {
+  "104": {
     "authors": [
       "Wen-Wei Liao",
       "Mobin Asri",
@@ -4655,7 +4802,7 @@
       "Heng Li",
       "Benedict Paten"
     ],
-    "citationCount": 922,
+    "citationCount": 1008,
     "doi": "https://doi.org/10.1038/s41586-023-05896-x",
     "journal": "Nature",
     "pmid": "37165242",
@@ -4666,7 +4813,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "A draft human pangenome reference"
   },
-  "102": {
+  "105": {
     "authors": [
       "Vasiliki Rahimzadeh",
       "Jonathan Lawson",
@@ -4677,14 +4824,14 @@
     "doi": "https://doi.org/10.1089/bio.2022.0042",
     "journal": "Biopreservation and Biobanking",
     "pmid": "35772014",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 10,
     "publicationTimestamp": 1664582400000,
     "publicationYear": 2022,
     "publisher": "SAGE Publications",
     "title": "Leveraging Algorithms to Improve Decision-Making Workflows for Genomic Data Access and Management"
   },
-  "103": {
+  "106": {
     "authors": [
       "Kathleen D. Muenzen",
       "Laura M. Amendola",
@@ -4707,18 +4854,18 @@
       "Gail P. Jarvik",
       "David R. Crosslin"
     ],
-    "citationCount": 9,
+    "citationCount": 10,
     "doi": "https://doi.org/10.1016/j.xhgg.2022.100120",
     "journal": "Human Genetics and Genomics Advances",
     "pmid": "35707062",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 7,
     "publicationTimestamp": 1656633600000,
     "publicationYear": 2022,
     "publisher": "Elsevier BV",
     "title": "Lessons learned and recommendations for data coordination in collaborative research: The CSER consortium experience"
   },
-  "104": {
+  "107": {
     "authors": [
       "Genevieve L. Wojcik",
       "Jessica Murphy",
@@ -4730,7 +4877,7 @@
       "Steven Buyske",
       "Audrey E. Hendricks"
     ],
-    "citationCount": 29,
+    "citationCount": 30,
     "doi": "https://doi.org/10.1038/s41576-022-00487-4",
     "journal": "Nature Reviews Genetics",
     "pmid": "35581355",
@@ -4741,14 +4888,14 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "Opportunities and challenges for the use of common controls in sequencing studies"
   },
-  "105": {
+  "108": {
     "authors": [
       "Kym M. Boycott",
       "Danielle R. Azzariti",
       "Ada Hamosh",
       "Heidi L. Rehm"
     ],
-    "citationCount": 44,
+    "citationCount": 45,
     "doi": "https://doi.org/10.1002/humu.24373",
     "journal": "Human Mutation",
     "pmid": "35537081",
@@ -4759,7 +4906,7 @@
     "publisher": "Wiley",
     "title": "Seven years since the launch of the Matchmaker Exchange: The evolution of genomic matchmaking"
   },
-  "106": {
+  "109": {
     "authors": [
       "Eleanor G. Seaby",
       "Damian Smedley",
@@ -4775,14 +4922,14 @@
     "doi": "https://doi.org/10.1016/j.gim.2022.04.019",
     "journal": "Genetics in Medicine",
     "pmid": "35532742",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 8,
     "publicationTimestamp": 1659312000000,
     "publicationYear": 2022,
     "publisher": "Elsevier BV",
     "title": "A gene-to-patient approach uplifts novel disease gene discovery and identifies 18 putative novel disease genes"
   },
-  "107": {
+  "110": {
     "authors": [
       "The Galaxy Community",
       "Enis Afgan",
@@ -4892,7 +5039,7 @@
       "Wolfgang Maier",
       "Peter J Briggs"
     ],
-    "citationCount": 636,
+    "citationCount": 1028,
     "doi": "https://doi.org/10.1093/nar/gkac247",
     "journal": "Nucleic Acids Research",
     "pmid": "35446428",
@@ -4903,7 +5050,7 @@
     "publisher": "Oxford University Press (OUP)",
     "title": "The Galaxy platform for accessible, reproducible and collaborative biomedical analyses: 2022 update"
   },
-  "108": {
+  "111": {
     "authors": [
       "Ting Wang",
       "Lucinda Antonacci-Fulton",
@@ -4945,7 +5092,7 @@
       "David Haussler",
       "the Human Pangenome Reference Consortium"
     ],
-    "citationCount": 396,
+    "citationCount": 411,
     "doi": "https://doi.org/10.1038/s41586-022-04601-8",
     "journal": "Nature",
     "pmid": "35444317",
@@ -4956,7 +5103,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "The Human Pangenome Project: a global resource to map genomic diversity"
   },
-  "109": {
+  "112": {
     "authors": [
       "Robert L. Grossman",
       "Rebecca R. Boyles",
@@ -4968,7 +5115,7 @@
       "Deanne M. Taylor",
       "Stan Ahalt"
     ],
-    "citationCount": 24,
+    "citationCount": 27,
     "doi": "https://doi.org/10.1038/s41597-024-03041-5",
     "journal": "Scientific Data",
     "pmid": "38409183",
@@ -4979,20 +5126,20 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "A Framework for the Interoperability of Cloud Platforms: Towards FAIR Data in SAFE Environments"
   },
-  "110": {
+  "113": {
     "authors": ["The Genomic Data Science Community Network"],
-    "citationCount": 11,
+    "citationCount": 12,
     "doi": "https://doi.org/10.1101/gr.276496.121",
     "journal": "Genome Research",
     "pmid": "35858750",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 7,
     "publicationTimestamp": 1656633600000,
     "publicationYear": 2022,
     "publisher": "Cold Spring Harbor Laboratory",
     "title": "Diversifying the genomic data science research community"
   },
-  "111": {
+  "114": {
     "authors": [
       "Amanda L Charbonneau",
       "Arthur Brady",
@@ -5037,18 +5184,18 @@
       "C Titus Brown",
       "Owen White"
     ],
-    "citationCount": 26,
+    "citationCount": 28,
     "doi": "https://doi.org/10.1093/gigascience/giac105",
     "journal": "GigaScience",
     "pmid": "36409836",
-    "publicationDay": 1,
-    "publicationMonth": 1,
+    "publicationDay": null,
+    "publicationMonth": null,
     "publicationTimestamp": 1640995200000,
     "publicationYear": 2022,
     "publisher": "Oxford University Press (OUP)",
     "title": "Making Common Fund data more findable: catalyzing a data ecosystem"
   },
-  "112": {
+  "115": {
     "authors": [
       "Faisal M. Fadlelmola",
       "Lyndon Zass",
@@ -5063,14 +5210,14 @@
     "doi": "https://doi.org/10.1016/j.jbi.2021.103900",
     "journal": "Journal of Biomedical Informatics",
     "pmid": "34506960",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 10,
     "publicationTimestamp": 1633046400000,
     "publicationYear": 2021,
     "publisher": "Elsevier BV",
     "title": "Data Management Plans in the genomics research revolution of Africa: Challenges and recommendations"
   },
-  "113": {
+  "116": {
     "authors": [
       "Sanna Gudmundsson",
       "Moriel Singer‐Berk",
@@ -5083,7 +5230,7 @@
       "Daniel G. MacArthur",
       "Anne O'Donnell‐Luria"
     ],
-    "citationCount": 554,
+    "citationCount": 598,
     "doi": "https://doi.org/10.1002/humu.24309",
     "journal": "Human Mutation",
     "pmid": "34859531",
@@ -5094,7 +5241,7 @@
     "publisher": "Wiley",
     "title": "Variant interpretation using population databases: Lessons from gnomAD"
   },
-  "114": {
+  "117": {
     "authors": [
       "Sergey Aganezov",
       "Stephanie M. Yan",
@@ -5130,18 +5277,18 @@
       "Justin M. Zook",
       "Michael C. Schatz"
     ],
-    "citationCount": 316,
+    "citationCount": 341,
     "doi": "https://doi.org/10.1126/science.abl3533",
     "journal": "Science",
     "pmid": "35357935",
-    "publicationDay": 1,
+    "publicationDay": null,
     "publicationMonth": 4,
     "publicationTimestamp": 1648771200000,
     "publicationYear": 2022,
     "publisher": "American Association for the Advancement of Science (AAAS)",
     "title": "A complete reference genome improves analysis of human genetic variation"
   },
-  "115": {
+  "118": {
     "authors": [
       "Christopher Wilks",
       "Shijie C. Zheng",
@@ -5159,7 +5306,7 @@
       "Kasper D. Hansen",
       "Ben Langmead"
     ],
-    "citationCount": 241,
+    "citationCount": 267,
     "doi": "https://doi.org/10.1186/s13059-021-02533-6",
     "journal": "Genome Biology",
     "pmid": "34844637",
@@ -5170,7 +5317,7 @@
     "publisher": "Springer Science and Business Media LLC",
     "title": "recount3: summaries and queries for large-scale RNA-seq expression and splicing"
   },
-  "116": {
+  "119": {
     "authors": [
       "Chelsea Lowther",
       "Elise Valkanas",
@@ -5228,5 +5375,88 @@
     "publicationYear": 2020,
     "publisher": "openRxiv",
     "title": "Systematic evaluation of genome sequencing for the assessment of fetal structural anomalies"
+  },
+  "120": {
+    "authors": [
+      "James V. Neiswender",
+      "Samuel Maffa",
+      "Lisa Brenan",
+      "Dina ElHarouni",
+      "Yejie Yun",
+      "Isabella Boyle",
+      "Kirsty Wienand",
+      "Haider Inam",
+      "Tate Bertea",
+      "Ashley Anderson",
+      "Megan Wong",
+      "Matias Enriquez",
+      "Evan Lenz",
+      "Beatriz Villafranca",
+      "Nora Shanks",
+      "Mary Hager",
+      "Nia Lloyd",
+      "Hannah Shadmany",
+      "Sarah J. Wie",
+      "Harry Liang",
+      "Konnor Yunghans",
+      "Xiaomeng Zhang",
+      "Lauren Golden",
+      "Hannah Harris",
+      "Serena Day",
+      "Philip Montgomery",
+      "Samantha Stokes",
+      "Ross M. Giglio",
+      "Cynthia Hajal",
+      "James R. Whittle",
+      "Guadalupe Garcia",
+      "Caitlin E. Mills",
+      "Mehdi Touat",
+      "Kristine Pelton",
+      "Hongyu Li",
+      "Prem Sai Prabhakar",
+      "Sonja Herter",
+      "Zoe Hoffmann Kamrat",
+      "Dan Gui",
+      "Julien Dilly",
+      "Chen Khuan Wong",
+      "Jimmy A. Guo",
+      "Sangita Pal",
+      "Yossef Baidi",
+      "Ryan Johnston",
+      "Daniel D. Brown",
+      "Sonam Bhatia",
+      "Peter S. Winter",
+      "Srivatsan Raghavan",
+      "Rameen Beroukhim",
+      "Eva Colas",
+      "David L. Spector",
+      "Adam J. Bass",
+      "Peter K. Sorger",
+      "Yu Chen",
+      "Sarah J. Hill",
+      "Steffi Oesterreich",
+      "Adrian V. Lee",
+      "Himisha Beltran",
+      "Jesse S. Boehm",
+      "Yuen-Yi Tseng",
+      "David E. Root",
+      "William C. Hahn",
+      "Andrew J. Aguirre",
+      "Catarina D. Campbell",
+      "Keith L. Ligon",
+      "Joshua M. Dempster",
+      "Tsukasa Shibue",
+      "Francisca Vazquez"
+    ],
+    "citationCount": 6,
+    "doi": "https://doi.org/10.1038/s41586-026-10843-7",
+    "journal": "Nature",
+    "pmid": "42557315",
+    "publicationDay": 5,
+    "publicationMonth": 8,
+    "publicationTimestamp": 1785888000000,
+    "publicationYear": 2026,
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "A dependency map enhanced with next-generation 3D cancer models"
   }
 }

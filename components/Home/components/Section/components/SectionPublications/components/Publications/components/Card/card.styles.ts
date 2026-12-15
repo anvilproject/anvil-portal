@@ -13,7 +13,7 @@ export const Card = styled(GridCard)`
     text-decoration: none;
   }
 
-  .MuiButton-textPrimary {
+  .MuiButton-text.MuiButton-colorPrimary {
     justify-self: flex-start;
   }
 ` as typeof MCard;

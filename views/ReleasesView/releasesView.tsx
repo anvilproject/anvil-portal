@@ -12,21 +12,19 @@ import { Fragment, JSX } from "react";
 import { SectionContent } from "../../components/Layout/components/Section/components/SectionContent/sectionContent";
 import { SectionHero } from "../../components/Layout/components/Section/components/SectionHero/sectionHero";
 import { PageProps } from "../../pages/releases/index";
-import { useScrollMarginTop } from "./hook";
 import { StyledCard } from "./releasesView.styles";
 import { groupReleasesByYear } from "./utils";
 
 export const ReleasesView = (props: PageProps): JSX.Element => {
-  const scrollMarginTop = useScrollMarginTop();
   const releasesByYear = groupReleasesByYear(props.releases);
   return (
     <Fragment>
       <SectionHero {...props} />
       <SectionContent
         content={
-          <Stack gap={8} useFlexGap>
+          <Stack spacing={8} useFlexGap>
             {[...releasesByYear].map(([year, releases]) => (
-              <Stack key={year} gap={4} useFlexGap>
+              <Stack key={year} spacing={4} useFlexGap>
                 <Typography
                   component="h3"
                   variant={TYPOGRAPHY_PROPS.VARIANT.HEADING_SMALL}
@@ -34,14 +32,9 @@ export const ReleasesView = (props: PageProps): JSX.Element => {
                   {year}
                 </Typography>
                 {releases.map((release) => (
-                  <StyledCard
-                    key={release.id}
-                    id={release.id}
-                    elevation={1}
-                    sx={{ scrollMarginTop }}
-                  >
+                  <StyledCard key={release.id} id={release.id} elevation={1}>
                     <CardActionArea cardUrl={release.url}>
-                      <Stack gap={0} useFlexGap>
+                      <Stack>
                         <CardSecondaryText>
                           {release.dateLabel}
                         </CardSecondaryText>

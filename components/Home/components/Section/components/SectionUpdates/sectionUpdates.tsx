@@ -1,5 +1,6 @@
-import { ButtonSecondary } from "@databiosphere/findable-ui/lib/components/common/Button/components/ButtonSecondary/buttonSecondary";
 import { ToggleButton } from "@databiosphere/findable-ui/lib/components/common/ToggleButtonGroup/toggleButtonGroup";
+import { BUTTON_PRESETS } from "@databiosphere/findable-ui/lib/contracts/mui/Button/presets";
+import { Button } from "@mui/material";
 import { JSX, useState } from "react";
 import { useSectionsData } from "../../../../../../providers/sectionsData";
 import {
@@ -8,6 +9,7 @@ import {
   SectionSubtitle,
   SectionTitle,
 } from "../../section.styles";
+import { MailingList } from "./components/MailingList/mailingList";
 import { Updates } from "./components/Updates/updates";
 import { UPDATE_VIEW } from "./constants";
 import {
@@ -41,10 +43,14 @@ export const SectionUpdates = (): JSX.Element => {
         </Headline>
         <Updates cards={cards} />
         <SectionActions>
-          <ButtonSecondary href={`/${updateName}`}>
+          <Button
+            {...BUTTON_PRESETS.SECONDARY_OUTLINED}
+            href={`/${updateName}`}
+          >
             Show All {updateName}
-          </ButtonSecondary>
+          </Button>
         </SectionActions>
+        <MailingList />
       </SectionLayout>
     </Section>
   );

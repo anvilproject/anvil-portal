@@ -96,7 +96,7 @@ CHRONIC	Chronic Diseases
 CI	cardiac inflammation
 CIM	Chemotherapy Induced Mucositis
 CKD-COMP	Chronic Kidney Disease and Related Complications
-CLA	Data use is restricted to researchers studying cardiovascular disease, lipoprotein metabolism disorders/atherosclerosis
+CLA	Cardiovascular disease, lipoprotein metabolism disorders/atherosclerosis
 CLL	Chronic Lymphocytic Leukemia
 CMED	Cardiovascular, Metabolic, and Endocrine Diseases
 CMP	Cardiomyopathy
@@ -221,7 +221,7 @@ LC	Lung Cancer
 LCCLD	Liver Cancer and Chronic Liver Disease
 LCS	Lung Cancer or Smoking
 LCTC	Lung Cancer and Thoracic Malignancies
-LD	Lung Diseases
+LD	Lung Disease
 LDS	Lung disease or smoking
 LEU	Leukemia
 LGL	LGL leukemia

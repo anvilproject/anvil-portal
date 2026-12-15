@@ -8,12 +8,13 @@ from analytics.static_site import generate_site
 from constants import (
     ANVIL_PORTAL_ID,
     ANALYTICS_START,
+    CASE_INSENSITIVE_LINK_HOSTS,
     CURRENT_MONTH,
     EXCLUDE_BOT_TRAFFIC_DATES,
-    EXCLUDE_PAGES_FILTER,
     HISTORIC_UA_DATA_PATH,
     OAUTH_PORT,
     SECRET_NAME,
+    TUTORIAL_AUDIENCE_FILTER,
 )
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -34,6 +35,8 @@ def main():
         config={
             "site_title": "AnVIL Portal",
             "logo_url": "https://anvilproject.org/consortia/logos/logoAnvil.png",
+            "logo_width": 109.58,
+            "logo_height": 40,
             "favicon_url": "https://anvilproject.org/consortia/favicons/favicon.ico",
             "logo_link": "https://anvilproject.org",
             "primary_color": "#035C94",
@@ -48,9 +51,13 @@ def main():
             "/guides/content/creating-links",
             "/guides/content/editing-an-existing-page",
         ],
-        base_dimension_filter=EXCLUDE_PAGES_FILTER,
+        base_dimension_filter=TUTORIAL_AUDIENCE_FILTER,
         search_path="/search",
         exclude_dates=EXCLUDE_BOT_TRAFFIC_DATES,
+        # The property doesn't define the custom dimensions these queries need.
+        filter_selections=False,
+        file_downloads=False,
+        case_insensitive_link_hosts=CASE_INSENSITIVE_LINK_HOSTS,
     )
 
 

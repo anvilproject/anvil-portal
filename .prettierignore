@@ -25,4 +25,5 @@ scripts/new-cser-materials
 docs/overview/publications.mdx
 
 # python
+/scripts/**/.venv/
 /scripts/**/venv/

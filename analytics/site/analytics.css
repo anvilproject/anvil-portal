@@ -8,8 +8,12 @@
  *
  * GitHub Pages setup:
  *   1. Install the package: npm install @databiosphere/findable-ui
- *   2. Copy static/analytics.css into your GitHub Pages site
- *   3. Link it in your HTML:
+ *   2. Copy static/analytics.css and static/analytics.js into your GitHub
+ *      Pages site (analytics.js runs the tooltips and toggletips)
+ *   3. Link them in your HTML. If the page still has the tooltip or
+ *      toggletip scripts that earlier versions of these notes said to paste
+ *      in, remove them: with analytics.js as well, every click on a
+ *      toggletip opens and closes it at once, so it never shows.
  *
  *   <!doctype html>
  *   <html lang="en">
@@ -17,12 +21,13 @@
  *     <meta charset="UTF-8" />
  *     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
  *     <link rel="stylesheet" href="analytics.css" />
+ *     <script defer src="analytics.js"></script>
  *   </head>
  *   <body class="fui-body">
  *     <header class="fui-header">
  *       <div class="fui-header-left">
  *         <a class="fui-header-logo" href="/">
- *           <img src="logo.svg" alt="Logo" />
+ *           <img src="logo.svg" alt="Logo" width="140" height="32" />
  *         </a>
  *       </div>
  *       <div class="fui-header-right">
@@ -53,9 +58,21 @@
  * Fonts:
  *   This file does not bundle or import web fonts. The default font stack
  *   uses "Inter" with system fallbacks. For an exact visual match, load
- *   Inter and Roboto Mono (used by .fui-code) yourself:
+ *   Inter and Roboto Mono (used by .fui-code) yourself. This snippet loads
+ *   them without blocking first paint: text paints in the fallback font
+ *   first and switches to the web fonts once they load (display=swap).
  *
- *   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Roboto+Mono&display=swap" />
+ *   <link rel="preconnect" href="https://fonts.googleapis.com" />
+ *   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ *   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Roboto+Mono&display=swap" media="print" onload="this.media='all'" />
+ *   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Roboto+Mono&display=swap" /></noscript>
+ *
+ *   The onload attribute is inline script. If the page's Content Security
+ *   Policy blocks inline script, the fonts never apply; use a plain
+ *   <link rel="stylesheet" media="all"> with the same href instead, which
+ *   delays first paint until the fonts' stylesheet loads. Keep media="all":
+ *   the Chart.js section below checks it to tell whether the fonts have
+ *   loaded.
  *
  *   To use a different font, override --fui-font-family:
  *
@@ -75,6 +92,16 @@
  *     }
  *   </style>
  *
+ * Header logo:
+ *   Put the logo's src, width and height in the HTML, so the header keeps
+ *   its space while the image loads. The logo is 32px tall; to match an
+ *   app's header, set --fui-header-logo-height to the height in its site
+ *   config, per breakpoint if it changes:
+ *
+ *   <style>
+ *     :root { --fui-header-logo-height: 40px; }
+ *   </style>
+ *
  * Responsive grid:
  *   Grid items use fixed column spans. To make them responsive,
  *   add a <style> block with media queries:
@@ -84,6 +111,143 @@
  *       .fui-card[class*="fui-grid-item"] { grid-column: 1 / -1; }
  *     }
  *   </style>
+ *
+ * Tooltips:
+ *   A tooltip shows above its trigger on hover or keyboard focus. It holds
+ *   text only: screen readers read it as the trigger's description, so a
+ *   link or other control inside it can't be used. For help content with a
+ *   link, use a toggletip (below).
+ *
+ *   Make the trigger a button with .fui-tooltip-trigger, which removes the
+ *   button styling. Screen readers announce a button's description, and
+ *   touch devices show the tooltip when it's tapped. Give an icon-only
+ *   trigger an aria-label, and keep it the wrapper's first child: the arrow
+ *   is drawn on it, and in browsers with CSS anchor positioning, the tooltip
+ *   is placed against it and slides sideways rather than run off the screen:
+ *
+ *   <span class="fui-tooltip-wrapper">
+ *     <button
+ *       aria-describedby="users-tooltip"
+ *       class="fui-tooltip-trigger"
+ *       type="button"
+ *     >
+ *       Users
+ *     </button>
+ *     <span class="fui-tooltip" id="users-tooltip" role="tooltip">
+ *       Unique visitors this month.
+ *     </span>
+ *   </span>
+ *
+ *   Escape should close an open tooltip (WCAG 1.4.13), which CSS can't do.
+ *   analytics.js does this, and keeps the tooltip closed until the pointer
+ *   and focus have both left its trigger.
+ *
+ *   Chart libraries draw their own tooltips (Chart.js draws on the canvas),
+ *   so CSS can't style them. To match .fui-tooltip in Chart.js:
+ *
+ *   Object.assign(Chart.defaults.plugins.tooltip, {
+ *     backgroundColor: "#212b36",
+ *     bodyFont: { size: 13 },
+ *     cornerRadius: 4,
+ *     padding: { x: 12, y: 8 },
+ *   });
+ *
+ * Chart.js:
+ *   Chart.js draws text on the canvas, which doesn't re-render when a web
+ *   font arrives, and chart.update() reuses the label widths it measured
+ *   for the same font family. With the Fonts snippet above, if Inter has
+ *   already loaded, draw the charts in the page's font. Otherwise draw them
+ *   straight away in a stack that leaves out Inter, and switch to the page's
+ *   font once Inter loads: the new family makes update() measure the labels
+ *   again, so the axes fit Inter. Run this after Chart.js; if Chart.js loads
+ *   with defer, run it in a DOMContentLoaded listener:
+ *
+ *   // --fui-font-family without Inter.
+ *   const FALLBACK = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
+ *   const fonts = document.querySelector(
+ *     'link[href^="https://fonts.googleapis.com/css2"]',
+ *   );
+ *   const pageFont = () =>
+ *     getComputedStyle(document.documentElement)
+ *       .getPropertyValue("--fui-font-family")
+ *       .trim();
+ *   const interLoaded =
+ *     fonts.media === "all" && document.fonts.check("400 12px Inter");
+ *   Chart.defaults.font.family = interLoaded ? pageFont() : FALLBACK;
+ *   // Create the charts.
+ *
+ *   if (!interLoaded) {
+ *     new Promise((resolve) => {
+ *       if (fonts.media === "all") return resolve();
+ *       fonts.addEventListener("load", resolve);
+ *     })
+ *       .then(() => document.fonts.load("400 12px Inter"))
+ *       .then(
+ *         () => {
+ *           Chart.defaults.font.family = pageFont();
+ *           Object.values(Chart.instances).forEach((chart) => chart.update("none"));
+ *         },
+ *         () => {}, // The font file failed: keep the fallback font.
+ *       );
+ *   }
+ *
+ *   The snippet's onload sets media to "all", and runs before any load
+ *   listener, so media === "all" means the stylesheet is in use.
+ *   document.fonts.check needs that test: before Inter's @font-face is
+ *   known, it returns true. Check media before listening, too: a script
+ *   that runs after the stylesheet has loaded never sees its load event.
+ *   Called before the stylesheet has loaded, document.fonts.load resolves
+ *   at once, because the browser doesn't know Inter yet. If the fonts are
+ *   blocked, the charts keep the fallback font, like the page's text.
+ *
+ *   If you override --fui-font-family, drop the Fonts snippet and this
+ *   wait, and set Chart.defaults.font.family to your stack.
+ *
+ * Toggletips:
+ *   A toggletip is a button that shows and hides help content. It looks
+ *   like a tooltip, but the content is part of the page, so a link in it
+ *   works by keyboard and screen reader. Make the button the wrapper's first
+ *   child and put the content after it; the content shows while the button's
+ *   aria-expanded is "true", and stays on screen like a tooltip's:
+ *
+ *   <span class="fui-toggletip">
+ *     <button
+ *       aria-controls="engagement-help"
+ *       aria-expanded="false"
+ *       aria-label="About engagement rate"
+ *       class="fui-toggletip-trigger"
+ *       type="button"
+ *     >
+ *       &#9432;
+ *     </button>
+ *     <span class="fui-toggletip-content" id="engagement-help">
+ *       Sessions where users actively engaged.
+ *       <a href="https://support.google.com/analytics/answer/11109416">
+ *         Learn more
+ *       </a>
+ *     </span>
+ *   </span>
+ *
+ *   analytics.js opens and closes the toggletip on click, and closes it on
+ *   Escape (returning focus to the button if focus was inside the toggletip),
+ *   on a tap or click outside it, or when focus moves to another element on
+ *   the page.
+ *
+ * Narrow containers:
+ *   Where the browser doesn't support CSS anchor positioning, tooltip and
+ *   toggletip content is centred on its trigger and can run off screen from
+ *   a trigger in a narrow container, such as a stat card. Put
+ *   .fui-tooltip-boundary on the block element that holds the trigger, such
+ *   as the card's label: there, the content is centred on that element, no
+ *   wider than it, and placed above it, and the arrow stays on the trigger.
+ *   The content meets the arrow only when that element is one line of
+ *   centred text with no top padding, like a stat card's label. Browsers
+ *   with anchor positioning ignore the class.
+ *
+ *   <p class="fui-tooltip-boundary">
+ *     Engagement rate
+ *     <span class="fui-toggletip">...</span>
+ *   </p>
  */
 
 /* ---------- Custom Properties ---------- */
@@ -116,6 +280,9 @@
   /* Common */
   --fui-background: #f6f6f7;
   --fui-white: #ffffff;
+
+  /* Header */
+  --fui-header-logo-height: 32px;
 
   /* Ink (text) */
   --fui-ink: #212b36;
@@ -372,6 +539,8 @@
   align-items: center;
   background: var(--fui-white);
   border-bottom: 1px solid var(--fui-smoke);
+  box-shadow: var(--fui-shadow-01);
+  box-sizing: content-box; /* 56px plus the border, as in the app */
   display: grid;
   gap: var(--fui-space-16);
   grid-template-areas: "left center right";
@@ -409,11 +578,12 @@
   display: flex;
   font: var(--fui-font-body-large-500);
   gap: var(--fui-space-8);
+  justify-self: start;
 }
 
 .fui-header-logo img {
   display: block;
-  height: 32px;
+  height: var(--fui-header-logo-height);
   width: auto;
 }
 
@@ -510,6 +680,8 @@
 .fui-code {
   font-family: "Roboto Mono", monospace;
   font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
   line-height: 24px;
 }
 
@@ -541,8 +713,19 @@
   margin: var(--fui-space-24) 0 var(--fui-space-16);
 }
 
+.fui-content h5 {
+  font: var(--fui-font-body-large-500);
+  margin: var(--fui-space-24) 0 var(--fui-space-16);
+}
+
+.fui-content h6 {
+  font: var(--fui-font-body-500);
+  margin: var(--fui-space-24) 0 var(--fui-space-16);
+}
+
 .fui-content img {
   display: block;
+  height: auto;
   margin: var(--fui-space-16) 0;
   max-width: 100%;
 }
@@ -646,9 +829,205 @@
   text-underline-position: from-font;
 }
 
+/* ---------- Tooltip and Toggletip ---------- */
+
+.fui-tooltip-wrapper,
+.fui-toggletip {
+  display: inline-flex;
+  position: relative;
+}
+
+/* Removes the button styling, so the trigger looks like the text around it */
+.fui-tooltip-trigger,
+.fui-toggletip-trigger {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  padding: 0;
+}
+
+/* Holds the arrow */
+.fui-tooltip-wrapper > :first-child,
+.fui-toggletip > :first-child {
+  position: relative;
+}
+
+.fui-tooltip-trigger {
+  cursor: help;
+}
+
+.fui-toggletip-trigger {
+  cursor: pointer;
+}
+
+.fui-tooltip,
+.fui-toggletip-content {
+  background-color: var(--fui-ink);
+  border-radius: var(--fui-radius-sm);
+  bottom: 100%;
+  box-shadow: var(--fui-shadow-02);
+  color: var(--fui-white);
+  font: var(--fui-font-body-small-400);
+  left: 50%;
+  margin-bottom: 14px;
+  max-width: min(400px, 100vw - 2 * var(--fui-space-16));
+  opacity: 0;
+  padding: var(--fui-space-8) var(--fui-space-12);
+  position: absolute;
+  text-align: start;
+  transform: translateX(-50%);
+  transition:
+    opacity 150ms,
+    visibility 150ms;
+  visibility: hidden;
+  width: max-content;
+  z-index: 1500;
+}
+
+/* Arrow. It's drawn on the trigger (the wrapper's first child), so it still
+   points at the trigger when the content slides to stay on screen or is
+   centred on a .fui-tooltip-boundary. It ignores the pointer, so a press on it
+   reaches the bridge below the content rather than the trigger. */
+.fui-tooltip-wrapper > :first-child::after,
+.fui-toggletip > :first-child::after {
+  background-color: var(--fui-ink);
+  bottom: calc(100% + 14px - 0.71em);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  content: "";
+  font: var(--fui-font-body-small-400);
+  height: 0.71em;
+  left: 50%;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  transform: translateX(-50%);
+  transition:
+    opacity 150ms,
+    visibility 150ms;
+  visibility: hidden;
+  width: 1em;
+  z-index: 1500;
+}
+
+/* Bridges the gap to the trigger, so the pointer can move onto a tooltip, and
+   a press in the gap (or on the arrow) doesn't close a toggletip */
+.fui-tooltip::after,
+.fui-toggletip-content::after {
+  content: "";
+  height: 14px;
+  left: 0;
+  position: absolute;
+  top: 100%;
+  width: 100%;
+}
+
+.fui-tooltip-wrapper:hover > :first-child::after,
+.fui-tooltip-wrapper:hover .fui-tooltip,
+.fui-tooltip-wrapper:focus-within > :first-child::after,
+.fui-tooltip-wrapper:focus-within .fui-tooltip,
+.fui-toggletip > [aria-expanded="true"]:first-child::after,
+.fui-toggletip-trigger[aria-expanded="true"] ~ .fui-toggletip-content {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* No transition while closed, so the content (and its links) hides at once. */
+.fui-toggletip > :first-child:not([aria-expanded="true"])::after,
+.fui-toggletip-trigger:not([aria-expanded="true"]) ~ .fui-toggletip-content {
+  transition: none;
+}
+
+/* Set by analytics.js when Escape is pressed. No transition, so the tooltip
+   hides at once. */
+.fui-tooltip-wrapper.fui-tooltip-dismissed > :first-child::after,
+.fui-tooltip-wrapper.fui-tooltip-dismissed .fui-tooltip {
+  opacity: 0;
+  transition: none;
+  visibility: hidden;
+}
+
+/* Keeps the content on screen. Where the browser supports anchor positioning,
+   the content is placed against the trigger (the wrapper's first child) and,
+   when centred content would overflow the viewport, lines up with the
+   trigger's left or right edge instead. Elsewhere it stays centred on the
+   trigger, or on a .fui-tooltip-boundary (below). */
+@supports (anchor-scope: all) and (position-try-fallbacks: flip-block) {
+  .fui-tooltip-wrapper,
+  .fui-toggletip {
+    anchor-scope: --fui-trigger;
+  }
+
+  .fui-tooltip-wrapper > :first-child,
+  .fui-toggletip > :first-child {
+    /* stylelint-disable-next-line plugin/use-baseline -- Applies only where the anchor positioning this @supports block tests is supported; the block below covers other browsers. */
+    anchor-name: --fui-trigger;
+  }
+
+  .fui-tooltip,
+  .fui-toggletip-content {
+    bottom: auto;
+    left: auto;
+    position: fixed;
+    /* stylelint-disable-next-line plugin/use-baseline -- Applies only where the anchor positioning this @supports block tests is supported; the block below covers other browsers. */
+    position-anchor: --fui-trigger;
+    /* stylelint-disable-next-line plugin/use-baseline -- Applies only where the anchor positioning this @supports block tests is supported; the block below covers other browsers. */
+    position-area: top;
+    position-try-fallbacks: --fui-align-trigger-start, --fui-align-trigger-end;
+    transform: none;
+  }
+}
+
+/* Keeps the content within a narrow container, such as a stat card, where the
+   browser doesn't support anchor positioning. The content is centred on the
+   .fui-tooltip-boundary element and no wider than it; the arrow stays on the
+   trigger. */
+@supports not ((anchor-scope: all) and (position-try-fallbacks: flip-block)) {
+  .fui-tooltip-boundary {
+    position: relative;
+  }
+
+  .fui-tooltip-boundary .fui-tooltip-wrapper,
+  .fui-tooltip-boundary .fui-toggletip {
+    position: static;
+  }
+
+  .fui-tooltip-boundary .fui-tooltip,
+  .fui-tooltip-boundary .fui-toggletip-content {
+    max-width: min(400px, 100%);
+  }
+}
+
+/* stylelint-disable plugin/use-baseline -- Only the anchor positioning above uses these fallbacks; other browsers ignore the rules. */
+@position-try --fui-align-trigger-start {
+  position-area: top span-right;
+}
+
+@position-try --fui-align-trigger-end {
+  position-area: top span-left;
+}
+/* stylelint-enable plugin/use-baseline */
+
+/* Links belong in a toggletip. The .fui-tooltip selector keeps links legible
+   on pages that still put them in a tooltip. */
+.fui-body .fui-tooltip a,
+.fui-body .fui-toggletip-content a {
+  color: inherit;
+}
+
 /* ---------- Responsive ---------- */
 
 @media (min-width: 768px) {
+  /* The theme's desktop heading sizes, set on the custom properties so that
+     anything using them directly (not only the heading classes) gets them. */
+  :root {
+    --fui-font-heading: 500 24px/32px var(--fui-font-family);
+    --fui-font-heading-large: 500 30px/40px var(--fui-font-family);
+    --fui-font-heading-small: 500 20px/28px var(--fui-font-family);
+    --fui-font-heading-xlarge: 500 40px/56px var(--fui-font-family);
+  }
+
   .fui-card-content {
     padding: var(--fui-space-20);
   }
@@ -667,45 +1046,31 @@
   }
 
   .fui-content h1 {
-    font-size: 30px;
     letter-spacing: -0.8px;
-    line-height: 40px;
   }
 
   .fui-content h2 {
-    font-size: 24px;
     letter-spacing: -0.4px;
-    line-height: 32px;
   }
 
   .fui-content h3 {
-    font-size: 20px;
     letter-spacing: -0.2px;
-    line-height: 28px;
   }
 
   .fui-heading {
-    font-size: 24px;
     letter-spacing: -0.4px;
-    line-height: 32px;
   }
 
   .fui-heading-large {
-    font-size: 30px;
     letter-spacing: -0.8px;
-    line-height: 40px;
   }
 
   .fui-heading-small {
-    font-size: 20px;
     letter-spacing: -0.2px;
-    line-height: 28px;
   }
 
   .fui-heading-xlarge {
-    font-size: 40px;
     letter-spacing: -1.4px;
-    line-height: 56px;
   }
 }
 

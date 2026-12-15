@@ -12,11 +12,13 @@ Information about creating/modifying the site content can be found here: [https:
 
 ### Requirements
 
-* `Node.js` ([https://nodejs.org/en/](https://nodejs.org/en/)), version 22.12.0.
+* `Node.js` ([https://nodejs.org/en/](https://nodejs.org/en/)), the version in `.nvmrc`.
 
 * We recommend using `n` ([https://github.com/tj/n](https://github.com/tj/n)) as the Node.js package manger.
 
 * `npm` ([https://www.npmjs.com/](https://www.npmjs.com/)) is bundled with `Node.js` and is required to manage application dependencies.
+
+* Install gitleaks 8.20.0 or newer, which the pre-commit hook requires: `brew install gitleaks` (other platforms: see the [gitleaks install instructions](https://github.com/gitleaks/gitleaks#installing)).
 
 ### Setup
 

@@ -1,10 +1,11 @@
-import { ButtonSecondary } from "@databiosphere/findable-ui/lib/components/common/Button/components/ButtonSecondary/buttonSecondary";
 import {
   ANCHOR_TARGET,
   REL_ATTRIBUTE,
 } from "@databiosphere/findable-ui/lib/components/Links/common/entities";
+import { BUTTON_PRESETS } from "@databiosphere/findable-ui/lib/contracts/mui/Button/presets";
 import { Button } from "@mui/material";
 import { JSX } from "react";
+import { ROUTES } from "../../../../../../routes/constants";
 import { Section, SectionLayout, SectionTitle } from "../../section.styles";
 import { Publications } from "./components/Publications/publications";
 import { CTAs, Headline, SectionActions } from "./sectionPublications.styles";
@@ -12,7 +13,6 @@ import { CTAs, Headline, SectionActions } from "./sectionPublications.styles";
 const CITE_ANVIL = "/overview/cite-anvil";
 const ADD_PUBLICATION =
   "https://github.com/anvilproject/anvil-portal/issues/new/?template=add-a-publication.md";
-const SHOW_ALL_PUBLICATIONS = "/overview/publications";
 
 export const SectionPublications = (): JSX.Element => {
   return (
@@ -21,7 +21,9 @@ export const SectionPublications = (): JSX.Element => {
         <Headline>
           <SectionTitle>Recent Publications</SectionTitle>
           <CTAs>
-            <ButtonSecondary href={CITE_ANVIL}>Cite AnVIL</ButtonSecondary>
+            <Button {...BUTTON_PRESETS.SECONDARY_OUTLINED} href={CITE_ANVIL}>
+              Cite AnVIL
+            </Button>
             <Button
               color="primary"
               href={ADD_PUBLICATION}
@@ -35,9 +37,12 @@ export const SectionPublications = (): JSX.Element => {
         </Headline>
         <Publications />
         <SectionActions>
-          <ButtonSecondary href={SHOW_ALL_PUBLICATIONS}>
+          <Button
+            {...BUTTON_PRESETS.SECONDARY_OUTLINED}
+            href={ROUTES.CITATIONS}
+          >
             Show all publications
-          </ButtonSecondary>
+          </Button>
         </SectionActions>
       </SectionLayout>
     </Section>

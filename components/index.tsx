@@ -5,13 +5,11 @@ export { Breadcrumbs } from "@databiosphere/findable-ui/lib/components/common/Br
 export { CallToActionButton } from "@databiosphere/findable-ui/lib/components/common/Button/components/CallToActionButton/callToActionButton";
 export { Card } from "@databiosphere/findable-ui/lib/components/common/Card/card";
 export { DiscourseIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/DiscourseIcon/discourseIcon";
-export { DownloadIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/DownloadIcon/downloadIcon";
 export { GitHubIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/GitHubIcon/gitHubIcon";
 export { LinkedInIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/LinkedInIcon/linkedInIcon";
 export { SlackIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/SlackIcon/slackIcon";
 export { XIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/XIcon/xIcon";
 export { YouTubeIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/YouTubeIcon/youTubeIcon";
-export { Grid } from "@databiosphere/findable-ui/lib/components/common/Grid/grid";
 export { StaticImage } from "@databiosphere/findable-ui/lib/components/common/StaticImage/staticImage";
 export { AppLayout } from "@databiosphere/findable-ui/lib/components/Layout/components/AppLayout/appLayout.styles";
 export { Footer } from "@databiosphere/findable-ui/lib/components/Layout/components/Footer/footer";
@@ -25,9 +23,11 @@ export { GridTable } from "@databiosphere/findable-ui/lib/components/Table/commo
 export { BasicCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/BasicCell/basicCell";
 export { NTagCell } from "@databiosphere/findable-ui/lib/components/Table/components/TableCell/components/NTagCell/nTagCell";
 export { ContentView } from "@databiosphere/findable-ui/lib/views/ContentView/contentView";
-export { AlertTitle } from "@mui/material";
+export { AlertTitle, Box } from "@mui/material";
 export { Champions } from "./Champions/champions";
 export { Figure } from "./common/Figure/figure";
+export { MailingListButton } from "./common/MailingListButton/mailingListButton";
+export { PageActions } from "./common/PageActions/pageActions.styles";
 export { NonBreakingSpace as NBS } from "./common/Typography/components/NonBreakingSpace/nonBreakingSpace";
 export { Subheader } from "./common/Typography/components/Subheader/subheader";
 export { TextBodyLarge500 } from "./common/Typography/components/TextBodyLarge500/textBodyLarge500";
