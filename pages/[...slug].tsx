@@ -1,7 +1,5 @@
 import { LayoutStyle } from "@databiosphere/findable-ui/lib/components/Layout/components/ContentLayout/common/entities";
 import { NavItem } from "@databiosphere/findable-ui/lib/components/Layout/components/Nav/nav";
-import { ContentsTab } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/components/ContentsTab/contentsTab";
-import { Outline } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/outline";
 import { OutlineItem } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/types";
 import { useFeatureFlag } from "@databiosphere/findable-ui/lib/hooks/useFeatureFlag/useFeatureFlag";
 import { rehypeSlug } from "@databiosphere/findable-ui/lib/utils/mdx/plugins/rehypeSlug";
@@ -16,6 +14,7 @@ import remarkGfm from "remark-gfm";
 import { ContentView, Nav, NavBarHero } from "../components";
 import { ContentEnd } from "../components/Layout/components/Content/components/ContentEnd/contentEnd";
 import { Content } from "../components/Layout/components/Content/content.styles";
+import { renderOutline } from "../components/Layout/components/Outline/utils";
 import { MDX_COMPONENTS, MDX_SCOPE } from "../docs/common/constants";
 import { NodeHero } from "../docs/common/entities";
 import {
@@ -177,16 +176,5 @@ function renderNavigation(
       Hero={hero ? <NavBarHero {...hero} /> : undefined}
       navigation={navigation}
     />
-  ) : undefined;
-}
-
-/**
- * Renders page outline.
- * @param outline - Outline items.
- * @returns outline.
- */
-function renderOutline(outline: OutlineItem[]): JSX.Element | undefined {
-  return outline.length > 0 ? (
-    <Outline outline={outline} Contents={ContentsTab} />
   ) : undefined;
 }

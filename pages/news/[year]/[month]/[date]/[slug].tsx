@@ -1,5 +1,7 @@
 import { LAYOUT_STYLE_NO_CONTRAST_DEFAULT } from "@databiosphere/findable-ui/lib/components/Layout/components/ContentLayout/common/constants";
+import { OutlineItem } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/types";
 import { rehypeSlug } from "@databiosphere/findable-ui/lib/utils/mdx/plugins/rehypeSlug";
+import { remarkHeadings } from "@databiosphere/findable-ui/lib/utils/mdx/plugins/remarkHeadings";
 import { GetStaticPaths, GetStaticProps, GetStaticPropsContext } from "next";
 import { MDXRemote, MDXRemoteSerializeResult } from "next-mdx-remote";
 import { serialize } from "next-mdx-remote/serialize";
@@ -10,11 +12,13 @@ import remarkGfm from "remark-gfm";
 import { ContentView } from "../../../../../components";
 import { ContentEnd } from "../../../../../components/Layout/components/Content/components/ContentEnd/contentEnd";
 import { Content } from "../../../../../components/Layout/components/Content/content.styles";
+import { renderOutline } from "../../../../../components/Layout/components/Outline/utils";
 import { processFrontmatter } from "../../../../../components/News/common/utils";
 import { MDX_COMPONENTS } from "../../../../../docs/common/constants";
 import {
   extractMDXFrontmatter,
   generatePaths,
+  getStaticPropOutline,
   parseFrontmatter,
 } from "../../../../../docs/common/utils";
 
@@ -27,6 +31,7 @@ interface NewsArticlePageUrlParams extends ParsedUrlQuery {
 
 interface NewsArticlePageProps {
   mdxSource: MDXRemoteSerializeResult;
+  outline: OutlineItem[];
   pageDescription: string | null;
   pageTitle: string | null;
   slug: string[];
@@ -34,6 +39,7 @@ interface NewsArticlePageProps {
 
 const NewsArticlePage = ({
   mdxSource,
+  outline,
   slug,
 }: NewsArticlePageProps): JSX.Element => {
   return (
@@ -45,6 +51,7 @@ const NewsArticlePage = ({
         </Content>
       }
       layoutStyle={LAYOUT_STYLE_NO_CONTRAST_DEFAULT}
+      outline={renderOutline(outline)}
     />
   );
 };
@@ -56,6 +63,7 @@ export const getStaticProps: GetStaticProps = async (
   const { content, data } = extractMDXFrontmatter(slug);
   const frontmatter = parseFrontmatter(data);
   if (!frontmatter || frontmatter.hidden) return { notFound: true };
+  const outline: OutlineItem[] = [];
   const mdxSource = await serialize(content, {
     // blockJS: false — v6 defaults to true and would strip {expression}
     // interpolation from MDX content.
@@ -63,7 +71,7 @@ export const getStaticProps: GetStaticProps = async (
     mdxOptions: {
       development: process.env.NODE_ENV === "development",
       rehypePlugins: [rehypeSlug],
-      remarkPlugins: [remarkGfm],
+      remarkPlugins: [[remarkHeadings, { outline }], remarkGfm],
     },
     scope: {
       frontmatter: processFrontmatter(["", frontmatter]),
@@ -72,6 +80,7 @@ export const getStaticProps: GetStaticProps = async (
   return {
     props: {
       mdxSource,
+      outline: getStaticPropOutline(outline, frontmatter),
       pageDescription: frontmatter.description ?? null,
       pageTitle: frontmatter.title ?? null,
       slug,

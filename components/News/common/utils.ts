@@ -63,7 +63,6 @@ export function processFrontmatter(
     ...frontmatter,
     date: processFrontmatterDate(frontmatter),
     enableNavigation: false,
-    enableOutline: false,
     url: processFrontmatterURL(path),
   };
 }

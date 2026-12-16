@@ -2,13 +2,11 @@ import { CardActionArea } from "@databiosphere/findable-ui/lib/components/common
 import { CardSecondaryText } from "@databiosphere/findable-ui/lib/components/common/Card/components/CardSecondaryText/cardSecondaryText";
 import { CardTitle } from "@databiosphere/findable-ui/lib/components/common/Card/components/CardTitle/cardTitle";
 import { ForwardArrowIcon } from "@databiosphere/findable-ui/lib/components/common/CustomIcon/components/ForwardArrowIcon/forwardArrowIcon";
-import { ContentsTab } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/components/ContentsTab/contentsTab";
-import { Outline } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/outline";
-import { OutlineItem } from "@databiosphere/findable-ui/lib/components/Layout/components/Outline/types";
 import { SVG_ICON_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/svgIcon";
 import { TYPOGRAPHY_PROPS } from "@databiosphere/findable-ui/lib/styles/common/mui/typography";
 import { Stack, Typography } from "@mui/material";
 import { Fragment, JSX } from "react";
+import { renderOutline } from "../../components/Layout/components/Outline/utils";
 import { SectionContent } from "../../components/Layout/components/Section/components/SectionContent/sectionContent";
 import { SectionHero } from "../../components/Layout/components/Section/components/SectionHero/sectionHero";
 import { PageProps } from "../../pages/releases/index";
@@ -57,16 +55,3 @@ export const ReleasesView = (props: PageProps): JSX.Element => {
     </Fragment>
   );
 };
-
-/**
- * Renders page outline.
- * @param outline - Outline items.
- * @returns outline.
- */
-function renderOutline(
-  outline?: OutlineItem[] | null
-): JSX.Element | undefined {
-  if (!outline) return;
-  if (outline.length === 0) return;
-  return <Outline outline={outline} Contents={ContentsTab} />;
-}
