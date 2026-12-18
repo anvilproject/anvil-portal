@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.45.0](https://github.com/anvilproject/anvil-portal/compare/v2.44.2...v2.45.0) (2026-12-18)
+
+
+### Features
+
+* show the outline on news posts by default ([#4417](https://github.com/anvilproject/anvil-portal/issues/4417)) ([#4418](https://github.com/anvilproject/anvil-portal/issues/4418)) ([75b2bbc](https://github.com/anvilproject/anvil-portal/commit/75b2bbc229f4bb7b301ce52be7d3bf8feb3e3f7e))
+
+
+### Content
+
+* add the "Navigating Your AnVIL OMOP Datasets" news post ([#4421](https://github.com/anvilproject/anvil-portal/issues/4421)) ([f5e3e13](https://github.com/anvilproject/anvil-portal/commit/f5e3e132e5e963424b4c0769a4adba67a41ee6cd))
+* add the image for the "Navigating Your AnVIL OMOP Datasets" news post ([#4420](https://github.com/anvilproject/anvil-portal/issues/4420)) ([e01aa0a](https://github.com/anvilproject/anvil-portal/commit/e01aa0a93b8d10e9874d4c3af56e27ff9138d2a8))
+* fix the dbGaP link for the eMERGE imputed array data in the navigating OMOP datasets post ([#4423](https://github.com/anvilproject/anvil-portal/issues/4423)) ([18cb770](https://github.com/anvilproject/anvil-portal/commit/18cb770d25a55fcf57286b161fc215056846780c))
+* fix the dbGaP link for the eMERGE imputed array data in the OMOP launch post ([#4422](https://github.com/anvilproject/anvil-portal/issues/4422)) ([23ab634](https://github.com/anvilproject/anvil-portal/commit/23ab634b30ad8435e3b2d3689ebaf73336367990))
+* link the "Navigating Your AnVIL OMOP Datasets" post from the clinical resource page ([#4424](https://github.com/anvilproject/anvil-portal/issues/4424)) ([3d0d6b5](https://github.com/anvilproject/anvil-portal/commit/3d0d6b505b3b8a55cdd19ee9889facbc5a29a14a))
+
 ## [2.44.2](https://github.com/anvilproject/anvil-portal/compare/v2.44.1...v2.44.2) (2026-12-15)
 
 
