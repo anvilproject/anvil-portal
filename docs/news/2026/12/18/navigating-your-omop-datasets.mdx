@@ -1,0 +1,169 @@
+---
+date: "2026-12-18"
+description: "Learn how to fully engage with the OMOP harmonized datasets on AnVIL. AnVIL has also launched an additional fourth OMOP harmonized dataset from eMERGE."
+featured: true
+title: "Navigating Your AnVIL OMOP Datasets"
+---
+
+<NewsHero {...frontmatter} />
+
+# Navigating Your AnVIL OMOP Datasets
+
+
+***Publicly available OMOP datasets currently on the AnVIL***
+
+In September 2026, the AnVIL Clinical Resource Team partnered with the
+eMERGE Network to harmonize eMERGE’s longitudinal clinical data into
+OMOP. The AnVIL Clinical Resource Team has continued this harmonization
+partnership and collaborated with the eMERGE Network to release eMERGE’s
+**FOURTH** OMOP datasets on the AnVIL!
+
+Please find a list of eMERGE’s OMOP datasets below:
+
+- 🎉**NEW**: The Electronic Medical Records and GEnomics (eMERGE)
+  Network Genomic Risk Assessment (eMERGE) IV under consent GRU
+  ([dbGaP](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003905.v1.p1)
+  \| [harmonization release
+  notes](https://docs.google.com/document/d/1juE3ywhR4KAE6lcHq3ieDKEdLxXhFL63CusTp5xdpgw/edit?tab=t.0#heading=h.17xf443jmggj))
+- eMERGE Network Phase III Clinical Sequencing: eMERGEseq Panel
+  ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001616.v2.p2/#study)
+  \| [harmonization release
+  notes](https://docs.google.com/document/d/1SMDxadoCNFcDw3_Fk-M42QJuUrblVIn4LdHkAzkgfkc/edit?tab=t.0))
+- eMERGE Network’s Multi-Center Pilot of Pharmacogenetic Sequencing in
+  Clinical Practice
+  ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/beta/study/phs000906.v1.p1/#publicly-available-data)
+  \| [harmonization release
+  notes](https://docs.google.com/document/d/16NzBfbXS-SBEI9d1R-q3Oc6SJ7jrMnXauN0y13H2DyA/edit?tab=t.0))
+- eMERGE Network Phase III: HRC SNV and 1000 Genomes SV Imputed Array
+  Data of 105,000 Participants
+  ([dbGaP](https://dbgap.ncbi.nlm.nih.gov/beta/study/phs000888.v1.p1/#study)
+  \| [harmonization release
+  notes](https://docs.google.com/document/d/1jnNQ_CfpVHQ5uypU8NCWaoaBaRy8Dt1TwOemkF-sTvM/edit?tab=t.0))
+
+#### Navigating Your OMOP Datasets
+
+To gain access to the eMERGE’s OMOP datasets and an overview of OMOP,
+please take a look at our [Part 1: AnVIL Launches OMOP Support
+blog](https://anvilproject.org/news/2026/09/17/anvil-launches-omop-support).
+
+Data in OMOP is organized into domain tables and represented by standard
+codes, called “concepts”. Concepts can represent conditions,
+observations, measurements, and the list goes on! Each concept has an id
+(called the “concept_id”) and each concept_id has a unique domain
+assignment. This domain assignment indicates which domain table a
+concept will be found in.
+
+To explore concepts in the OMOP vocabulary broadly, users can use
+Athena: <https://athena.ohdsi.org/search-terms/start> Athena is a
+point-and-click tool that allows users to search all concepts that are
+in the OMOP vocabulary. Users may find concepts that are related to
+their phenotype of interest this tool and work with a clinical expert to
+confirm the concepts of interest are appropriate for use in their
+analysis.
+
+Once users have identified concept_ids of interest, users will be able
+to perform queries to find records in the OMOP and conduct
+characterizations. For a detailed overview of concepts and domains,
+readers may find this section ([4.2.5 Representation of Content Through
+Concepts](https://ohdsi.github.io/TheBookOfOhdsi/CommonDataModel.html#representation-of-content-through-concepts))
+in The Book of OHDSI helpful!
+
+In our blog today, we will show you how to bring vocabulary information
+into your Terra workspace, find the concept_id associated with
+Hemoglobin A1c measurements in the eMERGE Network’s eIV GRU dataset, and
+how to generate a histogram using that data.
+
+If you have questions regarding the blog, please post it in the Github
+repo and OMOP on!
+
+## eMERGE eIV GRU OMOP Data Measurement Types
+
+The goal of this blog post is to query the eMERGE eIV GRU data crossed
+with vocabulary information from Public BigQuery
+(bigquery-public-data.cms_synthetic_patient_data_omop) to identify the
+count of A1c hemoglobin measurements and visualize that data.
+
+``` r
+require(bigrquery)
+require(dplyr)
+require(ggplot2)
+require(pander)
+```
+
+*This script is meant to be run in the AnVIL Terra environment. In the
+code below, the billing group is accessed through asking for the Google
+project associated with the AnVIL Workspace in which the code is run.*
+
+The code below creates a table called `measurement_counts` which is
+drawn from the TDR snapshot of the AnVIL eMERGE eIV GRU data is an
+environment variable that can be used like other data in RStudio.
+
+``` r
+billing_group <- Sys.getenv('GOOGLE_PROJECT')
+measurement_concepts_query <- "SELECT measurement_concept_id, count(distinct person_id) as n_persons, count(*) as n_rows FROM `datarepo-a00fc2b1.ANVIL_eMERGE_IV_GRU_R1_20261105_ANV6_202611051908.measurement`  where measurement_concept_id in (3004410) group by 1"
+
+tb <- bq_project_query(billing_group, measurement_concepts_query)
+measurement_counts <- bq_table_download(tb)
+```
+
+``` r
+# Get just the concept_ids from the eMERGE eIV GRU data above
+vocab <- "SELECT concept_id, concept_code, concept_name FROM `bigquery-public-data.cms_synthetic_patient_data_omop.concept` where concept_id in (3004410)"
+
+tb2 <- bq_project_query(billing_group, vocab)
+vocab_table <- bq_table_download(tb2)
+```
+
+In the table below, the information available in a public BigQuery
+project is joined into the measurement of interest from the eMERGE eIV
+GRU data to tell us more about the data: the number of individuals who
+have this measurement, the number of individual rows with this
+concept_id, the `concept_code` which is a LOINC code, and the
+`concept_name` which is a human-readable title. More information about
+this `measurement_concept_id` can be found via the OMOP term search
+index, Athena <https://athena.ohdsi.org/search-terms/terms/3004410>
+
+``` r
+measurement_counts |>
+  left_join(vocab_table |> rename_at('concept_id', ~'measurement_concept_id'), by = "measurement_concept_id") |>
+  pander(split.tables= Inf)
+```
+
+| measurement_concept_id | n_persons | n_rows | concept_code | concept_name |
+|:--:|:--:|:--:|:--:|:--:|
+| 3004410 | 13579 | 93946 | 4548-4 | Hemoglobin A1c (Glycated) |
+
+## Histogram of eMERGE eIV GRU Data A1c Values
+
+``` r
+a1c_values <- "SELECT measurement_concept_id, cast(value_as_number as numeric) as value_as_number FROM `datarepo-a00fc2b1.ANVIL_eMERGE_IV_GRU_R1_20261105_ANV6_202611051908.measurement` where measurement_concept_id in (3004410)"
+tb3 <- bq_project_query(billing_group, a1c_values)
+a1c_table <- bq_table_download(tb3)
+```
+
+The histogram below is a visualization of the individual measurement
+rows of A1c Hemoglobin in the eMERGE eIV GRU data, expressed as
+percentage of overall measurements.
+
+``` r
+ggplot(a1c_table, aes(x = value_as_number)) +
+  geom_histogram(aes(y = after_stat(count/sum(count))), color = 'black', fill = 'gray', binwidth = 0.25) + 
+  theme_light() +
+  scale_y_continuous(labels = scales::percent, limits = c(0,0.20)) +
+  labs(x = "Hemoglobin A1c", y = "Percent of values (%)", title = "Histogram of eMERGE eIV GRU Data for A1c Measurements")
+```
+
+![Histogram of A1c Hemoglobin measurements. Image in black, white, grey](public/consortia/news/omop-blog-2-histogram.png)
+
+#### Links to the Data in this Blogpost
+
+Data in this blog post can be found on
+[DUOS](https://duos.org/dataset/DUOS-006459) and on the [AnVIL Terra
+Data
+Repository](https://data.terra.bio/snapshots/6412921a-6f41-4efa-9c70-f5d23f1a346a).
+Access to the data depends on your individual credentials as a user.
+
+#### 
+
+This code and more AnVIL OMOP resources can be found on github at this
+repo: <https://github.com/anvilproject/omop-support-materials>
